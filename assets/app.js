@@ -1,5 +1,31 @@
 const posts = [
   {
+    "title": "South Africa's 5,200 MW Nuclear Procurement: The Section 34 Draft Determination, the Cost Estimate and the Steps After the Notice",
+    "date": "2026.11.29",
+    "displayDate": "2026.11.29",
+    "publishedAt": "2026-11-30T03:47:50Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "On 27 November 2026 South Africa's Department of Electricity and Energy gazetted a notice of intention to make a section 34 determination for 5,200 MW of new nuclear capacity. The determination sets capacity, energy source, procurer and buyer, and construction requires separate environmental, nuclear and fiscal approvals. Eskom's nominal capital cost estimate for large PWR units is approximately 471 billion to 1,667 billion rand, and the vendor Request for Information follows the determination.",
+    "thumbnail": "assets/images/news/2026-11-29-south-africa-5200mw-nuclear-procurement/thumbnail_01.webp",
+    "thumbnailAlt": "An empty coastal dune site beside two existing containment buildings, with a title plate showing South Africa's 5,200 MW draft determination, the public comment stage and the intention to gazette before June 2027",
+    "url": "posts/news/2026-11-29-south-africa-5200mw-nuclear-procurement.html",
+    "keywords": "South-Africa new-nuclear Section-34-determination Electricity-Regulation-Act nuclear-procurement capital-cost-estimate Request-for-Information Eskom NERSA NTCSA PWR SMR IRP-2025 Duynefontyn nuclear"
+  },
+  {
+    "title": "Japan Moves the Starting Point of the 5-Year Deadline for Severe Accident Response Facilities, with Kashiwazaki-Kariwa Unit 7 Outside the Change",
+    "date": "2026.11.29",
+    "displayDate": "2026.11.29",
+    "publishedAt": "2026-11-30T03:47:50Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "On 11 September 2026 Japan's Nuclear Regulation Authority moved the starting point of the 5-year grace period for the specified severe accident response facility to the main plant's pre-use confirmation, with Kashiwazaki-Kariwa Unit 7 outside the change. Of 12 earlier reactors, 11 went past the deadline and 9 were shut down for about 3–9 months. The provisional completion target for the Unit 7 facility and the reported deadline for Unit 6 are both April 2031.",
+    "thumbnail": "assets/images/news/2026-11-29-japan-specified-severe-accident-facility-deadline/thumbnail_01.webp",
+    "thumbnailAlt": "Operators monitoring reactor status at a console in an emergency control room, with a title plate stating that the 5-year deadline now counts from the main plant's pre-use confirmation, that 11 of 12 earlier reactors went past the deadline and that the reported deadline for Unit 6 is April 2031",
+    "url": "posts/news/2026-11-29-japan-specified-severe-accident-facility-deadline.html",
+    "keywords": "specified-severe-accident-response-facility anti-terrorism-facility grace-period pre-use-confirmation emergency-control-room filtered-vent aircraft-impact Kashiwazaki-Kariwa Nuclear-Regulation-Authority NRA TEPCO restart nuclear-regulation nuclear"
+  },
+  {
     "title": "A Cyber Incident in Uranium Mining Control Systems: The Lance Suspension and the Reach of U.S. Nuclear Cyber Rules",
     "date": "2026.11.27",
     "displayDate": "2026.11.27",
