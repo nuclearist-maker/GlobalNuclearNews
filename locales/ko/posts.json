@@ -12838,5 +12838,20 @@
     "keywords": "남아공 신규 원전 5,200 MW 조달 결정안 고시: 제34조 결정의 범위, 건설비 추정, 고시 다음 순서 South-Africa new-nuclear Section-34-determination Electricity-Regulation-Act nuclear-procurement capital-cost-estimate Request-for-Information Eskom NERSA NTCSA PWR SMR IRP-2025 Duynefontyn nuclear",
     "en_sha256": "387e63ca56c454691d729e32eb078cff1e8b1d53dd903edf6e4207dadf21b611",
     "ko_sha256": "93d6a53e996d6059019910c739c66bd93275d1c3b35b1de25fc8037544bf59b8"
+  },
+  {
+    "title": "바라카 원전 핵연료 6개 주기분 추가 공급: 공정별 조달 구조, 계약 공개 범위, 새 연료 설계의 FANR 승인 절차",
+    "date": "2026.11.30",
+    "displayDate": "2026.11.30",
+    "publishedAt": "2026-12-01T05:20:48Z",
+    "section": "news",
+    "category": "핵연료주기",
+    "summary": "한전원자력연료(KEPCO Nuclear Fuel, KNF)가 2026년 11월 30일 아랍에미리트 원자력공사(Emirates Nuclear Energy Company, ENEC)와 바라카 원전에 핵연료 6개 주기분을 추가로 공급하는 계약을 맺었다고 밝혔습니다. 바라카는 한국이 설계한 APR1400 원자로 4기가 운전 중인 원전이고, KNF는 상업운전 이후 초기 12개 주기 핵연료를…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-11-30-barakah-fuel-supply-six-cycles/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "바라카 원전 핵연료 6개 주기분 추가 공급: 공정별 조달 구조, 계약 공개 범위, 새 연료 설계의 FANR 승인 절차 대표 이미지",
+    "url": "posts/news/2026-11-30-barakah-fuel-supply-six-cycles.html",
+    "keywords": "바라카 원전 핵연료 6개 주기분 추가 공급: 공정별 조달 구조, 계약 공개 범위, 새 연료 설계의 FANR 승인 절차 Barakah KEPCO-Nuclear-Fuel nuclear-fuel-supply fuel-fabrication fuel-assembly ENEC FANR Nawah HIPER16 licence-amendment transition-core critical-heat-flux Framatome APR1400 nuclear",
+    "en_sha256": "e32cfd8417110a10a55c0c18e83c007d44ce4131c5718e6f944d4b9d6d6a3079",
+    "ko_sha256": "6c0f6d98631a3d1d7a24bf13e6611fa0d1c55558435420c38c2b482ec07fabe0"
   }
 ]

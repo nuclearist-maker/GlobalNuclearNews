@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "6 More Fuel Cycles for Barakah: The Procurement Chain, What the Contract Discloses and FANR Approval for a New Fuel Design",
+    "date": "2026.11.30",
+    "displayDate": "2026.11.30",
+    "publishedAt": "2026-12-01T05:20:48Z",
+    "section": "news",
+    "category": "Fuel Cycle",
+    "summary": "On 30 November 2026 KEPCO Nuclear Fuel said it had signed a contract to supply an additional 6 cycles of fuel to the Barakah plant. ENEC contracts uranium, conversion and enrichment directly and KNF manufactures the fuel assemblies; the value, quantity and signing date of the new contract have not been disclosed. Introducing an advanced fuel design needs FANR's prior written approval if it is a significant modification, and in Korea HIPER16 went through lead loading of 8 assemblies before its licence amendment was approved on 22 February 2024.",
+    "thumbnail": "assets/images/news/2026-11-30-barakah-fuel-supply-six-cycles/thumbnail_01.webp",
+    "thumbnailAlt": "A fuel transport trailer entering a coastal plant site with four domed containment buildings, under a title plate showing 6 additional fuel cycles for Barakah, the first 12 cycles supplied, and value and quantity undisclosed",
+    "url": "posts/news/2026-11-30-barakah-fuel-supply-six-cycles.html",
+    "keywords": "Barakah KEPCO-Nuclear-Fuel nuclear-fuel-supply fuel-fabrication fuel-assembly ENEC FANR Nawah HIPER16 licence-amendment transition-core critical-heat-flux Framatome APR1400 nuclear"
+  },
+  {
     "title": "South Africa's 5,200 MW Nuclear Procurement: The Section 34 Draft Determination, the Cost Estimate and the Steps After the Notice",
     "date": "2026.11.29",
     "displayDate": "2026.11.29",
