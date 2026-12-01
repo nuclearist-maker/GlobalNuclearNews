@@ -2,9 +2,9 @@
   "version": 1,
   "kind": "news-publication",
   "new_posts": [],
-  "base_commit": "80bd92d90c04ddba66360bb1fbcec657d3f59215",
+  "base_commit": "f6195bc7745cb99bd1d41ab8763774b2197e08d1",
   "new_news_paths": [
-    "posts/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch.html"
+    "posts/news/2026-12-01-lodz-bwrx300-district-heating.html"
   ],
   "changed_features": [
     {
@@ -24,26 +24,24 @@
     }
   ],
   "release_files": {
-    "assets/app.js": "6e9e9464644da003b5e34774fe7cb653bf6e521ce236f7f656ddb69893db0d26",
-    "assets/images/ko/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/body_01.avif": "de4bb1370f41b2acd8c730fbb0cf6e7f66871d9e650c87e0d7198293660dc8cc",
-    "assets/images/ko/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/body_02.avif": "296b375588edec15c872b53419f790168b736bc59c0aad192b1f5445e8a961aa",
-    "assets/images/ko/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/body_03.avif": "2773a806bdd12bf015b1b3c1aabc41101e3613ed3caf7290d9bd34162490832b",
-    "assets/images/ko/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/body_04.avif": "cb496fdc7a8840739edfbf9cbaa0adc52a8346678ac0e3b199affd3d75fb4b78",
-    "assets/images/ko/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/thumbnail_01.avif": "07aeaea7d522ed3e7a5471d21f4cdeac3be8240908f7a3c0f5e09be39e2b1b7b",
-    "assets/images/ko/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/thumbnail_01.thumb.avif": "22cd143dd1931f17017c4de0ad55524598333ea35d1511c0800f5b9c51ba759c",
-    "assets/images/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/body_01.webp": "90e4b1c78a8f6feeb3801a53a4ddd1fb425abb6a694c8a62b85a31d373622c15",
-    "assets/images/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/body_02.webp": "342e5949fabd54c1ca4238bc6e05b973695935036c75349e991409b28d73c130",
-    "assets/images/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/body_03.webp": "d87f7a15f8ec49f0e9266997317e5e9ffec521dfc3ed00ec2cafadd87900d22a",
-    "assets/images/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/body_04.webp": "ecc36ec30813bc747bdaa7de7633b5351e3a101b24669f65d0291ff42db78702",
-    "assets/images/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/thumbnail_01.webp": "98c9eab7fc6cbfbc66a769ae06d7acb4f2450b623a4fd338232b16d980cebef9",
-    "locales/ko/assets.json": "7448ad18c21f33a798d39999a056f2dcd9898dcd98184b789fce807799c384b5",
-    "locales/ko/posts.json": "2f59ba60f3a06ca90cf2f3b3ba197483ecabfb8c28c3f78e98f59b89d386da9d",
-    "locales/ko/posts/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch.html": "6c23955687970154dcb2b5098744660fbd30db19bdc4083b95d99efa67a13ec7",
-    "posts/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch.html": "e6723fc0a8ad09870c494af3bc548df0dbd20a7d4aa724a6087310c8dcedd052"
+    "assets/app.js": "5628c284f7fbaf0d9f30be971e99fe8947641433a21e4b4ae2d19a9cb91d0416",
+    "assets/images/ko/news/2026-12-01-lodz-bwrx300-district-heating/body_01.avif": "35562e0035d6e230bab50a10552c77c06cc25ce9d8feb5ce252bd1a7850403c8",
+    "assets/images/ko/news/2026-12-01-lodz-bwrx300-district-heating/body_02.avif": "f45ae6c9b6a9f06bba1d12d6972fb5d3444f2a0afe46f41f0b4a044d523df824",
+    "assets/images/ko/news/2026-12-01-lodz-bwrx300-district-heating/body_03.avif": "96e91a13d20d3b7aef59518b837cc67e94a2a9833f1a1098d729f8c2eaadc636",
+    "assets/images/ko/news/2026-12-01-lodz-bwrx300-district-heating/thumbnail_01.avif": "2bef7bc24d776577332fd81fb9daa5a4f8a9fa5bc70118cfe09e93ea70340abd",
+    "assets/images/ko/news/2026-12-01-lodz-bwrx300-district-heating/thumbnail_01.thumb.avif": "f78f922710194fd0391c45d5f908556aa6a37c6e691d61d890aec36612e01249",
+    "assets/images/news/2026-12-01-lodz-bwrx300-district-heating/body_01.webp": "64e169d895d1bb31083065a64616c8a21ec464d7f8418bd60f6ad5de084fccb5",
+    "assets/images/news/2026-12-01-lodz-bwrx300-district-heating/body_02.webp": "eaadbc9e14fbac60e0652428ad2f532b9c9e6874a8eef3d5cd394875ab09caa5",
+    "assets/images/news/2026-12-01-lodz-bwrx300-district-heating/body_03.webp": "08baa8b4541311c82c2effb2dd1a0c2ce9287e94f444719a4551ac8a0c5509e0",
+    "assets/images/news/2026-12-01-lodz-bwrx300-district-heating/thumbnail_01.webp": "4b8a3de95593213b43d302e44b789db88a88e483793f85d4674d6197e5d4e6e9",
+    "locales/ko/assets.json": "975c14a0f53bf4ae8ee9370d73920c76ca2a96a594be691e35a7b2160b0384ba",
+    "locales/ko/posts.json": "92488554049b8d32debf8c980bcc1f13f546615bbc2fae438b1656c64e6a7c96",
+    "locales/ko/posts/news/2026-12-01-lodz-bwrx300-district-heating.html": "7bb9d8bbcfe877b86a428072af134505c308ee424b0a9c1734cb70d88bb27fca",
+    "posts/news/2026-12-01-lodz-bwrx300-district-heating.html": "7f803fa9409175fcb8a55ea3035db7e4f3f6bc0217bc9e8d5bdb8e92bfb08fa7"
   },
   "verification": {
-    "local_publish_gate_sha256": "024b70f44284fd4876c825d589a8485632c0b2082457de4a6f5b5f5f35488f12",
-    "content_review_sha256": "5872d1c3f22cd241295a656c7ae26385dbefb3cdf4c9621268fc5621e63c66d1",
+    "local_publish_gate_sha256": "9b38433b27c889ceea9127c657bf47814514c56ff708f5b8c89232275c9626a9",
+    "content_review_sha256": "308ee43b1e490ab3d2dbfc6e90a73fe73447c419aec176d6c1c4fd91c1346725",
     "review_status": "PASS"
   }
 }

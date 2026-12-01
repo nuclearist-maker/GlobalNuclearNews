@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "Lodz Letter of Intent on 2 to 4 BWRX-300 Units: District Heat Extraction and Siting Rules Near a City",
+    "date": "2026.12.01",
+    "displayDate": "2026.12.01",
+    "publishedAt": "2026-12-01T12:08:05Z",
+    "section": "news",
+    "category": "SMR",
+    "summary": "On 27 November 2026, Poland's OSGE and the City of Lodz signed a letter of intent to analyse the conditions for building 2 to 4 BWRX-300 units. District heat from a direct-cycle boiling water reactor passes through turbine extraction, a heat exchanger and an intermediate loop held at slightly higher pressure, and OSGE estimates the district heat output at about 350 MWth. Polish atomic law judges siting near a city through a restricted use area, emergency planning zones set by the operator's accident analysis, and a site evaluation.",
+    "thumbnail": "assets/images/news/2026-12-01-lodz-bwrx300-district-heating/thumbnail_01.webp",
+    "thumbnailAlt": "Workers inspecting a steaming district heating main at a winter dawn, with a title plate reading that Lodz signed a letter of intent on BWRX-300 cogeneration, an analysis of 2 to 4 units, an estimated district heat output of about 350 MWth and emergency planning zone approval",
+    "url": "posts/news/2026-12-01-lodz-bwrx300-district-heating.html",
+    "keywords": "Lodz BWRX-300 SMR district-heating cogeneration BWR direct-cycle turbine-extraction intermediate-loop emergency-planning-zone restricted-use-area Polish-Atomic-Law OSGE IAEA nuclear"
+  },
+  {
     "title": "Temelín Unit 1 Loads 66 Westinghouse VVER-1000 Assemblies: New Spacer Grids, the Old Control Rod Problem and the Path to Approval",
     "date": "2026.11.30",
     "displayDate": "2026.11.30",
