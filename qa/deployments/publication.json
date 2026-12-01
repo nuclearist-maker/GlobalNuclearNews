@@ -1,28 +1,28 @@
 {
   "version": 1,
-  "base_commit": "9c40aa4111765f144837df10a883288ab79b5967",
+  "base_commit": "80bd92d90c04ddba66360bb1fbcec657d3f59215",
   "release_files": {
-    "assets/app.js": "0db4936b1477b05b5beba0d762d651483da7ed750138d04f5a6f00aa8fbd4087",
-    "assets/images/ko/news/2026-11-30-barakah-fuel-supply-six-cycles/body_01.avif": "61f11acd8016f302253da4e5a8975a0eaa80e7b543836dfafc386cff395ae6de",
-    "assets/images/ko/news/2026-11-30-barakah-fuel-supply-six-cycles/body_02.avif": "a15d553bc991f16bbd051dc0d960b78c198ea5ddd973149d9bb8544f57c41d28",
-    "assets/images/ko/news/2026-11-30-barakah-fuel-supply-six-cycles/body_03.avif": "2cd482c2ff127b2cad2fd30008c14b5c1d82e9ef165adf570b08a52183b2eefb",
-    "assets/images/ko/news/2026-11-30-barakah-fuel-supply-six-cycles/body_04.avif": "e447ad0a3f0c04ab1bcde3c14ac6034234fc8dc4ca7545a8b8c00e3cd664f737",
-    "assets/images/ko/news/2026-11-30-barakah-fuel-supply-six-cycles/thumbnail_01.avif": "346b04e97a82377102e0d7af4fbd5d88c01c59c2e4bfb709fb2e98f326007394",
-    "assets/images/ko/news/2026-11-30-barakah-fuel-supply-six-cycles/thumbnail_01.thumb.avif": "52f4311956b8beb963a838e2d88354aa15132f358d78205eb8f660e2cd982db4",
-    "assets/images/news/2026-11-30-barakah-fuel-supply-six-cycles/body_01.webp": "b4eae7e9814895a26da19a16fc7a0fe4c05520af47890bb34b5bf50c3d80f602",
-    "assets/images/news/2026-11-30-barakah-fuel-supply-six-cycles/body_02.webp": "80b374126e2681cbd4fe2cd88e81e35611b6d6e0b5737ea54f25b50921eb3e8f",
-    "assets/images/news/2026-11-30-barakah-fuel-supply-six-cycles/body_03.webp": "a891437d8fb965a4ff74330ba7ea6d8abca0ba1eaeba961ef768391a26f7f36e",
-    "assets/images/news/2026-11-30-barakah-fuel-supply-six-cycles/body_04.webp": "609718e4a978678caf43073e1c32a89f92275a7d794a089eb2f074661aef8847",
-    "assets/images/news/2026-11-30-barakah-fuel-supply-six-cycles/thumbnail_01.webp": "108308b40631ee819d4b3c25fd24304eff38739f690ab6041d5177baab8a683e",
-    "locales/ko/assets.json": "f5bb5014ba735202b052ded94cc8e7f6f3bc9e5808371a38aa0536c3d7ece435",
-    "locales/ko/posts.json": "69c6f0db8aa6c95c6b53224af060cf38a91e34231af232438f6b614f83f7e445",
-    "locales/ko/posts/news/2026-11-30-barakah-fuel-supply-six-cycles.html": "6c0f6d98631a3d1d7a24bf13e6611fa0d1c55558435420c38c2b482ec07fabe0",
-    "posts/news/2026-11-30-barakah-fuel-supply-six-cycles.html": "e32cfd8417110a10a55c0c18e83c007d44ce4131c5718e6f944d4b9d6d6a3079",
-    "qa/deployments/current.json": "ca269a2b1aea33fd9021cc8e5da6d2ed2eb777c52f891f7344d08527a0a192b3"
+    "assets/app.js": "6e9e9464644da003b5e34774fe7cb653bf6e521ce236f7f656ddb69893db0d26",
+    "assets/images/ko/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/body_01.avif": "de4bb1370f41b2acd8c730fbb0cf6e7f66871d9e650c87e0d7198293660dc8cc",
+    "assets/images/ko/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/body_02.avif": "296b375588edec15c872b53419f790168b736bc59c0aad192b1f5445e8a961aa",
+    "assets/images/ko/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/body_03.avif": "2773a806bdd12bf015b1b3c1aabc41101e3613ed3caf7290d9bd34162490832b",
+    "assets/images/ko/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/body_04.avif": "cb496fdc7a8840739edfbf9cbaa0adc52a8346678ac0e3b199affd3d75fb4b78",
+    "assets/images/ko/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/thumbnail_01.avif": "07aeaea7d522ed3e7a5471d21f4cdeac3be8240908f7a3c0f5e09be39e2b1b7b",
+    "assets/images/ko/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/thumbnail_01.thumb.avif": "22cd143dd1931f17017c4de0ad55524598333ea35d1511c0800f5b9c51ba759c",
+    "assets/images/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/body_01.webp": "90e4b1c78a8f6feeb3801a53a4ddd1fb425abb6a694c8a62b85a31d373622c15",
+    "assets/images/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/body_02.webp": "342e5949fabd54c1ca4238bc6e05b973695935036c75349e991409b28d73c130",
+    "assets/images/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/body_03.webp": "d87f7a15f8ec49f0e9266997317e5e9ffec521dfc3ed00ec2cafadd87900d22a",
+    "assets/images/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/body_04.webp": "ecc36ec30813bc747bdaa7de7633b5351e3a101b24669f65d0291ff42db78702",
+    "assets/images/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/thumbnail_01.webp": "98c9eab7fc6cbfbc66a769ae06d7acb4f2450b623a4fd338232b16d980cebef9",
+    "locales/ko/assets.json": "7448ad18c21f33a798d39999a056f2dcd9898dcd98184b789fce807799c384b5",
+    "locales/ko/posts.json": "2f59ba60f3a06ca90cf2f3b3ba197483ecabfb8c28c3f78e98f59b89d386da9d",
+    "locales/ko/posts/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch.html": "6c23955687970154dcb2b5098744660fbd30db19bdc4083b95d99efa67a13ec7",
+    "posts/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch.html": "e6723fc0a8ad09870c494af3bc548df0dbd20a7d4aa724a6087310c8dcedd052",
+    "qa/deployments/current.json": "ad456a9169a84438fb83833fda866aa06a764c6efa2de86d613c6dfad90f2c80"
   },
   "verification": {
-    "local_publish_gate_sha256": "6009826f95f559bf8e8c4a89b369cda2b9005c9a7a50000ef6cbc9cf79af3a39",
-    "independent_review_sha256": "fed2e7f930106ba686e82b0585f0973489ecbc7711d05c9248c40f73233b7735",
-    "reviewed_release_sha256": "89042a0d43a18a2bbef7829ddf7eb318c3e0ca1492bc0b5af07411d3ccfb0837"
+    "local_publish_gate_sha256": "57687243d7cf0c757803bdfcb61f68ac3ae46e270175cfd672052b2a1df3cbd9",
+    "independent_review_sha256": "53cb8537ac3457641e9d4d33cf668b5478b05fc714100f231541b4d5381bfc94",
+    "reviewed_release_sha256": "5c24345b0bb9a16f28b05362fc9cb71db62f99948a00709ac87a580a75f638b1"
   }
 }

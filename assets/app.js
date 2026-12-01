@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "Temelín Unit 1 Loads 66 Westinghouse VVER-1000 Assemblies: New Spacer Grids, the Old Control Rod Problem and the Path to Approval",
+    "date": "2026.11.30",
+    "displayDate": "2026.11.30",
+    "publishedAt": "2026-12-01T05:32:24Z",
+    "section": "news",
+    "category": "Fuel Cycle",
+    "summary": "Unit 1 of the Czech Temelín plant loaded 66 Westinghouse VVER-1000 assemblies among 163 during its November 2026 outage and now runs a mixed core with TVEL fuel. SÚJB approved change I882 on 31 August 2026 after 3 years of operation with 6 lead test assemblies and an operator evaluation of about 2 years. The new design keeps the outline and cuts the spacer grids from 16 to 13, and CEZ plans a 3-step full switch by 2029.",
+    "thumbnail": "assets/images/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/thumbnail_01.webp",
+    "thumbnailAlt": "Steam rising from the cooling towers beside two reactor buildings at Temelín, with a title plate on 66 Westinghouse assemblies loaded in Unit 1, approval on 31 August 2026 after 3 years of test assemblies, 66 of 163 assemblies, and the full switch planned for 2029",
+    "url": "posts/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch.html",
+    "keywords": "Temelin fuel-supplier-switch Westinghouse VVER-1000 RWFA-T TVEL mixed-core lead-test-assembly incomplete-rod-insertion spacer-grid SUJB CEZ Framatome South-Ukraine nuclear"
+  },
+  {
     "title": "6 More Fuel Cycles for Barakah: The Procurement Chain, What the Contract Discloses and FANR Approval for a New Fuel Design",
     "date": "2026.11.30",
     "displayDate": "2026.11.30",

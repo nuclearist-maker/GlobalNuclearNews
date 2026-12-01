@@ -12853,5 +12853,20 @@
     "keywords": "바라카 원전 핵연료 6개 주기분 추가 공급: 공정별 조달 구조, 계약 공개 범위, 새 연료 설계의 FANR 승인 절차 Barakah KEPCO-Nuclear-Fuel nuclear-fuel-supply fuel-fabrication fuel-assembly ENEC FANR Nawah HIPER16 licence-amendment transition-core critical-heat-flux Framatome APR1400 nuclear",
     "en_sha256": "e32cfd8417110a10a55c0c18e83c007d44ce4131c5718e6f944d4b9d6d6a3079",
     "ko_sha256": "6c0f6d98631a3d1d7a24bf13e6611fa0d1c55558435420c38c2b482ec07fabe0"
+  },
+  {
+    "title": "테믈린 1호기 웨스팅하우스 VVER-1000 연료 66다발 장전: 달라진 지지격자, 과거 제어봉 문제, 시험 집합체에서 허가까지",
+    "date": "2026.11.30",
+    "displayDate": "2026.11.30",
+    "publishedAt": "2026-12-01T05:32:24Z",
+    "section": "news",
+    "category": "핵연료주기",
+    "summary": "체코 테믈린(Temelín) 원전 1호기가 2026년 11월 정비에서 미국 웨스팅하우스(Westinghouse)의 VVER-1000 연료 66다발을 장전하며 TVEL 연료에서 웨스팅하우스 연료로 다시 넘어가기 시작했습니다. VVER(Water-Water Energetic Reactor, VVER)는 러시아가 설계한 가압경수로이고, 테믈린은 2010년부터 러시아 TVEL의 연료를 써…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "테믈린 1호기 웨스팅하우스 VVER-1000 연료 66다발 장전: 달라진 지지격자, 과거 제어봉 문제, 시험 집합체에서 허가까지 대표 이미지",
+    "url": "posts/news/2026-11-30-temelin-westinghouse-vver1000-fuel-switch.html",
+    "keywords": "테믈린 1호기 웨스팅하우스 VVER-1000 연료 66다발 장전: 달라진 지지격자, 과거 제어봉 문제, 시험 집합체에서 허가까지 Temelin fuel-supplier-switch Westinghouse VVER-1000 RWFA-T TVEL mixed-core lead-test-assembly incomplete-rod-insertion spacer-grid SUJB CEZ Framatome South-Ukraine nuclear",
+    "en_sha256": "e6723fc0a8ad09870c494af3bc548df0dbd20a7d4aa724a6087310c8dcedd052",
+    "ko_sha256": "6c23955687970154dcb2b5098744660fbd30db19bdc4083b95d99efa67a13ec7"
   }
 ]
