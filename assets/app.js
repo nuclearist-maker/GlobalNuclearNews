@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "Filling Gaps in Maritime Nuclear Rules: IAEA ATLAS Tasks and Bluecore's NRC Pre-Application for a Floating Plant",
+    "date": "2026.12.02",
+    "displayDate": "2026.12.02",
+    "publishedAt": "2026-12-02T23:37:44Z",
+    "section": "news",
+    "category": "Marine Nuclear",
+    "summary": "According to a 2 December report, the IAEA's maritime nuclear initiative ATLAS entered its implementation phase with the first meeting of its Steering Committee, and the tasks of its 6 groups match the issues in revising the IMO nuclear merchant ship code (A.491(XII)). The IMO left non-self-propelled floating plants out of the revision, which targets adoption in 2030. In the US, Bluecore Energy chose the Part 50 route in its NRC pre-application (project 99902177) and proposed splitting USCG–NRC jurisdiction by function, and the final safety evaluation of its quality assurance program is set for 28 May 2027 under a conditional preliminary schedule.",
+    "thumbnail": "assets/images/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/thumbnail_01.webp",
+    "thumbnailAlt": "Crew from a work boat inspecting a barge-type floating power unit moored offshore at dusk, with a title plate reading two tracks to fill maritime nuclear rule gaps and noting the 6 ATLAS groups in their implementation phase, the IMO revision targeting adoption in 2030 and the QAPD final safety evaluation on 28 May 2027 (preliminary, conditional)",
+    "url": "posts/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication.html",
+    "keywords": "maritime-nuclear floating-nuclear-power-plant ATLAS IAEA IMO Nuclear-Code Bluecore Nautilus NRC USCG pre-application QAPD safeguards classification nuclear"
+  },
+  {
     "title": "A Reactor That Moves Heat Without Pumps: Test Evidence for the WAVE-MR Heat Pipe Microreactor and Canadian Licensing",
     "date": "2026.12.01",
     "displayDate": "2026.12.01",

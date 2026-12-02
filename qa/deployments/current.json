@@ -2,58 +2,46 @@
   "version": 1,
   "kind": "news-publication",
   "new_posts": [],
-  "base_commit": "716fa48b84d57a3de17fe128ce299142a13e863f",
+  "base_commit": "97d245296d4c2b6c3869850fcb6fb7dfdfb4236d",
   "new_news_paths": [
-    "posts/news/2026-12-01-korea-physical-protection-security-plan-design-stage.html",
-    "posts/news/2026-12-01-wave-mr-heat-pipe-microreactor-evidence.html"
+    "posts/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication.html"
   ],
   "changed_features": [
     {
       "path": "assets/app.js",
       "feature": "English news list entries",
-      "reason": "Add the 2 new English news post(s) to the news list."
+      "reason": "Add the 1 new English news post(s) to the news list."
     },
     {
       "path": "locales/ko/assets.json",
       "feature": "Korean image asset hashes",
-      "reason": "Register the images of the 2 new Korean news post(s)."
+      "reason": "Register the images of the 1 new Korean news post(s)."
     },
     {
       "path": "locales/ko/posts.json",
       "feature": "Korean news list entries",
-      "reason": "Add the Korean counterparts of the 2 new news post(s)."
+      "reason": "Add the Korean counterparts of the 1 new news post(s)."
     }
   ],
   "release_files": {
-    "assets/app.js": "b59d653db81ff1450d169f009ffbf9b4c35f12c3f74fc6bf2f63b138ce890164",
-    "assets/images/ko/news/2026-12-01-korea-physical-protection-security-plan-design-stage/body_01.avif": "bc862cb47aa0f40e9265cb2c973ac4c1fb35fe169a8c59a285ec86f095eb4976",
-    "assets/images/ko/news/2026-12-01-korea-physical-protection-security-plan-design-stage/body_02.avif": "200d47e121c1a82c89ec21232c6025a9834de55d9bb428f76571489ccf41bc54",
-    "assets/images/ko/news/2026-12-01-korea-physical-protection-security-plan-design-stage/body_03.avif": "e03c37be5d8c3ee2e78ee43d864e85bcedfdbb3182ff3ce79e47d080a758227b",
-    "assets/images/ko/news/2026-12-01-korea-physical-protection-security-plan-design-stage/thumbnail_01.avif": "8ab595bfaeafd34ac63de9d2d22128ba2c6157d8581a303ced2f8ac95c735826",
-    "assets/images/ko/news/2026-12-01-korea-physical-protection-security-plan-design-stage/thumbnail_01.thumb.avif": "3d1af509d0222671e277e5a8277d8c5d3a2fda010ec08736037a21346e04585f",
-    "assets/images/ko/news/2026-12-01-wave-mr-heat-pipe-microreactor-evidence/body_01.avif": "64ccfd3ed12449b369cfe82621746465af708cab6044eab55c0d605571c2b305",
-    "assets/images/ko/news/2026-12-01-wave-mr-heat-pipe-microreactor-evidence/body_02.avif": "a150d1efabd8ede1a07129cac83f548a39ec0922387628482fe75974b66b9b29",
-    "assets/images/ko/news/2026-12-01-wave-mr-heat-pipe-microreactor-evidence/body_03.avif": "6e4dd04af2e471bbac8d8658f064ba009b6f9759cf8476f80477007a1996f69a",
-    "assets/images/ko/news/2026-12-01-wave-mr-heat-pipe-microreactor-evidence/thumbnail_01.avif": "8efe76a9feeae1f19d5a51db31445e25a71461c542659e4a4c2f46746afa988f",
-    "assets/images/ko/news/2026-12-01-wave-mr-heat-pipe-microreactor-evidence/thumbnail_01.thumb.avif": "0336cfe5d6b69f3ef6e8fa63a9ae6530513dee46e6e4e9a1e18c41dd96b41449",
-    "assets/images/news/2026-12-01-korea-physical-protection-security-plan-design-stage/body_01.webp": "3de17e0c48c45c25810cf67abd933055b1e0ca1630e9d267cff8ed8062a8eaf5",
-    "assets/images/news/2026-12-01-korea-physical-protection-security-plan-design-stage/body_02.webp": "dda379d54ec151c9ec159b6992a4927dd1d3bb4de94b805fbcf1cdd8f8415604",
-    "assets/images/news/2026-12-01-korea-physical-protection-security-plan-design-stage/body_03.webp": "6c234e77763378b0a02cea1633f1e0868f72f0d8dc25f732c5f242470bf998ee",
-    "assets/images/news/2026-12-01-korea-physical-protection-security-plan-design-stage/thumbnail_01.webp": "ca163e88e01e1e9c4f034ce75a1b8faeb4cf2fe4b21859e89c90d4a7aff43cd0",
-    "assets/images/news/2026-12-01-wave-mr-heat-pipe-microreactor-evidence/body_01.webp": "264e3e48fa41b7220b72a10bcfe6984342172d217d2cf385460d68a0d3497a63",
-    "assets/images/news/2026-12-01-wave-mr-heat-pipe-microreactor-evidence/body_02.webp": "97512277462fc99f257fae4012921ae6401b6e2b667ed2e082fd9e21e5f84c2a",
-    "assets/images/news/2026-12-01-wave-mr-heat-pipe-microreactor-evidence/body_03.webp": "5a50fd8b51f11b5ffaf32da5d95894a2ba51de7872cc61ef3c745bebd4c32810",
-    "assets/images/news/2026-12-01-wave-mr-heat-pipe-microreactor-evidence/thumbnail_01.webp": "2e9828318e7367207ee2c9bf43b9596105d62e1049330c030536555bc7390815",
-    "locales/ko/assets.json": "921e23b215704dff6ce4d1e0e793568818dc11dcec5a025bbf1d2b512d0cff31",
-    "locales/ko/posts.json": "6f568259158f12bc73070ea686882fa9d3a1b9036a43aa3858893f67beb48c29",
-    "locales/ko/posts/news/2026-12-01-korea-physical-protection-security-plan-design-stage.html": "2268baf154cc340de0c0fb6a01bb612a3c89193fba6e196992cca4f88d87595b",
-    "locales/ko/posts/news/2026-12-01-wave-mr-heat-pipe-microreactor-evidence.html": "96bb1abc9b9cc9f72cfb1dc48297fc591f1e757328642b6f01a73f0035761411",
-    "posts/news/2026-12-01-korea-physical-protection-security-plan-design-stage.html": "f39d8b0a5d9c583135568f8082b7553c0171b2ba41a02819780fdc25f58754e0",
-    "posts/news/2026-12-01-wave-mr-heat-pipe-microreactor-evidence.html": "59cbba10efb8019eb7869dc4a12a0074a4a5ece0f1fc2164ddd4d00a6c4e52dd"
+    "assets/app.js": "6576a06fbe82f9fda17562e50bc480683a34921950015e09309b697dc26a6cfc",
+    "assets/images/ko/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/body_01.avif": "5563a6c80f7163b326c61ed104cc7991e7c53efb18f070316e7a02e5247dcafb",
+    "assets/images/ko/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/body_02.avif": "ca3588d5e2eecc71f3a25e79a5cfb8b68738fcc84b6fa9a809bd92f536328a84",
+    "assets/images/ko/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/body_03.avif": "e21b3b98a9879a23493216cfb11a152c3ed8ebd83f1a11dea7903b9c47ba89e8",
+    "assets/images/ko/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/thumbnail_01.avif": "a69fb9803cd05ccef38f2e8d5d7add531896db5c569faf149957a9684ad1dd05",
+    "assets/images/ko/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/thumbnail_01.thumb.avif": "62c52e3118f8c7d488e2ece6ba41222dd7fb8b0eb8a90b4a552ce8a79efd40a8",
+    "assets/images/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/body_01.webp": "66eccfc03507defe5fbcae2cea3bffdd6ae87f8d5edfc76c857bdcb4e0b07145",
+    "assets/images/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/body_02.webp": "766b5d2ac06ea92e74f3bf448c9ac50f1c1d9c32fe082cc7aea2c13c3d4f58b6",
+    "assets/images/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/body_03.webp": "ae17a12176152ad0dbae97e756b8c250faec0b5e24bc3671df4f11909162fb5b",
+    "assets/images/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/thumbnail_01.webp": "9c9ebf04e3cf139dc967794fe2e3a388fa76d1b5d1bde1ac8c88e839e966d902",
+    "locales/ko/assets.json": "3817d8c6389021c4f8fda2b8b3a17994520c6cc182aec70cd151d2a4fa2c4ec1",
+    "locales/ko/posts.json": "55bea8353424ad6ebea569672dc836f6782b7f837737853e4a282279ed086d17",
+    "locales/ko/posts/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication.html": "9d781c0e98f69f3617b50cfcd48f3ff81af7a637dc4b4e4413667f4942fd2caf",
+    "posts/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication.html": "9da7c9830bafc46cc9209973166a90e665b9dbaaa0d401037795fffc14ee82c0"
   },
   "verification": {
-    "local_publish_gate_sha256": "bf024ba38cbcbf13da89060ded20b6a104b2bb7d5b6609f70bd757758e080932",
-    "content_review_sha256": "674dde4499de914bdecf5efa3fed65a91a212ebf401506b6815721d21cb3ed5c",
+    "local_publish_gate_sha256": "85fe26990ac56c18ce90978ff7bca21a28d66d8b7dc5cfd3dce2da5fbbdef467",
+    "content_review_sha256": "5e309bf17adbc9e525d8832f79ed6d4f598ef1e431b2b7891c47e66468834604",
     "review_status": "PASS"
   }
 }

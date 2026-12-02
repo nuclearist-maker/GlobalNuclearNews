@@ -12928,5 +12928,20 @@
     "keywords": "펌프 없이 열을 옮기는 원자로: 히트파이프 초소형로 WAVE-MR의 검증 수준과 캐나다 인허가 heat-pipe microreactor WAVE-MR VEENA-Atomics Whistle LAB Orion-En C KRUSTY TRL CNSC vendor-design-review VDR licence-to-prepare-site e Vinci LANL nuclear",
     "en_sha256": "59cbba10efb8019eb7869dc4a12a0074a4a5ece0f1fc2164ddd4d00a6c4e52dd",
     "ko_sha256": "96bb1abc9b9cc9f72cfb1dc48297fc591f1e757328642b6f01a73f0035761411"
+  },
+  {
+    "title": "해양 원자력 규칙의 빈칸 정리: IAEA ATLAS 이행 과제와 Bluecore 부유식 원전 NRC 사전신청",
+    "date": "2026.12.02",
+    "displayDate": "2026.12.02",
+    "publishedAt": "2026-12-02T23:37:44Z",
+    "section": "news",
+    "category": "해양 원자력",
+    "summary": "배에 원자로를 싣거나 바다 위에 원전을 띄우려면 원자력 규칙과 해사 규칙이 같은 설비를 함께 다뤄야 합니다. 12월 2일 Devdiscourse 보도에 따르면 국제원자력기구(International Atomic Energy Agency, IAEA)는 해양 원자력 사업 ATLAS(Atomic Technologies Licensed for Applications at Sea)가 첫…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "해양 원자력 규칙의 빈칸 정리: IAEA ATLAS 이행 과제와 Bluecore 부유식 원전 NRC 사전신청 대표 이미지",
+    "url": "posts/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication.html",
+    "keywords": "해양 원자력 규칙의 빈칸 정리: IAEA ATLAS 이행 과제와 Bluecore 부유식 원전 NRC 사전신청 maritime-nuclear floating-nuclear-power-plant ATLAS IAEA IMO Nuclear-Code Bluecore Nautilus NRC USCG pre-application QAPD safeguards classification nuclear",
+    "en_sha256": "9da7c9830bafc46cc9209973166a90e665b9dbaaa0d401037795fffc14ee82c0",
+    "ko_sha256": "9d781c0e98f69f3617b50cfcd48f3ff81af7a637dc4b4e4413667f4942fd2caf"
   }
 ]
