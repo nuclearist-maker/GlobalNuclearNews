@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "A Reactor That Moves Heat Without Pumps: Test Evidence for the WAVE-MR Heat Pipe Microreactor and Canadian Licensing",
+    "date": "2026.12.01",
+    "displayDate": "2026.12.01",
+    "publishedAt": "2026-12-02T01:41:58Z",
+    "section": "news",
+    "category": "Advanced Reactors",
+    "summary": "Canada's VEENA Atomics and the South Korean companies WhistleLAB and Orion EnC announced a memorandum of understanding to co-develop the transportable WAVE-MR microreactor, which is at the pre-feasibility stage. Heat pipes move core heat without pumps through evaporation, condensation and capillary return through a wick. NASA's KRUSTY ran at over 4 kWt at 800 °C and was rated TRL 5, while high-fidelity cascade failure analysis and scaling literature are still lacking. In Canada, the next steps are the optional vendor design review and site-specific licensing.",
+    "thumbnail": "assets/images/news/2026-12-01-wave-mr-heat-pipe-microreactor-evidence/thumbnail_01.webp",
+    "thumbnailAlt": "A technician inspecting the welded ends of a heat pipe bundle prototype with a flashlight in an assembly hall, with a title plate reading heat pipe microreactor WAVE-MR, an MOU at the pre-feasibility stage, KRUSTY over 4 kWt at 800 °C and TRL 5, and VDR Phase 2 typically 12 to 18 months",
+    "url": "posts/news/2026-12-01-wave-mr-heat-pipe-microreactor-evidence.html",
+    "keywords": "heat-pipe microreactor WAVE-MR VEENA-Atomics Whistle LAB Orion-En C KRUSTY TRL CNSC vendor-design-review VDR licence-to-prepare-site e Vinci LANL nuclear"
+  },
+  {
     "title": "Lodz Letter of Intent on 2 to 4 BWRX-300 Units: District Heat Extraction and Siting Rules Near a City",
     "date": "2026.12.01",
     "displayDate": "2026.12.01",
@@ -24,6 +37,19 @@ const posts = [
     "thumbnailAlt": "An operator on a bridge above a blue-lit research reactor pool inspecting a test rig, with a title plate saying pellet barrier tests are added on top of particle data and three chips: particle data at 7.3 to 19.6% FIMA, a start expected in the second half of 2027, and UK CPF Step 2 running until 2030",
     "url": "posts/news/2026-12-01-kronos-fcm-triso-fuel-qualification.html",
     "keywords": "TRISO fuel-qualification irradiation-testing KRONOS-MMR FCM-fuel High-Flux-Reactor Petten NANO-Nuclear UKNNL coated-particle-fuel NRC burnup silicon-carbide HTGR nuclear"
+  },
+  {
+    "title": "Nuclear Security Filings Move to the Licensing Stages: Korea's Draft Decree and Rule Compared with US New Reactor Rules",
+    "date": "2026.12.01",
+    "displayDate": "2026.12.01",
+    "publishedAt": "2026-12-02T01:41:58Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "Draft amendments to Korea's enforcement decree and rule, issued as legislative notices in November 2026, move the filing of physical protection documents from 5 months before operation to the applications for standard design approval, a construction permit and an operating licence, and allow items unsuitable at the standard design and preliminary stages to be omitted. The US takes security plans with operating licence and combined license applications, and Part 53 requires safety and security to be considered together in design. The detailed drafting standards are left to an NSSC notice, and comments on the draft rule are open until 11 January 2027.",
+    "thumbnail": "assets/images/news/2026-12-01-korea-physical-protection-security-plan-design-stage/thumbnail_01.webp",
+    "thumbnailAlt": "Security staff inspecting a double security fence at a reactor site in the early morning, with a title plate saying security filings begin at the design stage and noting submission in 3 sets with licence applications, review within 24 months and comments on the draft rule until 11 January 2027",
+    "url": "posts/news/2026-12-01-korea-physical-protection-security-plan-design-stage.html",
+    "keywords": "physical-protection nuclear-security security-plan legislative-notice NSSC standard-design-approval construction-permit operating-licence design-basis-threat SMR NRC Part-53 10-CFR 3S nuclear"
   },
   {
     "title": "Temelín Unit 1 Loads 66 Westinghouse VVER-1000 Assemblies: New Spacer Grids, the Old Control Rod Problem and the Path to Approval",
