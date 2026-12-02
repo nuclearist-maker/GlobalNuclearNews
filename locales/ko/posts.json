@@ -12883,5 +12883,20 @@
     "keywords": "폴란드 우치시 BWRX-300 2~4기 검토 의향서: 지역난방 열 추출 계통과 도시 인접 입지 요건 Lodz BWRX-300 SMR district-heating cogeneration BWR direct-cycle turbine-extraction intermediate-loop emergency-planning-zone restricted-use-area Polish-Atomic-Law OSGE IAEA nuclear",
     "en_sha256": "7f803fa9409175fcb8a55ea3035db7e4f3f6bc0217bc9e8d5bdb8e92bfb08fa7",
     "ko_sha256": "7bb9d8bbcfe877b86a428072af134505c308ee424b0a9c1734cb70d88bb27fca"
+  },
+  {
+    "title": "TRISO 연료 인증 자료의 구성: KRONOS FCM 페텐 조사시험과 영국 피복입자연료 2단계",
+    "date": "2026.12.01",
+    "displayDate": "2026.12.01",
+    "publishedAt": "2026-12-02T00:34:56Z",
+    "section": "news",
+    "category": "핵연료주기",
+    "summary": "새 원자로 연료가 인허가 서류에 들어가려면 그 연료가 원자로 안에서 어떻게 버티는지 보여 주는 시험 자료가 있어야 합니다. 미국 나노 뉴클리어 에너지(NANO Nuclear Energy)는 2026년 12월 1일 네덜란드 페텐의 고중성자속로(High Flux Reactor, HFR)에서 KRONOS MMR(Micro Modular Reactor) 연료를 조사시험할 원자로 용량을…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-01-kronos-fcm-triso-fuel-qualification/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "TRISO 연료 인증 자료의 구성: KRONOS FCM 페텐 조사시험과 영국 피복입자연료 2단계 대표 이미지",
+    "url": "posts/news/2026-12-01-kronos-fcm-triso-fuel-qualification.html",
+    "keywords": "TRISO 연료 인증 자료의 구성: KRONOS FCM 페텐 조사시험과 영국 피복입자연료 2단계 TRISO fuel-qualification irradiation-testing KRONOS-MMR FCM-fuel High-Flux-Reactor Petten NANO-Nuclear UKNNL coated-particle-fuel NRC burnup silicon-carbide HTGR nuclear",
+    "en_sha256": "3613cc37e234b46c915728392a04dca16dcf714f76671359894823256bc4bd0b",
+    "ko_sha256": "6bcb177bfb5ed201fb69e9d601e4bae4bb5d27e142374b4ae246a243fcbecca5"
   }
 ]

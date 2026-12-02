@@ -13,6 +13,19 @@ const posts = [
     "keywords": "Lodz BWRX-300 SMR district-heating cogeneration BWR direct-cycle turbine-extraction intermediate-loop emergency-planning-zone restricted-use-area Polish-Atomic-Law OSGE IAEA nuclear"
   },
   {
+    "title": "The Data Behind TRISO Fuel Qualification: KRONOS FCM Testing in Petten and the UK Coated Particle Fuel Step 2",
+    "date": "2026.12.01",
+    "displayDate": "2026.12.01",
+    "publishedAt": "2026-12-02T00:34:56Z",
+    "section": "news",
+    "category": "Fuel Cycle",
+    "summary": "The NRC has accepted data on UCO TRISO particles tested at a compact-averaged 7.3 to 19.6% FIMA. KRONOS FCM places these particles in a SiC pellet, so the pellet barrier needs additional proof, and the NRC accepted the test methodology for it on 1 April 2025. Fuel qualification activities at the Petten HFR are expected to begin in the second half of 2027. An accident analysis methodology had not been submitted as of the April 2025 safety evaluation, and the UKNNL announcement gives no facility or schedule for irradiating UK CPF Step 2 fuel.",
+    "thumbnail": "assets/images/news/2026-12-01-kronos-fcm-triso-fuel-qualification/thumbnail_01.webp",
+    "thumbnailAlt": "An operator on a bridge above a blue-lit research reactor pool inspecting a test rig, with a title plate saying pellet barrier tests are added on top of particle data and three chips: particle data at 7.3 to 19.6% FIMA, a start expected in the second half of 2027, and UK CPF Step 2 running until 2030",
+    "url": "posts/news/2026-12-01-kronos-fcm-triso-fuel-qualification.html",
+    "keywords": "TRISO fuel-qualification irradiation-testing KRONOS-MMR FCM-fuel High-Flux-Reactor Petten NANO-Nuclear UKNNL coated-particle-fuel NRC burnup silicon-carbide HTGR nuclear"
+  },
+  {
     "title": "Temelín Unit 1 Loads 66 Westinghouse VVER-1000 Assemblies: New Spacer Grids, the Old Control Rod Problem and the Path to Approval",
     "date": "2026.11.30",
     "displayDate": "2026.11.30",

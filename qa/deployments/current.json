@@ -2,9 +2,9 @@
   "version": 1,
   "kind": "news-publication",
   "new_posts": [],
-  "base_commit": "f6195bc7745cb99bd1d41ab8763774b2197e08d1",
+  "base_commit": "4b2557ef0109eb3e1feb9dd8a91e87d1670773e6",
   "new_news_paths": [
-    "posts/news/2026-12-01-lodz-bwrx300-district-heating.html"
+    "posts/news/2026-12-01-kronos-fcm-triso-fuel-qualification.html"
   ],
   "changed_features": [
     {
@@ -24,24 +24,24 @@
     }
   ],
   "release_files": {
-    "assets/app.js": "5628c284f7fbaf0d9f30be971e99fe8947641433a21e4b4ae2d19a9cb91d0416",
-    "assets/images/ko/news/2026-12-01-lodz-bwrx300-district-heating/body_01.avif": "35562e0035d6e230bab50a10552c77c06cc25ce9d8feb5ce252bd1a7850403c8",
-    "assets/images/ko/news/2026-12-01-lodz-bwrx300-district-heating/body_02.avif": "f45ae6c9b6a9f06bba1d12d6972fb5d3444f2a0afe46f41f0b4a044d523df824",
-    "assets/images/ko/news/2026-12-01-lodz-bwrx300-district-heating/body_03.avif": "96e91a13d20d3b7aef59518b837cc67e94a2a9833f1a1098d729f8c2eaadc636",
-    "assets/images/ko/news/2026-12-01-lodz-bwrx300-district-heating/thumbnail_01.avif": "2bef7bc24d776577332fd81fb9daa5a4f8a9fa5bc70118cfe09e93ea70340abd",
-    "assets/images/ko/news/2026-12-01-lodz-bwrx300-district-heating/thumbnail_01.thumb.avif": "f78f922710194fd0391c45d5f908556aa6a37c6e691d61d890aec36612e01249",
-    "assets/images/news/2026-12-01-lodz-bwrx300-district-heating/body_01.webp": "64e169d895d1bb31083065a64616c8a21ec464d7f8418bd60f6ad5de084fccb5",
-    "assets/images/news/2026-12-01-lodz-bwrx300-district-heating/body_02.webp": "eaadbc9e14fbac60e0652428ad2f532b9c9e6874a8eef3d5cd394875ab09caa5",
-    "assets/images/news/2026-12-01-lodz-bwrx300-district-heating/body_03.webp": "08baa8b4541311c82c2effb2dd1a0c2ce9287e94f444719a4551ac8a0c5509e0",
-    "assets/images/news/2026-12-01-lodz-bwrx300-district-heating/thumbnail_01.webp": "4b8a3de95593213b43d302e44b789db88a88e483793f85d4674d6197e5d4e6e9",
-    "locales/ko/assets.json": "975c14a0f53bf4ae8ee9370d73920c76ca2a96a594be691e35a7b2160b0384ba",
-    "locales/ko/posts.json": "92488554049b8d32debf8c980bcc1f13f546615bbc2fae438b1656c64e6a7c96",
-    "locales/ko/posts/news/2026-12-01-lodz-bwrx300-district-heating.html": "7bb9d8bbcfe877b86a428072af134505c308ee424b0a9c1734cb70d88bb27fca",
-    "posts/news/2026-12-01-lodz-bwrx300-district-heating.html": "7f803fa9409175fcb8a55ea3035db7e4f3f6bc0217bc9e8d5bdb8e92bfb08fa7"
+    "assets/app.js": "e0045f9de735dd79a06eee88bbdb9b4e19170cee4ffe34b1116a43d9020a3a05",
+    "assets/images/ko/news/2026-12-01-kronos-fcm-triso-fuel-qualification/body_01.avif": "b9420181afa74ee3993ff53c425d600155d7bb3329dd02ea7901472c3ae0297a",
+    "assets/images/ko/news/2026-12-01-kronos-fcm-triso-fuel-qualification/body_02.avif": "53323e5058a2dc00bdc725c19e98a3124545dd2f8fd78dc20bbd2c7576d92f47",
+    "assets/images/ko/news/2026-12-01-kronos-fcm-triso-fuel-qualification/body_03.avif": "0d1d8150beeb0a140bf2c4d75e2b96dc212a26aae6ce0241c82f8fbde907fb5e",
+    "assets/images/ko/news/2026-12-01-kronos-fcm-triso-fuel-qualification/thumbnail_01.avif": "10f330a7d7c35118678088a76cbc7d13b665cda3dbdc0f2e28752152fb717d96",
+    "assets/images/ko/news/2026-12-01-kronos-fcm-triso-fuel-qualification/thumbnail_01.thumb.avif": "feedf30c0e22d25e368b598251a57e677dc04b5741260747e5a6641bb35fe4aa",
+    "assets/images/news/2026-12-01-kronos-fcm-triso-fuel-qualification/body_01.webp": "87da39ebc1c1b80423d803a03d3bff48d775c8a000dacd3abd6285c289dd6e1f",
+    "assets/images/news/2026-12-01-kronos-fcm-triso-fuel-qualification/body_02.webp": "93e0bc3c9ff6665c984e1cf39b7f967b9e1e6af3299966236cb6d6f59aacb570",
+    "assets/images/news/2026-12-01-kronos-fcm-triso-fuel-qualification/body_03.webp": "b3aaea516bf55433fb1243f6497def0ba3dbf243645323bb450cef553eab85c8",
+    "assets/images/news/2026-12-01-kronos-fcm-triso-fuel-qualification/thumbnail_01.webp": "33d79b3a6e001f6e7972766e73a5897d4f8cb57e3a9ba9433e1eec276a210fc4",
+    "locales/ko/assets.json": "53d58da867097c4590e4f41a0e9b8c19d9201b98a4db7c6fec560f811b00d048",
+    "locales/ko/posts.json": "98381a842b5d481159a7c73ec6d5cee35378b0d2fb2ac2c8c60bc3fdac26f849",
+    "locales/ko/posts/news/2026-12-01-kronos-fcm-triso-fuel-qualification.html": "6bcb177bfb5ed201fb69e9d601e4bae4bb5d27e142374b4ae246a243fcbecca5",
+    "posts/news/2026-12-01-kronos-fcm-triso-fuel-qualification.html": "3613cc37e234b46c915728392a04dca16dcf714f76671359894823256bc4bd0b"
   },
   "verification": {
-    "local_publish_gate_sha256": "9b38433b27c889ceea9127c657bf47814514c56ff708f5b8c89232275c9626a9",
-    "content_review_sha256": "308ee43b1e490ab3d2dbfc6e90a73fe73447c419aec176d6c1c4fd91c1346725",
+    "local_publish_gate_sha256": "32dd3825fce05d66c59ea1ff8b56043114cb3f2e6faf74e3199bbb17efc706c8",
+    "content_review_sha256": "d731c83ea3af8b7a09c01d5b1d14ff69ef906e2a099d5efa38824e85532e4b39",
     "review_status": "PASS"
   }
 }
