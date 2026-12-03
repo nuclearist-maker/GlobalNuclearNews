@@ -12988,5 +12988,35 @@
     "keywords": "강판콘크리트(SC) 원전 구조물, 목업 공정 단축 다음에 남은 설계기준·충전 확인 입증 steel-plate-composite SC-walls DP-SC mock-up construction-schedule infill-inspection non-destructive-testing AISC-N690 RG-1.243 BWRX-300 AP1000 Vogtle i-SMR KHNP nuclear",
     "en_sha256": "6a35feed9e11fe5839fa5103fa804fe54a84305184a44a2c318d58be2d6241df",
     "ko_sha256": "ec1fa32dce641dd0167fa73ffa2c5d39f45123c765f43ce3796eea6a6da34215"
+  },
+  {
+    "title": "브런즈윅 원전 80년 운전 신청, 원자로용기 72 EFPY 재계산과 차폐벽 콘크리트 감마선량",
+    "date": "2026.12.03",
+    "displayDate": "2026.12.03",
+    "publishedAt": "2026-12-03T17:55:35Z",
+    "section": "news",
+    "category": "정책 및 규제",
+    "summary": "미국 Duke Energy는 2026년 12월 2일 브런즈윅 원전 2기의 운전을 20년 더 늘리는 2차 운영허가갱신(Subsequent License Renewal, SLR) 신청서를 냈다고 발표했습니다. 승인되면 두 호기는 80년 운전 까지 허가를 받습니다. 그러려면 노심의 방사선이 원자로용기 강철과 주변 콘크리트에 쌓인 영향을 80년치로 다시 계산해야 합니다. 신청서는 원자로용기를…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-03-brunswick-80-year-renewal-vessel-shield-wall/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "브런즈윅 원전 80년 운전 신청, 원자로용기 72 EFPY 재계산과 차폐벽 콘크리트 감마선량 대표 이미지",
+    "url": "posts/news/2026-12-03-brunswick-80-year-renewal-vessel-shield-wall.html",
+    "keywords": "브런즈윅 원전 80년 운전 신청, 원자로용기 72 EFPY 재계산과 차폐벽 콘크리트 감마선량 subsequent-license-renewal 80-year-operation Brunswick reactor-vessel irradiation-embrittlement extended-beltline shield-wall-concrete gamma-dose aging-management TLAA EFPY SRP-SLR GALL-SLR NRC nuclear",
+    "en_sha256": "30db71b69b9c371b7c63698caa7dd250f0ccf9a872daf21a84fa36b838b8b7c7",
+    "ko_sha256": "1f70d192714f820947487969fdeefec4de4d21c7b458c7da81d4f0207e6139f6"
+  },
+  {
+    "title": "하틀풀 Xe-100, 영국 Advanced Nuclear Pipeline 첫 편입: 원칙적 지지로 열린 협의와 남은 결정",
+    "date": "2026.12.03",
+    "displayDate": "2026.12.03",
+    "publishedAt": "2026-12-03T17:55:35Z",
+    "section": "news",
+    "category": "정책 및 규제",
+    "summary": "영국 에너지안보·탄소중립부(Department for Energy Security and Net Zero, DESNZ)는 2026년 12월 3일 X-energy와 Centrica의 하틀풀(Hartlepool) 선진모듈원자로(Advanced Modular Reactor, AMR) 사업을 Advanced Nuclear Pipeline의 첫 편입 사업 으로 원칙적 지지했습니다. 민간 주도…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-03-hartlepool-xe100-pipeline-endorsement/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "하틀풀 Xe-100, 영국 Advanced Nuclear Pipeline 첫 편입: 원칙적 지지로 열린 협의와 남은 결정 대표 이미지",
+    "url": "posts/news/2026-12-03-hartlepool-xe100-pipeline-endorsement.html",
+    "keywords": "하틀풀 Xe-100, 영국 Advanced Nuclear Pipeline 첫 편입: 원칙적 지지로 열린 협의와 남은 결정 Hartlepool Xe-100 Advanced Nuclear Pipeline Advanced Nuclear Framework In Principle Endorsement X-energy Centrica Revenue Support Contract For Difference HILP National Wealth Fund Regulated Asset Base Generic Design Assessment ONR Nuclear Energy",
+    "en_sha256": "e57702ca3cdc653f2a81dfeaf4d8eb1b8f8beefe4d6a748b5224406171acd3f9",
+    "ko_sha256": "84999bb6d104e63729197a77b84b4178d9d6d83a7210a1ecbbcb4682a13497fd"
   }
 ]

@@ -1,5 +1,31 @@
 const posts = [
   {
+    "title": "Hartlepool Xe-100 Becomes the First UK Advanced Nuclear Pipeline Project: What the Endorsement Settles and What Remains Open",
+    "date": "2026.12.03",
+    "displayDate": "2026.12.03",
+    "publishedAt": "2026-12-03T17:55:35Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "On 3 December 2026 the UK's DESNZ gave in-principle endorsement to the X-energy and Centrica Hartlepool Xe-100 project as the first entrant to the Advanced Nuclear Pipeline. Pipeline projects can negotiate the terms of revenue support that applies once operating and of high-impact, low-probability risk protection with government, with the form and size of support set by contract after a financing review. The Framework assumes the developer bears most of the economic risks and costs, the Xe-100 design assessment usually takes about 4 years over 3 steps, and site licensing can run alongside it.",
+    "thumbnail": "assets/images/news/2026-12-03-hartlepool-xe100-pipeline-endorsement/thumbnail_01.webp",
+    "thumbnailAlt": "A gloved engineer in a bright fuel inspection room holding up one graphite pebble from a metal tray of spherical fuel, with a title plate reading Hartlepool Xe-100: first into the Pipeline, and noting 12 Xe-100 units at 960 MW, GDA in 3 steps over about 4 years, and site licensing alongside GDA",
+    "url": "posts/news/2026-12-03-hartlepool-xe100-pipeline-endorsement.html",
+    "keywords": "Hartlepool Xe-100 Advanced Nuclear Pipeline Advanced Nuclear Framework In Principle Endorsement X-energy Centrica Revenue Support Contract For Difference HILP National Wealth Fund Regulated Asset Base Generic Design Assessment ONR Nuclear Energy"
+  },
+  {
+    "title": "Brunswick's 80-Year License Application: Reactor Vessel Recalculated to 72 EFPY and Shield Wall Concrete Gamma Dose",
+    "date": "2026.12.03",
+    "displayDate": "2026.12.03",
+    "publishedAt": "2026-12-03T17:55:35Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "On 2 December 2026, Duke Energy announced a subsequent license renewal application to run the two Brunswick units for 80 years. Assuming a 2% uprate, the application recalculates the reactor vessel to 72 EFPY and reports a shield wall gamma dose at core mid-height of 2.11×10⁸ Gy for Unit 1, above the guidance threshold of 1×10⁸ Gy, while judging that region to be non-structural fill used only for shielding. On 24 November the NRC said its acceptance review was under way and that it will issue a review schedule once the application is docketed.",
+    "thumbnail": "assets/images/news/2026-12-03-brunswick-80-year-renewal-vessel-shield-wall/thumbnail_01.webp",
+    "thumbnailAlt": "Two workers in protective suits on the refuelling floor of a reactor building inspecting an open reactor vessel flange during an outage, with a title plate reading Brunswick at 80 years: two calculations, and noting the application for 80 years, the reactor vessel at 72 EFPY, a shield wall gamma dose above the threshold, and the NRC acceptance review under way",
+    "url": "posts/news/2026-12-03-brunswick-80-year-renewal-vessel-shield-wall.html",
+    "keywords": "subsequent-license-renewal 80-year-operation Brunswick reactor-vessel irradiation-embrittlement extended-beltline shield-wall-concrete gamma-dose aging-management TLAA EFPY SRP-SLR GALL-SLR NRC nuclear"
+  },
+  {
     "title": "Steel-Plate Composite Walls After KHNP's Mock-up: Design Code Conditions and Infill Inspection Still to Prove",
     "date": "2026.12.02",
     "displayDate": "2026.12.02",
