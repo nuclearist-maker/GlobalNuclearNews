@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "base_commit": "4daf012bf2682bff060fbd861d3fe3cabdf1a15c",
+  "base_commit": "1350e1f03b993420d428f27d54c33130ed1c2bf7",
   "release_files": {
-    "assets/app.js": "4f464e42a4962ad8ef685a7912610547d7719bdb5ab9388b03b10f18012c518f",
-    "assets/images/ko/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/body_01.avif": "c45c4cbe1c6cedb315a6cae1eae9d7364a61ecbe0b44cfd7f6df2d48d99540a3",
-    "assets/images/ko/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/body_02.avif": "ca325ae68246d743ea4088a3993d57b8c1c8459e856a533c71470e0fa49111c4",
-    "assets/images/ko/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/body_03.avif": "3e8cf592b52e6a189c7bb44059cc84a9839255d4589e983f9de2c66722e76b02",
-    "assets/images/ko/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/thumbnail_01.avif": "d48c46f5b27e968cada020b4f17fe8baa43a8f5083fe408cddb55e3f5fa6c8a7",
-    "assets/images/ko/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/thumbnail_01.thumb.avif": "6a182c34d3e471df060eab628a395a4a4ee9f09dc9dc605722414bbca8dbf331",
-    "assets/images/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/body_01.webp": "c2f3ad47ef47fd5ba622e3ab276a9cd5931069715b0865d00f1571159cf85378",
-    "assets/images/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/body_02.webp": "70ffd423dfc142c31db5b1d8023613f4b7c516c5a037c08d1a95a7d03d94e576",
-    "assets/images/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/body_03.webp": "539137994cf1347765722664b9a22edca5a1fd307da03d4cbbddc42a57869339",
-    "assets/images/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/thumbnail_01.webp": "3c9e807eec480a0b4f033e596feaccd95220fa99d61ce095401bcc4d35421aaf",
-    "locales/ko/assets.json": "6f3af0019dd9fa8c04e3021782e268c96a20822e69a3f7982410e81de0f2641e",
-    "locales/ko/posts.json": "160825728f872e9a39b0b0454d17eb5ae9c7d04c6db7a0ac8e19d753c5a27799",
-    "locales/ko/posts/news/2026-12-02-bn800-sodium-fast-reactor-operating-record.html": "606e6d60c154495ed6a718df1467eb30484e0d6aa2c3bb93f2d2f381ff4bd50d",
-    "posts/news/2026-12-02-bn800-sodium-fast-reactor-operating-record.html": "6d5a6162b4d0af7496cb82b3732479ed0fcd755f7788fecfa503253de61a3926",
-    "qa/deployments/current.json": "e6aaa54da5a1c281ec0064f987c186a4523f293e31943d804b85b57338f448e3"
+    "assets/app.js": "494ce22eef03fad79ded1162217f23b05f3b1616a3b92c53cc33bc2e1f62de54",
+    "assets/images/ko/news/2026-12-02-nuclear-lifecycle-campus-host-agreement-terms/body_01.avif": "f9af5b69cb6b23fd09b37ba40a6f45a4263f84f526598ee4bf55f34439ac2b04",
+    "assets/images/ko/news/2026-12-02-nuclear-lifecycle-campus-host-agreement-terms/body_02.avif": "4b7e28b9ba6b63ca07ee6e8922b536218525617ae1ff716c63af2b973b16b20b",
+    "assets/images/ko/news/2026-12-02-nuclear-lifecycle-campus-host-agreement-terms/body_03.avif": "c51865eb2d95f63112e5629e858e181809e320408326f81cc7023ad953bdd67d",
+    "assets/images/ko/news/2026-12-02-nuclear-lifecycle-campus-host-agreement-terms/thumbnail_01.avif": "cd9a22b16ef992104bb8d25c81437a6fffaa5f5febe1d1f864c3f0fe9fa14dd6",
+    "assets/images/ko/news/2026-12-02-nuclear-lifecycle-campus-host-agreement-terms/thumbnail_01.thumb.avif": "0f2e630011c6cccdee8636b86626014cdf131ffd411a8b108a13854d42d45dc8",
+    "assets/images/news/2026-12-02-nuclear-lifecycle-campus-host-agreement-terms/body_01.webp": "13c8a5cba0c70679d18d7f090bc2a3bca7f16d881ceeae00edd65610ff2830bb",
+    "assets/images/news/2026-12-02-nuclear-lifecycle-campus-host-agreement-terms/body_02.webp": "06efed237d2049f06ebc3695457bac570744964179af842acd7e0be5f76c3771",
+    "assets/images/news/2026-12-02-nuclear-lifecycle-campus-host-agreement-terms/body_03.webp": "12b204120345f14dc6155c6ef134749fd4745a046420c97f760964583dce6369",
+    "assets/images/news/2026-12-02-nuclear-lifecycle-campus-host-agreement-terms/thumbnail_01.webp": "4aeaf64e2b2fc790a6383e8ac95b05f1bf061101181faa250fb3d39c2e563a84",
+    "locales/ko/assets.json": "cc1ddd0dcf493d987e9a390c1a06b1aaca1cfd8fe030e2ff85570e029583ccbf",
+    "locales/ko/posts.json": "15530d377cec53a23ce7e3486b6db4d1309d9408fa8acce9d4ed6b7ef0fac371",
+    "locales/ko/posts/news/2026-12-02-nuclear-lifecycle-campus-host-agreement-terms.html": "76716b6c4e6ac2be797f502ed4dfc306e18d1bcd763c0385422a0577070bd863",
+    "posts/news/2026-12-02-nuclear-lifecycle-campus-host-agreement-terms.html": "1b64eb40d2553a1ddb25a2b0401ea6b791c016113feda4f08f99586675c48744",
+    "qa/deployments/current.json": "da5c9e256d21ea7438e9b92258e70277aa1cae570fe76077df3e1e759d75dcf1"
   },
   "verification": {
-    "local_publish_gate_sha256": "2f44a7b3ecd70b253e36df84aa2291d60aaf7781cde8dc17b3aa2499e7fe6626",
-    "independent_review_sha256": "dac05a10ffd802ce9200f6ee6cc048291c4b08fe05f9a362b7543e04611aed69",
-    "reviewed_release_sha256": "08a139e0ba387404fe645da75835c28b7f2a2186349449028f75610c08c1077a"
+    "local_publish_gate_sha256": "a13c23fdd6068657d043534e9ba42007b214e8266958387dccfadad6e1eb4722",
+    "independent_review_sha256": "8c7ceeded9a1cd72992027f8b697a5bb1ba2a0e09d9a25429087f888445d8629",
+    "reviewed_release_sha256": "100b0994727563830a6d0483671a9d78c823ec03f4d334cd91ac2c7fed6173c5"
   }
 }

@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "US Nuclear Lifecycle Innovation Campus Host Agreements: Out-of-State Spent Fuel Terms and the NRC Licensing Split",
+    "date": "2026.12.02",
+    "displayDate": "2026.12.02",
+    "publishedAt": "2026-12-03T03:53:21Z",
+    "section": "news",
+    "category": "Fuel Cycle",
+    "summary": "On 1 December 2026 the US Department of Energy (DOE) said it is drafting Host Agreements for Nuclear Lifecycle Innovation Campuses with Utah, Tennessee and Oklahoma. The signed memoranda make acceptance of out-of-state spent fuel a term of the agreement and condition the agreement on new federal and state legislation. The NRC licenses enrichment, reprocessing, Part 72 storage and disposal, while Agreement States handle small quantities of nuclear material and byproduct material. The memoranda let either party terminate on 30 days' written notice if no agreement was executed by 30 September 2026; that date has passed, and neither the agreement text nor any compensation terms have been published.",
+    "thumbnail": "assets/images/news/2026-12-02-nuclear-lifecycle-campus-host-agreement-terms/thumbnail_01.webp",
+    "thumbnailAlt": "Surveyors measuring ground beside a concrete pad of spent fuel storage casks in dry country at dusk, with a title plate on host agreements and out-of-state spent fuel and chips for out-of-state spent fuel, NRC licensing of storage and disposal facilities, and terminable if unsigned by 30 September",
+    "url": "posts/news/2026-12-02-nuclear-lifecycle-campus-host-agreement-terms.html",
+    "keywords": "nuclear-lifecycle-innovation-campus host-agreement spent-fuel MOU DOE NRC Agreement-State reprocessing enrichment HLW NWPA Oklahoma Tennessee Utah nuclear"
+  },
+  {
     "title": "Filling Gaps in Maritime Nuclear Rules: IAEA ATLAS Tasks and Bluecore's NRC Pre-Application for a Floating Plant",
     "date": "2026.12.02",
     "displayDate": "2026.12.02",
