@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "Steel-Plate Composite Walls After KHNP's Mock-up: Design Code Conditions and Infill Inspection Still to Prove",
+    "date": "2026.12.02",
+    "displayDate": "2026.12.02",
+    "publishedAt": "2026-12-03T12:09:43Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "KHNP announced on 30 November 2026 that a full-scale steel-plate composite (SC) mock-up at Shin Hanul Units 3 and 4 cut the schedule by up to 40% compared with reinforced concrete. The figure is a mock-up level comparison, and the items compared have not been confirmed. In the US, safety-related SC walls follow AISC N690-18 Appendix N9 under the conditions of RG 1.243, which is guidance, and in September 2025 the NRC conditionally accepted the updated BWRX-300 DP-SC design methodology. Impact-Echo could not reproducibly find defects in the Vogtle mock-up, and the BWRX-300 infill inspection plan will be reviewed with a licence application.",
+    "thumbnail": "assets/images/news/2026-12-02-steel-concrete-sc-wall-licensing-conditions/thumbnail_01.webp",
+    "thumbnailAlt": "Two workers on a cloudy afternoon checking the top of a wall module made of two stud-lined steel plates in a mock-up area of a nuclear construction site, with a title plate reading SC walls: after the mock-up, licensing, and noting up to 40% less construction time at mock-up scale, proving RG 1.243 conditions, and the infill inspection plan reviewed later",
+    "url": "posts/news/2026-12-02-steel-concrete-sc-wall-licensing-conditions.html",
+    "keywords": "steel-plate-composite SC-walls DP-SC mock-up construction-schedule infill-inspection non-destructive-testing AISC-N690 RG-1.243 BWRX-300 AP1000 Vogtle i-SMR KHNP nuclear"
+  },
+  {
     "title": "US Nuclear Lifecycle Innovation Campus Host Agreements: Out-of-State Spent Fuel Terms and the NRC Licensing Split",
     "date": "2026.12.02",
     "displayDate": "2026.12.02",

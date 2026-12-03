@@ -12973,5 +12973,20 @@
     "keywords": "미국 핵수명주기혁신캠퍼스 호스트 협약 초안: 주 밖 사용후핵연료 수용 조건과 NRC 인허가 분담 nuclear-lifecycle-innovation-campus host-agreement spent-fuel MOU DOE NRC Agreement-State reprocessing enrichment HLW NWPA Oklahoma Tennessee Utah nuclear",
     "en_sha256": "1b64eb40d2553a1ddb25a2b0401ea6b791c016113feda4f08f99586675c48744",
     "ko_sha256": "76716b6c4e6ac2be797f502ed4dfc306e18d1bcd763c0385422a0577070bd863"
+  },
+  {
+    "title": "강판콘크리트(SC) 원전 구조물, 목업 공정 단축 다음에 남은 설계기준·충전 확인 입증",
+    "date": "2026.12.02",
+    "displayDate": "2026.12.02",
+    "publishedAt": "2026-12-03T12:09:43Z",
+    "section": "news",
+    "category": "정책 및 규제",
+    "summary": "한국수력원자력(한수원)은 2026년 11월 30일 신한울 3·4호기 건설현장에서 강판콘크리트(Steel-plate Composite, SC) 구조의 실대형 목업(mock-up) 완료식을 열고, 철근콘크리트(Reinforced Concrete, RC) 공법보다 공정을 최대 40% 단축 하는 효과를 확인했다고 발표했습니다. 한수원은 이 기술을 혁신형 소형모듈원자로(innovative…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-02-steel-concrete-sc-wall-licensing-conditions/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "강판콘크리트(SC) 원전 구조물, 목업 공정 단축 다음에 남은 설계기준·충전 확인 입증 대표 이미지",
+    "url": "posts/news/2026-12-02-steel-concrete-sc-wall-licensing-conditions.html",
+    "keywords": "강판콘크리트(SC) 원전 구조물, 목업 공정 단축 다음에 남은 설계기준·충전 확인 입증 steel-plate-composite SC-walls DP-SC mock-up construction-schedule infill-inspection non-destructive-testing AISC-N690 RG-1.243 BWRX-300 AP1000 Vogtle i-SMR KHNP nuclear",
+    "en_sha256": "6a35feed9e11fe5839fa5103fa804fe54a84305184a44a2c318d58be2d6241df",
+    "ko_sha256": "ec1fa32dce641dd0167fa73ffa2c5d39f45123c765f43ce3796eea6a6da34215"
   }
 ]
