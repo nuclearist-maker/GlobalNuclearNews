@@ -12943,5 +12943,20 @@
     "keywords": "해양 원자력 규칙의 빈칸 정리: IAEA ATLAS 이행 과제와 Bluecore 부유식 원전 NRC 사전신청 maritime-nuclear floating-nuclear-power-plant ATLAS IAEA IMO Nuclear-Code Bluecore Nautilus NRC USCG pre-application QAPD safeguards classification nuclear",
     "en_sha256": "9da7c9830bafc46cc9209973166a90e665b9dbaaa0d401037795fffc14ee82c0",
     "ko_sha256": "9d781c0e98f69f3617b50cfcd48f3ff81af7a637dc4b4e4413667f4942fd2caf"
+  },
+  {
+    "title": "러시아 BN-800 고속로 운전 실적: 정격 출력은 도달, 연간 부하율은 설계 85% 아래",
+    "date": "2026.12.02",
+    "displayDate": "2026.12.02",
+    "publishedAt": "2026-12-03T01:36:37Z",
+    "section": "news",
+    "category": "차세대 원자로",
+    "summary": "러시아 벨로야르스크 원전 4호기 BN-800은 지금 운전 중인 소듐냉각 고속로 가운데 출력이 가장 크고, 국제원자력기구(International Atomic Energy Agency, IAEA)의 2025년 11월 자료에서 상업 단계로 분류된 유일한 소듐냉각 고속로입니다. Rosatom은 이 원자로를 사용후핵연료에서 플루토늄 등을 회수해 다시 쓰는 폐쇄 핵연료주기(Closed…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "러시아 BN-800 고속로 운전 실적: 정격 출력은 도달, 연간 부하율은 설계 85% 아래 대표 이미지",
+    "url": "posts/news/2026-12-02-bn800-sodium-fast-reactor-operating-record.html",
+    "keywords": "러시아 BN-800 고속로 운전 실적: 정격 출력은 도달, 연간 부하율은 설계 85% 아래 BN-800 sodium-cooled-fast-reactor fast-reactor load-factor forced-loss-rate closed-fuel-cycle Rosatom Rosenergoatom Beloyarsk BN-1200M BREST-OD-300 IAEA PRIS KIUM nuclear",
+    "en_sha256": "6d5a6162b4d0af7496cb82b3732479ed0fcd755f7788fecfa503253de61a3926",
+    "ko_sha256": "606e6d60c154495ed6a718df1467eb30484e0d6aa2c3bb93f2d2f381ff4bd50d"
   }
 ]

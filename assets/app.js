@@ -13,6 +13,19 @@ const posts = [
     "keywords": "maritime-nuclear floating-nuclear-power-plant ATLAS IAEA IMO Nuclear-Code Bluecore Nautilus NRC USCG pre-application QAPD safeguards classification nuclear"
   },
   {
+    "title": "Russia's BN-800 Fast Reactor Record: Full Power Reached, Annual Load Factor Below the 85% Design Target",
+    "date": "2026.12.02",
+    "displayDate": "2026.12.02",
+    "publishedAt": "2026-12-03T01:36:37Z",
+    "section": "news",
+    "category": "Advanced Reactors",
+    "summary": "BN-800, unit 4 of Russia's Beloyarsk plant, reached full rated power and entered commercial operation in 2016, but its IAEA PRIS annual load factor peaked at 82.39% in 2020, short of the 85% design capacity factor, and fell from 72.04% in 2022 to 62.64% in 2025. The equipment behind the forced losses in 2021 and 2023-2025 is not identified in the reviewed sources. Rosatom is aiming for a construction licence for the follow-on BN-1200M in spring 2027, and the review material for that licence will show how BN-800 experience feeds into the design.",
+    "thumbnail": "assets/images/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/thumbnail_01.webp",
+    "thumbnailAlt": "Operators checking a refuelling machine beside the circular top cover of a reactor hall, with a title plate saying BN-800's load factor fell after it reached full power and noting a 544-day physical start-up, a design KIUM of 85% and a 2025 load factor of 62.64%",
+    "url": "posts/news/2026-12-02-bn800-sodium-fast-reactor-operating-record.html",
+    "keywords": "BN-800 sodium-cooled-fast-reactor fast-reactor load-factor forced-loss-rate closed-fuel-cycle Rosatom Rosenergoatom Beloyarsk BN-1200M BREST-OD-300 IAEA PRIS KIUM nuclear"
+  },
+  {
     "title": "A Reactor That Moves Heat Without Pumps: Test Evidence for the WAVE-MR Heat Pipe Microreactor and Canadian Licensing",
     "date": "2026.12.01",
     "displayDate": "2026.12.01",

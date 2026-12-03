@@ -2,9 +2,9 @@
   "version": 1,
   "kind": "news-publication",
   "new_posts": [],
-  "base_commit": "97d245296d4c2b6c3869850fcb6fb7dfdfb4236d",
+  "base_commit": "4daf012bf2682bff060fbd861d3fe3cabdf1a15c",
   "new_news_paths": [
-    "posts/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication.html"
+    "posts/news/2026-12-02-bn800-sodium-fast-reactor-operating-record.html"
   ],
   "changed_features": [
     {
@@ -24,24 +24,24 @@
     }
   ],
   "release_files": {
-    "assets/app.js": "6576a06fbe82f9fda17562e50bc480683a34921950015e09309b697dc26a6cfc",
-    "assets/images/ko/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/body_01.avif": "5563a6c80f7163b326c61ed104cc7991e7c53efb18f070316e7a02e5247dcafb",
-    "assets/images/ko/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/body_02.avif": "ca3588d5e2eecc71f3a25e79a5cfb8b68738fcc84b6fa9a809bd92f536328a84",
-    "assets/images/ko/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/body_03.avif": "e21b3b98a9879a23493216cfb11a152c3ed8ebd83f1a11dea7903b9c47ba89e8",
-    "assets/images/ko/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/thumbnail_01.avif": "a69fb9803cd05ccef38f2e8d5d7add531896db5c569faf149957a9684ad1dd05",
-    "assets/images/ko/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/thumbnail_01.thumb.avif": "62c52e3118f8c7d488e2ece6ba41222dd7fb8b0eb8a90b4a552ce8a79efd40a8",
-    "assets/images/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/body_01.webp": "66eccfc03507defe5fbcae2cea3bffdd6ae87f8d5edfc76c857bdcb4e0b07145",
-    "assets/images/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/body_02.webp": "766b5d2ac06ea92e74f3bf448c9ac50f1c1d9c32fe082cc7aea2c13c3d4f58b6",
-    "assets/images/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/body_03.webp": "ae17a12176152ad0dbae97e756b8c250faec0b5e24bc3671df4f11909162fb5b",
-    "assets/images/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication/thumbnail_01.webp": "9c9ebf04e3cf139dc967794fe2e3a388fa76d1b5d1bde1ac8c88e839e966d902",
-    "locales/ko/assets.json": "3817d8c6389021c4f8fda2b8b3a17994520c6cc182aec70cd151d2a4fa2c4ec1",
-    "locales/ko/posts.json": "55bea8353424ad6ebea569672dc836f6782b7f837737853e4a282279ed086d17",
-    "locales/ko/posts/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication.html": "9d781c0e98f69f3617b50cfcd48f3ff81af7a637dc4b4e4413667f4942fd2caf",
-    "posts/news/2026-12-02-maritime-nuclear-atlas-floating-plant-preapplication.html": "9da7c9830bafc46cc9209973166a90e665b9dbaaa0d401037795fffc14ee82c0"
+    "assets/app.js": "4f464e42a4962ad8ef685a7912610547d7719bdb5ab9388b03b10f18012c518f",
+    "assets/images/ko/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/body_01.avif": "c45c4cbe1c6cedb315a6cae1eae9d7364a61ecbe0b44cfd7f6df2d48d99540a3",
+    "assets/images/ko/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/body_02.avif": "ca325ae68246d743ea4088a3993d57b8c1c8459e856a533c71470e0fa49111c4",
+    "assets/images/ko/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/body_03.avif": "3e8cf592b52e6a189c7bb44059cc84a9839255d4589e983f9de2c66722e76b02",
+    "assets/images/ko/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/thumbnail_01.avif": "d48c46f5b27e968cada020b4f17fe8baa43a8f5083fe408cddb55e3f5fa6c8a7",
+    "assets/images/ko/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/thumbnail_01.thumb.avif": "6a182c34d3e471df060eab628a395a4a4ee9f09dc9dc605722414bbca8dbf331",
+    "assets/images/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/body_01.webp": "c2f3ad47ef47fd5ba622e3ab276a9cd5931069715b0865d00f1571159cf85378",
+    "assets/images/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/body_02.webp": "70ffd423dfc142c31db5b1d8023613f4b7c516c5a037c08d1a95a7d03d94e576",
+    "assets/images/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/body_03.webp": "539137994cf1347765722664b9a22edca5a1fd307da03d4cbbddc42a57869339",
+    "assets/images/news/2026-12-02-bn800-sodium-fast-reactor-operating-record/thumbnail_01.webp": "3c9e807eec480a0b4f033e596feaccd95220fa99d61ce095401bcc4d35421aaf",
+    "locales/ko/assets.json": "6f3af0019dd9fa8c04e3021782e268c96a20822e69a3f7982410e81de0f2641e",
+    "locales/ko/posts.json": "160825728f872e9a39b0b0454d17eb5ae9c7d04c6db7a0ac8e19d753c5a27799",
+    "locales/ko/posts/news/2026-12-02-bn800-sodium-fast-reactor-operating-record.html": "606e6d60c154495ed6a718df1467eb30484e0d6aa2c3bb93f2d2f381ff4bd50d",
+    "posts/news/2026-12-02-bn800-sodium-fast-reactor-operating-record.html": "6d5a6162b4d0af7496cb82b3732479ed0fcd755f7788fecfa503253de61a3926"
   },
   "verification": {
-    "local_publish_gate_sha256": "85fe26990ac56c18ce90978ff7bca21a28d66d8b7dc5cfd3dce2da5fbbdef467",
-    "content_review_sha256": "5e309bf17adbc9e525d8832f79ed6d4f598ef1e431b2b7891c47e66468834604",
+    "local_publish_gate_sha256": "c27b513887f330d5bd7f3d564b9a448765df1b4e43d814ee2f931d3992eced42",
+    "content_review_sha256": "97076bc19a1e81cfcc0a832f8e44349e879cce35b67d8c438e1831077e0ba95a",
     "review_status": "PASS"
   }
 }
