@@ -1,5 +1,44 @@
 const posts = [
   {
+    "title": "Ocean Atomics' Navy Research Pact for a Floating Plant and a US Licensing Exercise for Ship SMRs",
+    "date": "2026.12.03",
+    "displayDate": "2026.12.03",
+    "publishedAt": "2026-12-03T18:45:54Z",
+    "section": "news",
+    "category": "Marine Nuclear",
+    "summary": "On 2 December 2026, floating nuclear plant developer Ocean Atomics announced $75 million in seed funding and a CRADA with Naval Reactors and a Navy research center to study floating nuclear platforms for Navy installations. Its OAR-1 is a 50 MWe PWR on low-enriched uranium, and its regulatory engagement plan with the NRC targets initial commercial operations in 2032. According to a 1 December report, the U.S. Center for Maritime Innovation has launched an approval pathway exercise for ship SMRs with MARAD, the NRC and the Coast Guard, plus route and port assessments.",
+    "thumbnail": "assets/images/news/2026-12-03-ocean-atomics-oar1-navy-pact-ship-smr-exercise/thumbnail_01.webp",
+    "thumbnailAlt": "A Navy base pier at dusk with thick cables running from a shore power box to a moored grey ship, overlaid with a title plate reading Floating Nuclear: Navy research and approval pathways, and noting $75 million in seed funding, a 2032 initial commercial operation target and an exercise with MARAD, the NRC and the Coast Guard",
+    "url": "posts/news/2026-12-03-ocean-atomics-oar1-navy-pact-ship-smr-exercise.html",
+    "keywords": "maritime-nuclear floating-nuclear-plant Ocean-Atomics OAR-1 Naval-Reactors CRADA PWR LEU regulatory-engagement-plan USCMI MARAD ship-SMR Coast-Guard NRC nuclear"
+  },
+  {
+    "title": "Load-Following Nuclear Plants: From Xenon and Axial Power Control to Korea's Licence Amendment",
+    "date": "2026.12.03",
+    "displayDate": "2026.12.03",
+    "publishedAt": "2026-12-03T18:45:54Z",
+    "section": "news",
+    "category": "Large Reactors",
+    "summary": "KHNP said on 3 December 2026 that its 20 core technologies include developing and commercialising flexible operation of nuclear plants. Lowering output makes xenon (Xe-135) peak about 7-8 hours later and shifts the axial power shape, which EDF has managed with grey-rod mode G and AO band limits. The APR1400 includes 22,000 daily load-follow cycles over its 60-year design life in component design, yet its US design certification was requested for baseload operation. In Korea the path is an operating licence amendment under Article 20 of the Nuclear Safety Act, with accident analyses and technical specifications revised once the operating range is set.",
+    "thumbnail": "assets/images/news/2026-12-03-load-following-xenon-axial-power-amendment/thumbnail_01.webp",
+    "thumbnailAlt": "Two operators at a control panel in a dimly lit nuclear main control room adjusting output while watching monitoring screens, with a title plate reading Load following hinges on xenon and power shape, and noting 22,000 cycles over 60 years in the APR1400 design, US certification requested for baseload, and an operating licence amendment in Korea",
+    "url": "posts/news/2026-12-03-load-following-xenon-axial-power-amendment.html",
+    "keywords": "load-following flexible-operation xenon-135 axial-offset axial-power-distribution grey-rods PSCEA APR1400 OPR1000 EDF licence-amendment technical-specifications NSSC KHNP nuclear"
+  },
+  {
+    "title": "Korea's Reactor Design Pre-Review Takes Effect: Results Feed into the Main Review, Non-Light-Water Application Expected in Early 2027",
+    "date": "2026.12.03",
+    "displayDate": "2026.12.03",
+    "publishedAt": "2026-12-03T18:45:54Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "Article 100-2 of Korea's Nuclear Safety Act, in force since 20 November 2026, lets developers have a reactor design pre-reviewed before applying for a construction permit or standard design approval. If an application is suitable, the NSSC sets a pre-review plan, reviews documents and holds meetings, sends the results in writing and must consider them in the main review. The law sets no processing deadline; the duration follows the schedule in each plan. The NSSC has budgeted KRW 2.7 billion for the pre-review of a non-light-water design a developer plans to submit in early 2027.",
+    "thumbnail": "assets/images/news/2026-12-03-korea-design-prereview-system-in-force/thumbnail_01.webp",
+    "thumbnailAlt": "Two reviewers and two developer engineers seated across a meeting table with thick design reports open in a regulator's meeting room on a cloudy afternoon, with a title plate reading Korea's reactor design pre-review takes effect and noting in force from 20 November 2026, results considered in the main review, and a non-light-water application expected in early 2027",
+    "url": "posts/news/2026-12-03-korea-design-prereview-system-in-force.html",
+    "keywords": "design-pre-review reactor-design-review Nuclear-Safety-Act NSSC non-LWR SMR licensing standard-design-approval construction-permit i-SMR KINS NRC topical-report CNSC nuclear"
+  },
+  {
     "title": "Hartlepool Xe-100 Becomes the First UK Advanced Nuclear Pipeline Project: What the Endorsement Settles and What Remains Open",
     "date": "2026.12.03",
     "displayDate": "2026.12.03",
