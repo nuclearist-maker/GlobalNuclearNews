@@ -13078,5 +13078,35 @@
     "keywords": "하마오카 원전 기준지진동 데이터 부정, 규제위 사무국 ‘최악 수준’ 잠정평가와 남은 절차 Hamaoka design-basis-ground-motion data-fraud seismic-design NRA Nuclear-Regulation-Authority severity-level nuclear-regulatory-inspection safety-regulations Chubu-Electric BWR restart-review Japan nuclear",
     "en_sha256": "f8a39edcf5735bcc29984495920b0eb58f98102bb17bae52bd6223f62aa84d19",
     "ko_sha256": "c4b3b58d7e27eae16f16219024625874971aa2cc03dcf280f1d2a1db8e502ebb"
+  },
+  {
+    "title": "Antares·ConverDyn 우라늄 변환 계약과 초소형로 연료 공급망의 단계별 계약 구조",
+    "date": "2026.12.04",
+    "displayDate": "2026.12.04",
+    "publishedAt": "2026-12-04T16:13:49Z",
+    "section": "news",
+    "category": "핵연료주기",
+    "summary": "초소형 원자로(microreactor)가 일정대로 전기를 만들려면 원자로만큼 연료도 제때 준비돼야 합니다. 미국 초소형로 개발사 Antares는 2026년 12월 2일 ConverDyn과 원자로 20기 넘게 연료를 댈 만큼의 천연우라늄 조달과 육불화우라늄(uranium hexafluoride, UF6) 변환 서비스 계약 을 맺었다고 발표했습니다. 올해 맺은 농축·성형가공 계약에 이…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-04-antares-converdyn-uf6-conversion-fuel-chain/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "Antares·ConverDyn 우라늄 변환 계약과 초소형로 연료 공급망의 단계별 계약 구조 대표 이미지",
+    "url": "posts/news/2026-12-04-antares-converdyn-uf6-conversion-fuel-chain.html",
+    "keywords": "Antares·ConverDyn 우라늄 변환 계약과 초소형로 연료 공급망의 단계별 계약 구조 uranium-conversion UF6 natural-uranium fuel-supply-chain Antares Conver Dyn Metropolis-Works HALEU TRISO enrichment fuel-fabrication Urenco Centrus microreactor nuclear",
+    "en_sha256": "ddd9d7d9abe0c1e50fdf5e3b6818272bc5526d1e58a3c2c668ace7242006a478",
+    "ko_sha256": "aff289cde958b75dc99fb1458c17561403fe9ea058c106a1f9d12a9c47cd3f40"
+  },
+  {
+    "title": "Origin Nuclear의 영국 SMR 운영 합작과 ONR 부지 허가자가 갖출 지배력·역량 요건",
+    "date": "2026.12.04",
+    "displayDate": "2026.12.04",
+    "publishedAt": "2026-12-04T16:13:49Z",
+    "section": "news",
+    "category": "정책 및 규제",
+    "summary": "캐나다 온타리오주는 2026년 12월 2일 Ontario Power Generation(OPG)의 새 자회사 Origin Nuclear를 통해 영국에 계획된 소형모듈원자로(Small Modular Reactor, SMR) 14기를 운영하고 폴란드의 최대 24기 건설을 지원하는 협약을 맺었다고 발표했습니다. 원전을 개발하는 회사와 운전하는 회사가 나뉘면, 어느 법인이 영국 원자력 부지…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-04-origin-nuclear-uk-smr-operator-licensee-requirements/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "Origin Nuclear의 영국 SMR 운영 합작과 ONR 부지 허가자가 갖출 지배력·역량 요건 대표 이미지",
+    "url": "posts/news/2026-12-04-origin-nuclear-uk-smr-operator-licensee-requirements.html",
+    "keywords": "Origin Nuclear의 영국 SMR 운영 합작과 ONR 부지 허가자가 갖출 지배력·역량 요건 Nuclear Site Licence Operator Model ONR Origin Nuclear OPG SGE BWRX-300 SMR Controlling Mind Intelligent Customer Licence Conditions Shadow Working GDA Darlington Nuclear Energy",
+    "en_sha256": "ad6f787691b7c44130ede5b4bb68ddc759ece33bd27d6ccaae55adc417167cf3",
+    "ko_sha256": "54dae4afc2a547872a9420b5bc9425cebeba0819a2916b61de1d12579d4ac0e1"
   }
 ]

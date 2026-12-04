@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "Origin Nuclear's UK SMR Operating Venture and the Control and Capability the ONR Requires of a Site Licensee",
+    "date": "2026.12.04",
+    "displayDate": "2026.12.04",
+    "publishedAt": "2026-12-04T16:13:49Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "Ontario announced on 2 December 2026 an agreement, made through the OPG subsidiary Origin Nuclear, to operate 14 SMRs in the UK, and SGE's UK project company and Origin signed a letter of intent on 22 October 2026 to set up an operating joint venture. The joint venture's shareholdings and the licence applicant are not given in the archived announcements. The ONR requires a licensee to be a controlling mind separate from its parents with intelligent customer capability, and staged compliance arrangements for 36 licence conditions: 8 building block conditions (Group 1A) at application, some (Group 1) at grant and the rest when needed for commissioning and operation. A site licence cannot be transferred.",
+    "thumbnail": "assets/images/news/2026-12-04-origin-nuclear-uk-smr-operator-licensee-requirements/thumbnail_01.webp",
+    "thumbnailAlt": "Two people working an SMR control console while a third looks on in a simulator room, with a title plate reading UK SMR operating venture and licensee requirements and noting the operating joint venture at letter of intent stage, proving independent authority and responsibility, and staged preparation of 36 licence conditions",
+    "url": "posts/news/2026-12-04-origin-nuclear-uk-smr-operator-licensee-requirements.html",
+    "keywords": "Nuclear Site Licence Operator Model ONR Origin Nuclear OPG SGE BWRX-300 SMR Controlling Mind Intelligent Customer Licence Conditions Shadow Working GDA Darlington Nuclear Energy"
+  },
+  {
     "title": "Hamaoka Seismic Data Fraud: The NRA Secretariat's Provisional ‘Worst Level’ Rating and the Steps Ahead",
     "date": "2026.12.04",
     "displayDate": "2026.12.04",
@@ -11,6 +24,19 @@ const posts = [
     "thumbnailAlt": "An inspector turning through files beside sealed document boxes on a long table in an inspection room in late afternoon light, with a title plate reading Hamaoka seismic data fraud provisionally rated worst level, and noting the worst of four levels, 69 data sets rewritten and the review of Units 3 and 4",
     "url": "posts/news/2026-12-04-hamaoka-seismic-data-severity-provisional.html",
     "keywords": "Hamaoka design-basis-ground-motion data-fraud seismic-design NRA Nuclear-Regulation-Authority severity-level nuclear-regulatory-inspection safety-regulations Chubu-Electric BWR restart-review Japan nuclear"
+  },
+  {
+    "title": "Antares and ConverDyn: Uranium Conversion and the Stage-by-Stage Fuel Contracts Behind a Microreactor",
+    "date": "2026.12.04",
+    "displayDate": "2026.12.04",
+    "publishedAt": "2026-12-04T16:13:49Z",
+    "section": "news",
+    "category": "Fuel Cycle",
+    "summary": "On 2 December 2026, Antares announced an agreement with ConverDyn for enough natural uranium to fuel more than 20 reactors plus UF6 conversion services. ConverDyn markets all UF6 from Metropolis Works, the only UF6 conversion facility in the United States. Antares now has contracts for conversion with ConverDyn, enrichment with Centrus, General Matter and Urenco, and fabrication with BWXT and Standard Nuclear, and the company describes itself as the first advanced reactor developer to invest across the fuel supply chain. It targets electricity from Mark-1 in 2027 and first customer deployments in 2028.",
+    "thumbnail": "assets/images/news/2026-12-04-antares-converdyn-uf6-conversion-fuel-chain/thumbnail_01.webp",
+    "thumbnailAlt": "At dusk in a conversion plant yard, a worker checks the valve cap of large steel cylinders lined up on cradles, under a title plate reading Microreactor fuel, now contracted through conversion, with natural uranium for more than 20 reactors, Mark-1 electricity targeted for 2027 and first deployments targeted for 2028",
+    "url": "posts/news/2026-12-04-antares-converdyn-uf6-conversion-fuel-chain.html",
+    "keywords": "uranium-conversion UF6 natural-uranium fuel-supply-chain Antares Conver Dyn Metropolis-Works HALEU TRISO enrichment fuel-fabrication Urenco Centrus microreactor nuclear"
   },
   {
     "title": "Ocean Atomics' Navy Research Pact for a Floating Plant and a US Licensing Exercise for Ship SMRs",
