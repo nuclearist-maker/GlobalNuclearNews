@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "Hamaoka Seismic Data Fraud: The NRA Secretariat's Provisional ‘Worst Level’ Rating and the Steps Ahead",
+    "date": "2026.12.04",
+    "displayDate": "2026.12.04",
+    "publishedAt": "2026-12-04T15:55:29Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "Kyodo News reported on 1 December 2026 that the secretariat of Japan's Nuclear Regulation Authority had provisionally rated the seismic data fraud at Chubu Electric Power's Hamaoka plant at the worst of four severity levels. The company said it had collected 20 seismic wave data points at random but actually picked favourable data from more than 1,000, and 69 of the 225 data sets under investigation were rewritten after hearings began. The rating is due to go to an NRA meeting for the commissioners' judgement.",
+    "thumbnail": "assets/images/news/2026-12-04-hamaoka-seismic-data-severity-provisional/thumbnail_01.webp",
+    "thumbnailAlt": "An inspector turning through files beside sealed document boxes on a long table in an inspection room in late afternoon light, with a title plate reading Hamaoka seismic data fraud provisionally rated worst level, and noting the worst of four levels, 69 data sets rewritten and the review of Units 3 and 4",
+    "url": "posts/news/2026-12-04-hamaoka-seismic-data-severity-provisional.html",
+    "keywords": "Hamaoka design-basis-ground-motion data-fraud seismic-design NRA Nuclear-Regulation-Authority severity-level nuclear-regulatory-inspection safety-regulations Chubu-Electric BWR restart-review Japan nuclear"
+  },
+  {
     "title": "Ocean Atomics' Navy Research Pact for a Floating Plant and a US Licensing Exercise for Ship SMRs",
     "date": "2026.12.03",
     "displayDate": "2026.12.03",
