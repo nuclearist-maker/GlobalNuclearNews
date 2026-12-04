@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "The US-Saudi 123 Agreement Text: A Joint Study Within 2 Years and Separate US Consent to Enrich",
+    "date": "2026.12.04",
+    "displayDate": "2026.12.04",
+    "publishedAt": "2026-12-04T16:30:45Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "The text of the US-Saudi 123 agreement signed on 22 July 2026 is public as House Document 119-191. Article 7 sets a joint enrichment and conversion study that starts at entry into force and ends within 2 years, makes enrichment subject to US consent once a bilateral safeguards agreement is in force, and requires a separate study and consent to go above 5%, with a cap below 20%. Its structure differs from the 2009 UAE agreement, which renounces enrichment, and the 2015 US-Korea agreement, which ties enrichment to high-level commission consultations. Disapproval resolution S.J.Res.221 was placed on the Senate calendar on 30 November and had no roll call vote through 3 December.",
+    "thumbnail": "assets/images/news/2026-12-04-us-saudi-123-agreement-text-enrichment-consent/thumbnail_01.webp",
+    "thumbnailAlt": "A technician in white coveralls walking between rows of silver centrifuges in a high-ceilinged enrichment hall and checking the piping, with a title plate reading the enrichment path in the US-Saudi 123 agreement, a subtitle of joint study, safeguards agreement and US consent, and noting a joint study within 2 years of entry into force, a separate study and a cap below 20% above 5%, and no Senate vote on record through 3 December",
+    "url": "posts/news/2026-12-04-us-saudi-123-agreement-text-enrichment-consent.html",
+    "keywords": "123-agreement nuclear-cooperation-agreement Saudi-Arabia uranium-enrichment reprocessing bilateral-safeguards-agreement Additional-Protocol US-Korea-123-agreement UAE resolution-of-disapproval US-Congress qualified-supplier IAEA nuclear"
+  },
+  {
     "title": "Origin Nuclear's UK SMR Operating Venture and the Control and Capability the ONR Requires of a Site Licensee",
     "date": "2026.12.04",
     "displayDate": "2026.12.04",
@@ -24,6 +37,19 @@ const posts = [
     "thumbnailAlt": "An inspector turning through files beside sealed document boxes on a long table in an inspection room in late afternoon light, with a title plate reading Hamaoka seismic data fraud provisionally rated worst level, and noting the worst of four levels, 69 data sets rewritten and the review of Units 3 and 4",
     "url": "posts/news/2026-12-04-hamaoka-seismic-data-severity-provisional.html",
     "keywords": "Hamaoka design-basis-ground-motion data-fraud seismic-design NRA Nuclear-Regulation-Authority severity-level nuclear-regulatory-inspection safety-regulations Chubu-Electric BWR restart-review Japan nuclear"
+  },
+  {
+    "title": "BAAJA Becomes Law: NRC Ends Mandatory Hearings for Uncontested Licensing and Lets Enrichment Plants Build Before Licensing",
+    "date": "2026.12.04",
+    "displayDate": "2026.12.04",
+    "publishedAt": "2026-12-04T16:30:45Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "President Trump signed H.R. 2347 (BAAJA) into law on 3 December 2026. Without a hearing request, the NRC may now issue reactor licences without a hearing after 30 days notice and Federal Register publication, while the opportunity to request a hearing remains. Uranium enrichment facilities may build before licensing at the developer's risk, and NRC licensing is exempt from the new 90- and 120-day decision deadlines while NEPA deadlines and the 45-day Record of Decision still apply.",
+    "thumbnail": "assets/images/news/2026-12-04-baaja-law-nrc-hearings-enrichment-construction/thumbnail_01.webp",
+    "thumbnailAlt": "A wood-panelled hearing room with a raised bench and empty public seats, where a staff member stacks application binders on the bench, with a title plate reading What BAAJA changes in NRC licensing and noting that the opportunity to request a hearing remains, enrichment plants may build before licensing, and the 90- and 120-day deadlines do not apply to the NRC",
+    "url": "posts/news/2026-12-04-baaja-law-nrc-hearings-enrichment-construction.html",
+    "keywords": "BAAJA permitting-reform NRC mandatory-hearing uncontested-hearing uranium-enrichment enrichment-facility NEPA record-of-decision environmental-impact-statement Atomic-Energy-Act FERC nuclear-licensing nuclear"
   },
   {
     "title": "Antares and ConverDyn: Uranium Conversion and the Stage-by-Stage Fuel Contracts Behind a Microreactor",

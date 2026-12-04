@@ -13108,5 +13108,35 @@
     "keywords": "Origin Nuclear의 영국 SMR 운영 합작과 ONR 부지 허가자가 갖출 지배력·역량 요건 Nuclear Site Licence Operator Model ONR Origin Nuclear OPG SGE BWRX-300 SMR Controlling Mind Intelligent Customer Licence Conditions Shadow Working GDA Darlington Nuclear Energy",
     "en_sha256": "ad6f787691b7c44130ede5b4bb68ddc759ece33bd27d6ccaae55adc417167cf3",
     "ko_sha256": "54dae4afc2a547872a9420b5bc9425cebeba0819a2916b61de1d12579d4ac0e1"
+  },
+  {
+    "title": "BAAJA 법률 성립, NRC 비경합 인허가 의무 청문 폐지와 농축시설 허가 전 건설 허용",
+    "date": "2026.12.04",
+    "displayDate": "2026.12.04",
+    "publishedAt": "2026-12-04T16:30:45Z",
+    "section": "news",
+    "category": "정책 및 규제",
+    "summary": "2026년 12월 3일 트럼프 대통령이 H.R. 2347, 초당적 미국 적정가격·일자리법(Bipartisan American Affordability and Jobs Act of 2026, BAAJA)에 서명해 법률이 성립했습니다. 이 법으로 원자력규제위원회(Nuclear Regulatory Commission, NRC)가 원자로 허가를 내주기 전 마지막 절차와 우라늄 농축시설의 착공…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-04-baaja-law-nrc-hearings-enrichment-construction/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "BAAJA 법률 성립, NRC 비경합 인허가 의무 청문 폐지와 농축시설 허가 전 건설 허용 대표 이미지",
+    "url": "posts/news/2026-12-04-baaja-law-nrc-hearings-enrichment-construction.html",
+    "keywords": "BAAJA 법률 성립, NRC 비경합 인허가 의무 청문 폐지와 농축시설 허가 전 건설 허용 BAAJA permitting-reform NRC mandatory-hearing uncontested-hearing uranium-enrichment enrichment-facility NEPA record-of-decision environmental-impact-statement Atomic-Energy-Act FERC nuclear-licensing nuclear",
+    "en_sha256": "5fce1d759530de73603c80514a3befe406d68403c5ec752d7668c0cb22d4ec11",
+    "ko_sha256": "e271f04b385ff61c7ba624f981e87548462e87681e4ddd8fd4ab768e5d842b33"
+  },
+  {
+    "title": "미-사우디 123협정 공개 조문으로 본 농축 경로: 2년 이내 공동 연구와 별도의 미국 동의",
+    "date": "2026.12.04",
+    "displayDate": "2026.12.04",
+    "publishedAt": "2026-12-04T16:30:45Z",
+    "section": "news",
+    "category": "정책 및 규제",
+    "summary": "미국과 사우디아라비아가 2026년 7월 22일 서명한 원자력협력협정(123협정)의 원문이 미국 하원 문서 119-191로 공개되어, 사우디가 어떤 조건을 거쳐 우라늄 농축까지 갈 수 있는지 조문으로 확인할 수 있게 됐습니다. 협정 제7조는 발효와 함께 시작해 2년 이내에 끝내는 공동 연구 를 두고, 농축에는 양자 안전조치협정 발효를 전제로 한 미국의 동의를 요구합니다. 2009년…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-04-us-saudi-123-agreement-text-enrichment-consent/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "미-사우디 123협정 공개 조문으로 본 농축 경로: 2년 이내 공동 연구와 별도의 미국 동의 대표 이미지",
+    "url": "posts/news/2026-12-04-us-saudi-123-agreement-text-enrichment-consent.html",
+    "keywords": "미-사우디 123협정 공개 조문으로 본 농축 경로: 2년 이내 공동 연구와 별도의 미국 동의 123-agreement nuclear-cooperation-agreement Saudi-Arabia uranium-enrichment reprocessing bilateral-safeguards-agreement Additional-Protocol US-Korea-123-agreement UAE resolution-of-disapproval US-Congress qualified-supplier IAEA nuclear",
+    "en_sha256": "6812a16c669f49cd1b385e31874efdfd7d47d39ae2abf22c7e6fb4854264ee5e",
+    "ko_sha256": "c98df6a7a4c932170c6da6fe290487c8d77a625693f961618d16b3d421328440"
   }
 ]
