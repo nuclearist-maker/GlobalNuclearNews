@@ -2,9 +2,9 @@
   "version": 1,
   "kind": "news-publication",
   "new_posts": [],
-  "base_commit": "6121380fc391c1428a018aa2398929d57bf9e1b4",
+  "base_commit": "7aad37659a40f1c1e99a0919b8065fa3b8668dd6",
   "new_news_paths": [
-    "posts/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives.html"
+    "posts/news/2026-12-07-hualong-one-construction-record-approval-structure.html"
   ],
   "changed_features": [
     {
@@ -24,24 +24,26 @@
     }
   ],
   "release_files": {
-    "assets/app.js": "fcd027bb5f25fba8fac4b5e102822c45ef8e52db32edcd792af4659241a4b108",
-    "assets/images/ko/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/body_01.avif": "462d26711c7bbf255c4a4202756838683c8350485d1dc13107f961caf890ef86",
-    "assets/images/ko/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/body_02.avif": "6a3aed8a542b231c1d6124229fdc2368d53442b92e5014cafcd8f05dfef7ca95",
-    "assets/images/ko/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/body_03.avif": "e3ead2939e549eddf7ba0af5ef98c2b4ef8fd0bab08e82600d78b978016509ad",
-    "assets/images/ko/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/thumbnail_01.avif": "c4c82d8c4a0278a93b669f9cc1f954bc1d5735766374ee20fe60737e0a172dee",
-    "assets/images/ko/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/thumbnail_01.thumb.avif": "4bb840647db312431292fe7ba1bba04dbf4caed657ebecb2f1ee310704b09ded",
-    "assets/images/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/body_01.webp": "92139f9947036b8e53bac51fee240f36e86ff0093f3085e297c640d5bbd197d2",
-    "assets/images/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/body_02.webp": "0b2a0d27aa2de7e44d11c0b4960b63af3726ae1e81c9ca28c0c1faa5ba4ef05d",
-    "assets/images/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/body_03.webp": "96d0886e95b4d882ca92a27d197866c480f828801fa588df0d81232c324d4dec",
-    "assets/images/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/thumbnail_01.webp": "d81b61159b51744594ede8e1fc77c252d33326bc6fea2b4ebc05f5631c28eb3d",
-    "locales/ko/assets.json": "571e748037494b636df12f5ce93b4c6fa11696e6ce73e23c3d504836b1a0e3eb",
-    "locales/ko/posts.json": "30345baf680698de9bf17f60541f51ebdbabc245d7cbbb4412b74081b792ed4e",
-    "locales/ko/posts/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives.html": "affd01047822b9a604d05ffda377ec4bf1840d359542de7358c0345bae8fad3d",
-    "posts/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives.html": "13fa690c713eb9e21b336b65d83a970a2292ffa6286fa64f7423e5f6058cbfc9"
+    "assets/app.js": "373fa9b61af6b1a091aaf091b5caa68255317d5f8f069db26f2f330bcc1bf053",
+    "assets/images/ko/news/2026-12-07-hualong-one-construction-record-approval-structure/body_01.avif": "dcfb4e064107878b011a9a9103c119986256c5f08a1808c7e1b44838f032bebf",
+    "assets/images/ko/news/2026-12-07-hualong-one-construction-record-approval-structure/body_02.avif": "1b176957010cae0dd7a35383fdb11546ea9d0b82b77cb7db66b35f7a4226c0d1",
+    "assets/images/ko/news/2026-12-07-hualong-one-construction-record-approval-structure/body_03.avif": "82551c81d991017ee38111c653c80723a21ad54eb2e574a6688b2bee3927eb08",
+    "assets/images/ko/news/2026-12-07-hualong-one-construction-record-approval-structure/body_04.avif": "51b6953fb0e3bef85acef25f9d72743c07e56c982c54b282dafc74826e7a8672",
+    "assets/images/ko/news/2026-12-07-hualong-one-construction-record-approval-structure/thumbnail_01.avif": "975181c1db67aa2facb2f341847943458811bfd2a33632b61e2871a436c7b823",
+    "assets/images/ko/news/2026-12-07-hualong-one-construction-record-approval-structure/thumbnail_01.thumb.avif": "41f992d05d543854bc0c06a15e012f641fee1cb1c007c5ebb1ce02ea24b610b1",
+    "assets/images/news/2026-12-07-hualong-one-construction-record-approval-structure/body_01.webp": "1234b5aa422f0030446a7568460370de8e2b34c8050c50c35d9e88e6c70a4463",
+    "assets/images/news/2026-12-07-hualong-one-construction-record-approval-structure/body_02.webp": "a4d212d55df6769c5be7eededc48cbd2f00ab1b4cd43f31609f50abfaa471c27",
+    "assets/images/news/2026-12-07-hualong-one-construction-record-approval-structure/body_03.webp": "9f2ab3fabf590fed80ab65f71070e929a89cd9cdbb124d882c45e3d822f55890",
+    "assets/images/news/2026-12-07-hualong-one-construction-record-approval-structure/body_04.webp": "09476f3d2e45bceee5d3134ad18458c30c42e4acca7efc2f7dc680315e95f9a8",
+    "assets/images/news/2026-12-07-hualong-one-construction-record-approval-structure/thumbnail_01.webp": "f6436d616ca6b48b36ad1fe9e984046bf37540b310a21a7eb81471ecc841e71d",
+    "locales/ko/assets.json": "ede1c42b508b4fabca6a362cb0d06e8650c5aa821e2e89582befc5e684e41e4f",
+    "locales/ko/posts.json": "cccbae3d9ee73f8d3d71f78ef9547a5e3149eadf27fbbe1b49233ff88078835b",
+    "locales/ko/posts/news/2026-12-07-hualong-one-construction-record-approval-structure.html": "cb0db7962737134ff48c2e68ac18e7a5b2eaa98dfbc03a8a5a8d642519befa2e",
+    "posts/news/2026-12-07-hualong-one-construction-record-approval-structure.html": "fd7bd636a1b7dff60496351744b12f0e980789c2bc96b2ee1c6ba9feaa9a878a"
   },
   "verification": {
-    "local_publish_gate_sha256": "469b568ca7eb2f21994f5fa1b089bc3462dc12964f6744481d2041d03b83bb8b",
-    "content_review_sha256": "b5ba8189df2858b0804c261c8033e1a31a643ca8174f00f09430a159927b7955",
+    "local_publish_gate_sha256": "aed922373604455984ba8a78a338ae7342de1f01672b654651289a698f6ebd24",
+    "content_review_sha256": "0181d25f6a691153aaab7163ff49cd8827857d6f56930f83302384fb4f625f86",
     "review_status": "PASS"
   }
 }

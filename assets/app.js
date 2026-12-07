@@ -13,6 +13,19 @@ const posts = [
     "keywords": "RITM-200 nuclear-icebreaker integral-reactor pressurized-water-reactor refuelling Project22220 Leningrad Chukotka RITM-200N RITM-200M floating-nuclear-plant small-reactor Rosatom OKBM nuclear"
   },
   {
+    "title": "Hualong One Repeat Builds: Schedule Record, Approval Structure and the Flamanville-3 Contrast",
+    "date": "2026.12.07",
+    "displayDate": "2026.12.07",
+    "publishedAt": "2026-12-07T14:46:42Z",
+    "section": "news",
+    "category": "Large Reactors",
+    "summary": "Calculated from IAEA PRIS, the 8 operating Hualong One units took 61.4 to 87.5 months from first concrete to first grid connection, without shrinking in the order of construction starts, and the cause of the shorter spans has not been confirmed. China's State Council approves nuclear projects every year, and NNSA construction licences cover first concrete for the first unit, and in the 7 projects whose archived licence notices were checked, the first unit started within 1 to 6 days of the licence. France's Flamanville-3 took 204.6 months. The 1,034 MWe China-France net capacity gap calculated by Nuclear News is 3,108 MWe when only the units PRIS lists as operational are added.",
+    "thumbnail": "assets/images/news/2026-12-07-hualong-one-construction-record-approval-structure/thumbnail_01.webp",
+    "thumbnailAlt": "A crawler crane lifting a steel dome onto one of two round reactor buildings side by side at a coastal construction site in early morning, under a title plate reading Hualong One repeat builds on the record, with 61.4 to 87.5 months for 8 operating units, 204.6 months for Flamanville-3, and a China-France gap of 1,034 or 3,108 MWe",
+    "url": "posts/news/2026-12-07-hualong-one-construction-record-approval-structure.html",
+    "keywords": "Hualong-One HPR1000 repeat-construction construction-schedule first-concrete grid-connection State-Council-approval construction-licence NNSA Flamanville-3 EPR2 Cour-des-comptes PRIS net-capacity nuclear"
+  },
+  {
     "title": "The US-Saudi 123 Agreement Text: A Joint Study Within 2 Years and Separate US Consent to Enrich",
     "date": "2026.12.04",
     "displayDate": "2026.12.04",
