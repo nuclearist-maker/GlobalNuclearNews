@@ -2,58 +2,46 @@
   "version": 1,
   "kind": "news-publication",
   "new_posts": [],
-  "base_commit": "e283b9824871b41ab81cade4606136f590db59a8",
+  "base_commit": "6121380fc391c1428a018aa2398929d57bf9e1b4",
   "new_news_paths": [
-    "posts/news/2026-12-04-baaja-law-nrc-hearings-enrichment-construction.html",
-    "posts/news/2026-12-04-us-saudi-123-agreement-text-enrichment-consent.html"
+    "posts/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives.html"
   ],
   "changed_features": [
     {
       "path": "assets/app.js",
       "feature": "English news list entries",
-      "reason": "Add the 2 new English news post(s) to the news list."
+      "reason": "Add the 1 new English news post(s) to the news list."
     },
     {
       "path": "locales/ko/assets.json",
       "feature": "Korean image asset hashes",
-      "reason": "Register the images of the 2 new Korean news post(s)."
+      "reason": "Register the images of the 1 new Korean news post(s)."
     },
     {
       "path": "locales/ko/posts.json",
       "feature": "Korean news list entries",
-      "reason": "Add the Korean counterparts of the 2 new news post(s)."
+      "reason": "Add the Korean counterparts of the 1 new news post(s)."
     }
   ],
   "release_files": {
-    "assets/app.js": "e4dc1df70c7ad42b2a2b5133ad445c5d7626ab439dfd23dd7b1cc122c46277f1",
-    "assets/images/ko/news/2026-12-04-baaja-law-nrc-hearings-enrichment-construction/body_01.avif": "54572fff0c7a99685bd69cce9acdceccf302d7b9e1529ebdf3bdce08798a658e",
-    "assets/images/ko/news/2026-12-04-baaja-law-nrc-hearings-enrichment-construction/body_02.avif": "b4152ac22651873fba6a735b6f13f90b94bd0dabaac19e8f0c92b4b4632490de",
-    "assets/images/ko/news/2026-12-04-baaja-law-nrc-hearings-enrichment-construction/body_03.avif": "60d96487b3cb1e06338ea44fc5da34b5a892d0557178b5609960e19ee2ff9f60",
-    "assets/images/ko/news/2026-12-04-baaja-law-nrc-hearings-enrichment-construction/thumbnail_01.avif": "9db58095a29868d4d0c8a9dce50dde61adc59dfc567dca5c6147bb776031a822",
-    "assets/images/ko/news/2026-12-04-baaja-law-nrc-hearings-enrichment-construction/thumbnail_01.thumb.avif": "13dbbb87c7c85550f2f6c479851b7dc5c95badb5600b0941bc6512b99f6fb8a4",
-    "assets/images/ko/news/2026-12-04-us-saudi-123-agreement-text-enrichment-consent/body_01.avif": "91e63afa24b34df998d02a57db8765fa9e5d95f7d780a06d5c6cfb066e8905ba",
-    "assets/images/ko/news/2026-12-04-us-saudi-123-agreement-text-enrichment-consent/body_02.avif": "7c511fc97c7b6651a751c905c928b57b76deec73dad5cb46789dde4d92ac4411",
-    "assets/images/ko/news/2026-12-04-us-saudi-123-agreement-text-enrichment-consent/body_03.avif": "393b73a29cc6425a365aa0641f3fefbca5bb36a0b6a8586c2562991ffa07347a",
-    "assets/images/ko/news/2026-12-04-us-saudi-123-agreement-text-enrichment-consent/thumbnail_01.avif": "3966ce6d54bacf6499fbb1343fcc973efb606f35ed4f3961ba3ee5e2e532d00e",
-    "assets/images/ko/news/2026-12-04-us-saudi-123-agreement-text-enrichment-consent/thumbnail_01.thumb.avif": "e08c51e0136320035951cc62259b39f0e4b753802957363553599efd4b419852",
-    "assets/images/news/2026-12-04-baaja-law-nrc-hearings-enrichment-construction/body_01.webp": "a2bacb2e5024038ba810ed842b33a32c5f2bafb2df85b30a175b712adcff3d0c",
-    "assets/images/news/2026-12-04-baaja-law-nrc-hearings-enrichment-construction/body_02.webp": "68e85e7e5d9fa7ede3f5ee0b3f9a8df00b0382b2de77d8af36adbd140db2e256",
-    "assets/images/news/2026-12-04-baaja-law-nrc-hearings-enrichment-construction/body_03.webp": "6bd1beb8e6625691133a36a0d10a9e2544c997d5e35a893de3557f698677ca73",
-    "assets/images/news/2026-12-04-baaja-law-nrc-hearings-enrichment-construction/thumbnail_01.webp": "6ce1ceeb6e9d10628fd0be1cbd3886b33eb8eb0d5dab9785fa511194007abf5d",
-    "assets/images/news/2026-12-04-us-saudi-123-agreement-text-enrichment-consent/body_01.webp": "baaac3f564c921ec1a2f1a0eeb2c0ed6fe4d29e370a1e083a22ee27dfc279f34",
-    "assets/images/news/2026-12-04-us-saudi-123-agreement-text-enrichment-consent/body_02.webp": "6eecc4fc828d867ef6c020663499fb7f16bb0b06d10234d95c0242fda7be813d",
-    "assets/images/news/2026-12-04-us-saudi-123-agreement-text-enrichment-consent/body_03.webp": "3d5e84650d5b100b6ff78f7bc806463ac32c7feb1d1084139497cbaad2195c8a",
-    "assets/images/news/2026-12-04-us-saudi-123-agreement-text-enrichment-consent/thumbnail_01.webp": "0d0dc024a8938da43941f8a7a953b6d253533702f7406fd3276992ef04ea927b",
-    "locales/ko/assets.json": "91ef1b43e7d77d2b52ed7a0f73675cc169bd277acc7314854a40fc9ddadb8f3f",
-    "locales/ko/posts.json": "c1e086137bcb787dc5b6ecfbe922cf8b5ce94d2cae412050b831489c51283d72",
-    "locales/ko/posts/news/2026-12-04-baaja-law-nrc-hearings-enrichment-construction.html": "e271f04b385ff61c7ba624f981e87548462e87681e4ddd8fd4ab768e5d842b33",
-    "locales/ko/posts/news/2026-12-04-us-saudi-123-agreement-text-enrichment-consent.html": "c98df6a7a4c932170c6da6fe290487c8d77a625693f961618d16b3d421328440",
-    "posts/news/2026-12-04-baaja-law-nrc-hearings-enrichment-construction.html": "5fce1d759530de73603c80514a3befe406d68403c5ec752d7668c0cb22d4ec11",
-    "posts/news/2026-12-04-us-saudi-123-agreement-text-enrichment-consent.html": "6812a16c669f49cd1b385e31874efdfd7d47d39ae2abf22c7e6fb4854264ee5e"
+    "assets/app.js": "fcd027bb5f25fba8fac4b5e102822c45ef8e52db32edcd792af4659241a4b108",
+    "assets/images/ko/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/body_01.avif": "462d26711c7bbf255c4a4202756838683c8350485d1dc13107f961caf890ef86",
+    "assets/images/ko/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/body_02.avif": "6a3aed8a542b231c1d6124229fdc2368d53442b92e5014cafcd8f05dfef7ca95",
+    "assets/images/ko/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/body_03.avif": "e3ead2939e549eddf7ba0af5ef98c2b4ef8fd0bab08e82600d78b978016509ad",
+    "assets/images/ko/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/thumbnail_01.avif": "c4c82d8c4a0278a93b669f9cc1f954bc1d5735766374ee20fe60737e0a172dee",
+    "assets/images/ko/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/thumbnail_01.thumb.avif": "4bb840647db312431292fe7ba1bba04dbf4caed657ebecb2f1ee310704b09ded",
+    "assets/images/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/body_01.webp": "92139f9947036b8e53bac51fee240f36e86ff0093f3085e297c640d5bbd197d2",
+    "assets/images/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/body_02.webp": "0b2a0d27aa2de7e44d11c0b4960b63af3726ae1e81c9ca28c0c1faa5ba4ef05d",
+    "assets/images/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/body_03.webp": "96d0886e95b4d882ca92a27d197866c480f828801fa588df0d81232c324d4dec",
+    "assets/images/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/thumbnail_01.webp": "d81b61159b51744594ede8e1fc77c252d33326bc6fea2b4ebc05f5631c28eb3d",
+    "locales/ko/assets.json": "571e748037494b636df12f5ce93b4c6fa11696e6ce73e23c3d504836b1a0e3eb",
+    "locales/ko/posts.json": "30345baf680698de9bf17f60541f51ebdbabc245d7cbbb4412b74081b792ed4e",
+    "locales/ko/posts/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives.html": "affd01047822b9a604d05ffda377ec4bf1840d359542de7358c0345bae8fad3d",
+    "posts/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives.html": "13fa690c713eb9e21b336b65d83a970a2292ffa6286fa64f7423e5f6058cbfc9"
   },
   "verification": {
-    "local_publish_gate_sha256": "c1c9e2d4efe5f8772c6942614436e970c16556455dd58037baeae54f75ed8222",
-    "content_review_sha256": "a94abceea935d87bc3ae3a3d475fcf16fc39d79ea045e0ac797dd02d7e7ccd86",
+    "local_publish_gate_sha256": "469b568ca7eb2f21994f5fa1b089bc3462dc12964f6744481d2041d03b83bb8b",
+    "content_review_sha256": "b5ba8189df2858b0804c261c8033e1a31a643ca8174f00f09430a159927b7955",
     "review_status": "PASS"
   }
 }

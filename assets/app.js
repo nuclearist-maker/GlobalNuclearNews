@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "The RITM-200 Icebreaker Reactor: Integral Design and Its Onshore and Floating Derivatives",
+    "date": "2026.12.07",
+    "displayDate": "2026.12.07",
+    "publishedAt": "2026-12-07T14:08:08Z",
+    "section": "news",
+    "category": "Marine Nuclear",
+    "summary": "Leningrad, the sixth Project 22220 icebreaker, was launched on 5 December 2026. Its RITM-200 reactors are integral pressurized water reactors with the steam generators inside the vessel; Rosatom gives a refuelling interval of 7 years, while the actual refuelling history does not appear in public sources. The onshore RITM-200N derived from the same reactor is given a refuelling interval of 60–72 months, and the floating RITM-200M up to 120 months. Chukotka's entry into service is targeted for February 2027.",
+    "thumbnail": "assets/images/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives/thumbnail_01.webp",
+    "thumbnailAlt": "A red-hulled nuclear icebreaker sliding down a launch way into icy river water at a winter shipyard, with a title plate reading RITM-200: from icebreakers to onshore and floating plants, and noting two RITM-200 reactors on board, a 7-year refuelling interval, and onshore and floating versions",
+    "url": "posts/news/2026-12-07-ritm200-integral-icebreaker-reactor-derivatives.html",
+    "keywords": "RITM-200 nuclear-icebreaker integral-reactor pressurized-water-reactor refuelling Project22220 Leningrad Chukotka RITM-200N RITM-200M floating-nuclear-plant small-reactor Rosatom OKBM nuclear"
+  },
+  {
     "title": "The US-Saudi 123 Agreement Text: A Joint Study Within 2 Years and Separate US Consent to Enrich",
     "date": "2026.12.04",
     "displayDate": "2026.12.04",
