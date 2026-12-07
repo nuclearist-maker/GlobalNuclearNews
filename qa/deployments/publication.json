@@ -1,28 +1,26 @@
 {
   "version": 1,
-  "base_commit": "7aad37659a40f1c1e99a0919b8065fa3b8668dd6",
+  "base_commit": "60edbd5da09f9a817fcc7539caf8807b75d131f1",
   "release_files": {
-    "assets/app.js": "373fa9b61af6b1a091aaf091b5caa68255317d5f8f069db26f2f330bcc1bf053",
-    "assets/images/ko/news/2026-12-07-hualong-one-construction-record-approval-structure/body_01.avif": "dcfb4e064107878b011a9a9103c119986256c5f08a1808c7e1b44838f032bebf",
-    "assets/images/ko/news/2026-12-07-hualong-one-construction-record-approval-structure/body_02.avif": "1b176957010cae0dd7a35383fdb11546ea9d0b82b77cb7db66b35f7a4226c0d1",
-    "assets/images/ko/news/2026-12-07-hualong-one-construction-record-approval-structure/body_03.avif": "82551c81d991017ee38111c653c80723a21ad54eb2e574a6688b2bee3927eb08",
-    "assets/images/ko/news/2026-12-07-hualong-one-construction-record-approval-structure/body_04.avif": "51b6953fb0e3bef85acef25f9d72743c07e56c982c54b282dafc74826e7a8672",
-    "assets/images/ko/news/2026-12-07-hualong-one-construction-record-approval-structure/thumbnail_01.avif": "975181c1db67aa2facb2f341847943458811bfd2a33632b61e2871a436c7b823",
-    "assets/images/ko/news/2026-12-07-hualong-one-construction-record-approval-structure/thumbnail_01.thumb.avif": "41f992d05d543854bc0c06a15e012f641fee1cb1c007c5ebb1ce02ea24b610b1",
-    "assets/images/news/2026-12-07-hualong-one-construction-record-approval-structure/body_01.webp": "1234b5aa422f0030446a7568460370de8e2b34c8050c50c35d9e88e6c70a4463",
-    "assets/images/news/2026-12-07-hualong-one-construction-record-approval-structure/body_02.webp": "a4d212d55df6769c5be7eededc48cbd2f00ab1b4cd43f31609f50abfaa471c27",
-    "assets/images/news/2026-12-07-hualong-one-construction-record-approval-structure/body_03.webp": "9f2ab3fabf590fed80ab65f71070e929a89cd9cdbb124d882c45e3d822f55890",
-    "assets/images/news/2026-12-07-hualong-one-construction-record-approval-structure/body_04.webp": "09476f3d2e45bceee5d3134ad18458c30c42e4acca7efc2f7dc680315e95f9a8",
-    "assets/images/news/2026-12-07-hualong-one-construction-record-approval-structure/thumbnail_01.webp": "f6436d616ca6b48b36ad1fe9e984046bf37540b310a21a7eb81471ecc841e71d",
-    "locales/ko/assets.json": "ede1c42b508b4fabca6a362cb0d06e8650c5aa821e2e89582befc5e684e41e4f",
-    "locales/ko/posts.json": "cccbae3d9ee73f8d3d71f78ef9547a5e3149eadf27fbbe1b49233ff88078835b",
-    "locales/ko/posts/news/2026-12-07-hualong-one-construction-record-approval-structure.html": "cb0db7962737134ff48c2e68ac18e7a5b2eaa98dfbc03a8a5a8d642519befa2e",
-    "posts/news/2026-12-07-hualong-one-construction-record-approval-structure.html": "fd7bd636a1b7dff60496351744b12f0e980789c2bc96b2ee1c6ba9feaa9a878a",
-    "qa/deployments/current.json": "f4688606ecde10b570d571d68fe52782e43ad02c8e1409e83b5efe386ad85a8e"
+    "assets/app.js": "d0d2349cf4dcf0b1d332fac3f4e581eaafc5b976be15e505fe2b817815eed853",
+    "assets/images/ko/news/2026-12-07-korea-new-nuclear-site-steps-local-consent/body_01.avif": "8e47d73e29d229660d3728b65636fd1f666476405d3d0d7243616ce9261f5bd3",
+    "assets/images/ko/news/2026-12-07-korea-new-nuclear-site-steps-local-consent/body_02.avif": "05aeb66c69aea7041dd9c2b0abafb6de24ad6236f64492274ed7639edf1cfc5c",
+    "assets/images/ko/news/2026-12-07-korea-new-nuclear-site-steps-local-consent/body_03.avif": "a7fd6cf6f32665605dded96ad48b0b06c7a832aa4d1c077f8101ad27eec6589e",
+    "assets/images/ko/news/2026-12-07-korea-new-nuclear-site-steps-local-consent/thumbnail_01.avif": "f101396df4124f4d670fa1aa87aaa622333f6b24511257205a7d84ad8130ca78",
+    "assets/images/ko/news/2026-12-07-korea-new-nuclear-site-steps-local-consent/thumbnail_01.thumb.avif": "1322af36064a2e5c5ae124d8bf77ced3b8b3c183575f4b29aea5ec87a85d1867",
+    "assets/images/news/2026-12-07-korea-new-nuclear-site-steps-local-consent/body_01.webp": "3a036c1ab3dc21e051e183673b1f149f587e5117cbe7f44273f08749066b4a61",
+    "assets/images/news/2026-12-07-korea-new-nuclear-site-steps-local-consent/body_02.webp": "b35045eec8ae6ac538b6b96801e329d9f7cfdeb8a0ae236b457a1b00855c726a",
+    "assets/images/news/2026-12-07-korea-new-nuclear-site-steps-local-consent/body_03.webp": "fce6d78e1d9abac43fd1d6d4e689abb0566a448c7b5fcc5e862fe79ff12b9071",
+    "assets/images/news/2026-12-07-korea-new-nuclear-site-steps-local-consent/thumbnail_01.webp": "9e03d20b7e5552c2bc20c3cd60e39350f197f896ebeff9a4672b9fd04bc019b4",
+    "locales/ko/assets.json": "99f099f4ee58c7cbb77b9be16f0285362ab84646f980fc2315627b29cf73d710",
+    "locales/ko/posts.json": "295b75ebe59a2dd7bf594553a2935ae15cab65270c31fac9403b960ecd4e4dac",
+    "locales/ko/posts/news/2026-12-07-korea-new-nuclear-site-steps-local-consent.html": "72e1dc20b8e9d4158bdd17aaf54ea1a16b7c0898c27c036319e45ade72b0dffb",
+    "posts/news/2026-12-07-korea-new-nuclear-site-steps-local-consent.html": "28ece970c7cfc70a954ceaf5ca6c910091142d33ae26acd2a06082e00639b5ed",
+    "qa/deployments/current.json": "72eedc13fb2153dde593265064a2c7e8acd65306837ace6025cfca7cabcc3cec"
   },
   "verification": {
-    "local_publish_gate_sha256": "bde4c69a15ab9facb7ebaafeec0a81840fff874ac22c6d5d438808f5cbbccaf3",
-    "independent_review_sha256": "97b4941ca44a0989c149193f1efee9df720dd49b234b2ecb477a87f25aa064b7",
-    "reviewed_release_sha256": "70c807b497d670ffee158d6936be382f463422f40cb9d1d9f5255288753a55ab"
+    "local_publish_gate_sha256": "30261841ba3e51c394bbe69ae81ec543458a2d78e17fee0839f98ec818c8db40",
+    "independent_review_sha256": "95e9ed0a153eccc3910bf45772badc7eb89cc8d46c72c1f8e6b06abe3e052694",
+    "reviewed_release_sha256": "abf940d62b961df76ab97c6cb4daf3f2b94c677e881e48372c2e8adb82cd07b5"
   }
 }

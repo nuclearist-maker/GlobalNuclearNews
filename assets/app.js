@@ -13,6 +13,19 @@ const posts = [
     "keywords": "RITM-200 nuclear-icebreaker integral-reactor pressurized-water-reactor refuelling Project22220 Leningrad Chukotka RITM-200N RITM-200M floating-nuclear-plant small-reactor Rosatom OKBM nuclear"
   },
   {
+    "title": "91.4% Say Korea Needs Nuclear, 56.3% Back a Plant Nearby: The Legal Steps to Secure a Site and Where Local Consent Counts",
+    "date": "2026.12.07",
+    "displayDate": "2026.12.07",
+    "publishedAt": "2026-12-07T15:04:47Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "In a perception survey reported by Hankyung, 91.4% said Korea needs nuclear power and 56.3% backed a plant nearby, the same values as the Q2 survey. A new reactor site passes through a generation licence, planned-area designation, implementation plan approval and an NSSC construction permit, and the 2 Yeongdeok units reached the Electricity Commission's approval of the licence item on 13 November. The statutes give host areas comments and hearings, while local consent works through council consent and acceptance scores in KHNP's site call and a special support premium. The piece also compares Finland's new Nuclear Energy Act and the UK's EN-7.",
+    "thumbnail": "assets/images/news/2026-12-07-korea-new-nuclear-site-steps-local-consent/thumbnail_01.webp",
+    "thumbnailAlt": "Two surveyors on a clear winter afternoon measuring between boundary stakes with a tripod instrument on a coastal hill above a fishing village, with a title plate reading After the count, the site procedure, and noting 91.4% need nuclear and 56.3% back a plant nearby, the licence item approved on 13 November, and designation planned for March 2027",
+    "url": "posts/news/2026-12-07-korea-new-nuclear-site-steps-local-consent.html",
+    "keywords": "nuclear-siting public-acceptance local-consent Power-Source-Development-Act planned-area implementation-plan construction-permit host-community-support Yeongdeok Cheonji public-deliberation Basic-Plan Finland-Nuclear-Energy-Act EN-7 nuclear"
+  },
+  {
     "title": "Hualong One Repeat Builds: Schedule Record, Approval Structure and the Flamanville-3 Contrast",
     "date": "2026.12.07",
     "displayDate": "2026.12.07",
