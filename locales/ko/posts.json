@@ -13258,5 +13258,20 @@
     "keywords": "선진로 연료·재료 자격시험을 맡는 시험로: HFR·BR2·ATR·HFIR의 조사 조건과 PALLAS·JHR 일정 materials-test-reactor advanced-reactors fuel-qualification irradiation-testing graphite dpa HFR PALLAS BR2 JHR ATR HFIR Kairos-Power KRONOS HANARO",
     "en_sha256": "548ee5fe0ae187ba5f60a29e4cb7d9986ccbe1b1798d06655508c59c2c8cc1e6",
     "ko_sha256": "068692c9701d2bcacbd06ba526a230f5c8481bb963f2836f2f24d995acd0fdc6"
+  },
+  {
+    "title": "Centrus 농축 증설 목표 13년 단축: 원심분리기 생산과 HALEU·LEU 공급",
+    "date": "2026.12.09",
+    "displayDate": "2026.12.09",
+    "publishedAt": "2026-12-09T19:54:39Z",
+    "section": "news",
+    "category": "핵연료주기",
+    "summary": "미국에서 우라늄 농축 원심분리기를 직접 설계·제조하는 Centrus Energy가 증설 일정을 크게 앞당기겠다고 밝혔습니다. 회사는 2026년 12월 7일 오하이오주 Piketon의 American Centrifuge Plant에서 연 투자자 설명회(Investor Day)에서 96개 캐스케이드를 2033년까지 배치하는 목표 를 내놓았고, 이는 종전 개념 추정보다 13년 이른…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-09-centrus-enrichment-expansion-13-years-earlier-centrifuges/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "Centrus 농축 증설 목표 13년 단축: 원심분리기 생산과 HALEU·LEU 공급 대표 이미지",
+    "url": "posts/news/2026-12-09-centrus-enrichment-expansion-13-years-earlier-centrifuges.html",
+    "keywords": "Centrus 농축 증설 목표 13년 단축: 원심분리기 생산과 HALEU·LEU 공급 uranium-enrichment Centrus centrifuges cascades HALEU LEU Piketon American-Centrifuge-Plant Westerman Oak-Ridge DOE NRC nuclear",
+    "en_sha256": "6afed77b6ebdc9a247eca525b7160e8c213529781badc57371588efa181ebf14",
+    "ko_sha256": "ed39e49f48d2984d42db1ab4af3653f5746bea46c07ca4f30ba8f753d145d473"
   }
 ]

@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "Centrus Pulls Its Enrichment Buildout 13 Years Forward: Centrifuge Production and HALEU and LEU Supply",
+    "date": "2026.12.09",
+    "displayDate": "2026.12.09",
+    "publishedAt": "2026-12-09T19:54:39Z",
+    "section": "news",
+    "category": "Fuel Cycle",
+    "summary": "At its Piketon Investor Day on 7 December 2026, Centrus Energy announced a target of deploying 96 uranium enrichment cascades by 2033. The schedule is 13 years ahead of its prior conceptual estimates, and deployment of 96 cascades is subject to additional investments. The company expects to start modular construction in Q1 next year, begin full-scale centrifuge casing fabrication in Q2 and Q3, submit final design licence amendments to the NRC in Q3 and complete manufacturing of the first cascade at year end, on the way to commercial production in 2029.",
+    "thumbnail": "assets/images/news/2026-12-09-centrus-enrichment-expansion-13-years-earlier-centrifuges/thumbnail_01.webp",
+    "thumbnailAlt": "A technician walking an aisle with a tablet in a cascade hall lined with tall silver cylindrical centrifuges. A title plate on the left reads Enrichment buildout, 13 years sooner, with the subtitle Centrifuge production is the remaining condition and chips for Target: 96 cascades by 2033, 13 years ahead of prior estimates, and Subject to additional investments",
+    "url": "posts/news/2026-12-09-centrus-enrichment-expansion-13-years-earlier-centrifuges.html",
+    "keywords": "uranium-enrichment Centrus centrifuges cascades HALEU LEU Piketon American-Centrifuge-Plant Westerman Oak-Ridge DOE NRC nuclear"
+  },
+  {
     "title": "The Test Reactors Behind Advanced Reactor Fuel and Materials Qualification: HFR, BR2, ATR, HFIR and the PALLAS and JHR Schedules",
     "date": "2026.12.08",
     "displayDate": "2026.12.08",
