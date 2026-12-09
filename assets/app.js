@@ -1,5 +1,57 @@
 const posts = [
   {
+    "title": "Part 57, a Dedicated Licensing Rule for Microreactors: New Requirements for Factory Fuel Loading, Transport and Emergency Planning",
+    "date": "2026.12.09",
+    "displayDate": "2026.12.09",
+    "publishedAt": "2026-12-09T23:57:19Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "The proposed Part 57 rule, published by the NRC on 1 May 2026, opens factory fuel loading and batch licensing to reactors with an accident dose of no more than 1 rem and no more than 10 metric tons of thorium, uranium and plutonium per reactor. A fueled reactor is treated as commencing operation when removal of its criticality-prevention features begins, and a manufactured reactor bound for a domestic site may leave the factory only after the destination construction permit has been issued. Instead of an EPZ, it requires an emergency plan coordinated with local organizations, and the NRC set a conditional target of 6 to 12 months from acceptance to an operating license. The final rule is scheduled for 26 January 2027.",
+    "thumbnail": "assets/images/news/2026-12-09-part-57-factory-fuel-loading-transport-microreactors/thumbnail_01.webp",
+    "thumbnailAlt": "A long, tall assembly hall with several identical cylindrical reactor vessels in a row and an overhead crane lifting one of them. A title plate on the left reads factory fuel loading to shipment in one licensing framework, with chips for transport after the destination permit, entry criteria of 1 rem and 10 tons, and the final rule scheduled for 26 January 2027",
+    "url": "posts/news/2026-12-09-part-57-factory-fuel-loading-transport-microreactors.html",
+    "keywords": "Part-57 microreactor factory-fuel-loading criticality-prevention manufacturing-license construction-permit operating-license generic-finality emergency-planning-zone Part-53 ACRS NRC licensing nuclear"
+  },
+  {
+    "title": "Oklo's Americium-241 Supply and Radioisotope Heat for Lunar Missions",
+    "date": "2026.12.09",
+    "displayDate": "2026.12.09",
+    "publishedAt": "2026-12-09T23:57:19Z",
+    "section": "news",
+    "category": "Space Nuclear",
+    "summary": "On 7 December 2026, it was reported that Oklo had signed a multi-year agreement to supply americium-241 (Am-241) to Zeno Power, with terms and volumes undisclosed. Am-241 fuels the heating units that keep landers and rovers alive through the cold lunar night, and LANL is the only US site that manufactures it. Oklo is expanding production with its Groves test reactor, and Zeno is targeting a terrestrial demonstration in early 2027 and flight qualification in 2028.",
+    "thumbnail": "assets/images/news/2026-12-09-oklo-zeno-americium-241-space-heat-source-deal/thumbnail_01.webp",
+    "thumbnailAlt": "A concept image of a lander on the lunar surface. A title plate on the left reads heat for the lunar night, a multi-year Am-241 supply deal, with chips for terms and volumes undisclosed, a 2028 lander mounting target, and LANL as the sole US manufacturing site",
+    "url": "posts/news/2026-12-09-oklo-zeno-americium-241-space-heat-source-deal.html",
+    "keywords": "Americium241 Radioisotope Heating Unit Space Nuclear Lunar Exploration Oklo Zeno Power Groves Isotope Test Reactor Los Alamos National Laboratory Plutonium238 Half Life Isotope Supply Chain NASA Blue Ghost Nuclear Energy"
+  },
+  {
+    "title": "The NRC's Wholesale Rule Overhaul: Where the 28 Rules Stand After the Executive Order Deadline, and the 2027 Schedule",
+    "date": "2026.12.09",
+    "displayDate": "2026.12.09",
+    "publishedAt": "2026-12-09T23:57:19Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "By the 23 November 2026 final-rule deadline set by Executive Order 14300, 12 of the NRC's 28 revised rules had been published in the Federal Register; of the remaining 16, 15 are scheduled for final publication between 15 December 2026 and 24 September 2027, and 1 is scheduled to be proposed on 18 February 2027. Most published rules cover procedure and fees, and the reactor licensing, oversight and siting rule is scheduled for final publication on 26 February 2027. The ACRS direct final rule takes effect on 1 February 2027 if no significant adverse comment arrives by 17 December 2026.",
+    "thumbnail": "assets/images/news/2026-12-09-nrc-rule-overhaul-28-rules-progress-2027-timeline/thumbnail_01.webp",
+    "thumbnailAlt": "Two reviewers at a long library table comparing thick tabbed regulation binders with bundles of revision drafts. A title plate on the left reads 28 NRC rule revisions, 16 left after the deadline, with chips for 12 published before the deadline, 15 scheduled for final publication and 1 scheduled proposal",
+    "url": "posts/news/2026-12-09-nrc-rule-overhaul-28-rules-progress-2027-timeline.html",
+    "keywords": "NRC Executive-Order-14300 rule-revision direct-final-rule significant-adverse-comment ADVANCE-Act combined-license ACRS Part-57 Part-53 Federal-Register licensing nuclear-regulation nuclear"
+  },
+  {
+    "title": "Korea's HELIOS Sodium-Cooled Fast Reactor: From SALUS-100 to 250 MW, and the Next Steps After 10 at% Metal Fuel Irradiation",
+    "date": "2026.12.09",
+    "displayDate": "2026.12.09",
+    "publishedAt": "2026-12-09T23:57:19Z",
+    "section": "news",
+    "category": "Advanced Reactors",
+    "summary": "HELIOS, the sodium-cooled fast reactor whose conceptual design KAERI, Hyundai Engineering & Construction and KEPCO Engineering & Construction unveiled on 9 December 2026, has an electrical output of 250 MW, with basic design targeted for 2029 and a construction permit application for the early 2030s. Its metal fuel rods were irradiated in BOR-60 to a burnup of 10 at% and evaluated; what remains is destructive post-irradiation examination, showing the data apply to HELIOS design conditions, the reactor design pre-review that took effect in November 2026, and the SMR technical standards the NSSC is pushing to establish in 2028.",
+    "thumbnail": "assets/images/news/2026-12-09-helios-sfr-metal-fuel-licensing-path/thumbnail_01.webp",
+    "thumbnailAlt": "Two technicians checking piping on the top cover of a pool-type sodium-cooled fast reactor vessel on a reactor building operating floor. A title plate on the left reads 250 MW HELIOS, fuel tests and standards come next, with chips for BOR-60 rods at 10 at% evaluated, SMR standards targeted for 2028 and basic design targeted for 2029",
+    "url": "posts/news/2026-12-09-helios-sfr-metal-fuel-licensing-path.html",
+    "keywords": "sodium-cooled-fast-reactor HELIOS SALUS-100 PGSFR metal-fuel BOR-60 burnup post-irradiation-examination design-pre-review SMR-standards NSSC KAERI HALEU Natrium nuclear"
+  },
+  {
     "title": "Centrus Pulls Its Enrichment Buildout 13 Years Forward: Centrifuge Production and HALEU and LEU Supply",
     "date": "2026.12.09",
     "displayDate": "2026.12.09",
