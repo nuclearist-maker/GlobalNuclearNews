@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "Romania's Doicești SMR After the NuScale Split, and the Sharing of First-Unit Performance Risk",
+    "date": "2026.12.10",
+    "displayDate": "2026.12.10",
+    "publishedAt": "2026-12-10T18:38:49Z",
+    "section": "news",
+    "category": "SMR",
+    "summary": "Romania's SNN ended its partnership with NuScale on 9 December 2026 after NuScale did not commit to a binding Framework Agreement and to a purchase option that either defers payment until the first module runs or makes the supplier repay the cost of 5 modules if it underperforms. The 2023 EXIM and DFC letters of interest are non-binding, and repayment responsibility under export finance stays with the borrower and guarantor. The natural gas site assessment is scheduled to give preliminary results from March 2027 and a final study in October 2027, and the contract terms for a new supplier will be set in the updated implementation strategy.",
+    "thumbnail": "assets/images/news/2026-12-10-doicesti-nuscale-split-first-module-risk/thumbnail_01.webp",
+    "thumbnailAlt": "A long meeting table with a contract bundle in the middle as one negotiating team stands up. A title plate on the left reads Doicești SMR ends its NuScale partnership, with chips for the 9 December 2026 split, the 5-module reimbursement condition and the final gas study in October 2027",
+    "url": "posts/news/2026-12-10-doicesti-nuscale-split-first-module-risk.html",
+    "keywords": "Doicesti SMR first-of-a-kind risk-sharing performance-guarantee final-investment-decision Nu Scale Nuclearelectrica EXIM DFC export-finance Darlington BWRX-300 Romania nuclear"
+  },
+  {
     "title": "Part 57, a Dedicated Licensing Rule for Microreactors: New Requirements for Factory Fuel Loading, Transport and Emergency Planning",
     "date": "2026.12.09",
     "displayDate": "2026.12.09",
