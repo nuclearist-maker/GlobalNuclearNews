@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "Texas's First Advanced Nuclear Grants: 14 Awards and the Reach of Reimbursement Funding",
+    "date": "2026.12.11",
+    "displayDate": "2026.12.11",
+    "publishedAt": "2026-12-11T16:11:51Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "On 9 December 2026 the Texas Governor's Office awarded up to $345 million to 14 projects in the first TANDF round. The grants repay eligible costs already paid from the recipient's own funds, quarter by quarter, and of the three construction projects only Long Mott holds a construction permit. No grant period may extend past 31 August 2029, so actual reimbursement will be set by each project's FID, NRC schedule and agreement milestones.",
+    "thumbnail": "assets/images/news/2026-12-11-texas-tandf-first-awards-reimbursement-grants/thumbnail_01.webp",
+    "thumbnailAlt": "Two workers in a fabrication shop hooking a crane to a large reactor vessel forging ring. A title plate on the left reads Texas picks 14 nuclear grants, with the line Owners pay first; the state reimburses later, and chips for up to $345 million, 78 bids for about $1.66 billion and a grant period to 31 Aug 2029",
+    "url": "posts/news/2026-12-11-texas-tandf-first-awards-reimbursement-grants.html",
+    "keywords": "Texas TANDF TANEO advanced-nuclear reimbursement-grants ANCRP PDSCRP HB14 Long-Mott Blue-Energy Fermi-America ARDP NRC construction-permit nuclear"
+  },
+  {
     "title": "Kazakhstan's Balkhash Plant: Russia's State Export Loan and the Local Content Conditions",
     "date": "2026.12.11",
     "displayDate": "2026.12.11",
@@ -11,6 +24,19 @@ const posts = [
     "thumbnailAlt": "Two survey workers boxing soil cores beside a drilling rig on the steppe. A title plate on the left reads A Russian loan for Balkhash, with the subtitle Loan rate, term and repayment undisclosed, and chips for the 85% Russian loan, the EPC contract signed in Sep 2026 and the 30% local content target",
     "url": "posts/news/2026-12-11-kazakhstan-balkhash-rosatom-financing-localization.html",
     "keywords": "Balkhash Kazakhstan Rosatom state-export-loan local-content intergovernmental-agreement EPC VVER-1200 KNPP Atomstroyexport CNNC Moyynkum nuclear-exports nuclear"
+  },
+  {
+    "title": "The Factors Behind Shorter CANDU Major Component Replacement Outages and Their Meaning for Wolsong Units 2 to 4",
+    "date": "2026.12.11",
+    "displayDate": "2026.12.11",
+    "publishedAt": "2026-12-11T16:11:51Z",
+    "section": "news",
+    "category": "Large Reactors",
+    "summary": "Bruce Power completed the Unit 5 defuel in November 2026 in 19.5 days, less than half the 46 days on Unit 6, and Darlington finished its Unit 4 refurbishment in 968 days. Preparation before the outage, two-trolley defuelling, chemical decontamination, robotic tooling, full-scale mock-up training and approximately 8,000 lessons learned are cited as the reasons. Because Korean continued operation runs 10 years from design-life expiry, time saved on replacement at Wolsong 2, whose design life ended on 1 November 2026, becomes operating time if replacement is the critical path to restart. An operating licence amendment for Wolsong Units 2 to 4 was applied for in October 2026, with KINS review and an NSSC decision still to come.",
+    "thumbnail": "assets/images/news/2026-12-11-candu-mcr-shorter-outages-wolsong-units/thumbnail_01.webp",
+    "thumbnailAlt": "A crane lowering a cylindrical steam generator through an opening in a reactor building roof. A title plate on the left reads CANDU refurbishments speed up, with the subtitle Lessons for Wolsong Units 2 to 4 and chips for the 19.5-day Unit 5 defuel, Unit 3 back over 7 months early, and Wolsong 2 design life ended Nov 2026",
+    "url": "posts/news/2026-12-11-candu-mcr-shorter-outages-wolsong-units.html",
+    "keywords": "CANDU major-component-replacement MCR pressure-tubes continued-operation Wolsong PHWR defuel Bruce-Power Darlington OPG CNSC regulatory-hold-points NSSC nuclear"
   },
   {
     "title": "Romania's Doicești SMR After the NuScale Split, and the Sharing of First-Unit Performance Risk",

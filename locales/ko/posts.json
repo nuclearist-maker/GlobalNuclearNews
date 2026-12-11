@@ -13363,5 +13363,35 @@
     "keywords": "카자흐스탄 Balkhash 원전의 러시아 수출 차관과 국산화 조건 Balkhash Kazakhstan Rosatom state-export-loan local-content intergovernmental-agreement EPC VVER-1200 KNPP Atomstroyexport CNNC Moyynkum nuclear-exports nuclear",
     "en_sha256": "44a4abad8e148213da9bdd31762ae9f4021c9985c56c50fdb784ea6dc1bda62e",
     "ko_sha256": "4e73ed111437397c13afdbf57b8dc4c2496ce830620769e1015f096cc3ff948a"
+  },
+  {
+    "title": "CANDU 주요 기기 교체 공정의 단축 요인과 월성 2~4호기 계속운전에 주는 의미",
+    "date": "2026.12.11",
+    "displayDate": "2026.12.11",
+    "publishedAt": "2026-12-11T16:11:51Z",
+    "section": "news",
+    "category": "대형 원전",
+    "summary": "캐나다형 가압중수로(Canada Deuterium Uranium, CANDU)인 월성 2호기는 보도에 따르면 2026년 11월 1일 30년 설계수명이 만료됐습니다. 실제 발전은 그보다 앞서 멈췄는데, 2025년 9월 계획예방정비에 들어간 뒤 원전 내부 배관을 받치는 지지대 일부가 설계 도면과 다르게 설치된 사실이 확인돼 보완작업으로 발전을 멈춘 상태입니다. 국내 계속운전 허가는…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-11-candu-mcr-shorter-outages-wolsong-units/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "CANDU 주요 기기 교체 공정의 단축 요인과 월성 2~4호기 계속운전에 주는 의미 대표 이미지",
+    "url": "posts/news/2026-12-11-candu-mcr-shorter-outages-wolsong-units.html",
+    "keywords": "CANDU 주요 기기 교체 공정의 단축 요인과 월성 2~4호기 계속운전에 주는 의미 CANDU major-component-replacement MCR pressure-tubes continued-operation Wolsong PHWR defuel Bruce-Power Darlington OPG CNSC regulatory-hold-points NSSC nuclear",
+    "en_sha256": "b10e560e104002dc21b986e6c93a6771a80ba0ac8843cfae186a0a2300190082",
+    "ko_sha256": "ddb8001619c31ba8f1061165da9ef8897f63fce7c17ff53d1ac73b82eeb428ce"
+  },
+  {
+    "title": "텍사스 첨단원자력 보조금 첫 선정 14건과 환급형 지원의 범위",
+    "date": "2026.12.11",
+    "displayDate": "2026.12.11",
+    "publishedAt": "2026-12-11T16:11:51Z",
+    "section": "news",
+    "category": "정책 및 규제",
+    "summary": "미국 텍사스 주지사실은 2026년 12월 9일 텍사스 첨단원자력개발기금(Texas Advanced Nuclear Development Fund, TANDF)의 첫 선정에서 14개 사업에 최대 3억 4,500만 달러를 배정했다고 발표했습니다. 주 정부가 원자로 건설 사업에 직접 보조금을 주는 제도여서, 새 원자로를 준비하는 사업자와 기자재 공급사는 이 돈이 언제, 어떤 비용에…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-11-texas-tandf-first-awards-reimbursement-grants/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "텍사스 첨단원자력 보조금 첫 선정 14건과 환급형 지원의 범위 대표 이미지",
+    "url": "posts/news/2026-12-11-texas-tandf-first-awards-reimbursement-grants.html",
+    "keywords": "텍사스 첨단원자력 보조금 첫 선정 14건과 환급형 지원의 범위 Texas TANDF TANEO advanced-nuclear reimbursement-grants ANCRP PDSCRP HB14 Long-Mott Blue-Energy Fermi-America ARDP NRC construction-permit nuclear",
+    "en_sha256": "cc6157ee4a27052a009b45e9aaf4c7a4adbc0fb02e122fc4e85b2c0587759c54",
+    "ko_sha256": "da4d956a809a24ef163358ab57f326f8aa80fbd7ca1d65d76ae96603a8354c20"
   }
 ]
