@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "Kazakhstan's Balkhash Plant: Russia's State Export Loan and the Local Content Conditions",
+    "date": "2026.12.11",
+    "displayDate": "2026.12.11",
+    "publishedAt": "2026-12-11T15:41:31Z",
+    "section": "news",
+    "category": "Large Reactors",
+    "summary": "Kazakhstan named Rosatom lead of its first nuclear plant, Balkhash, in June 2025, and on 28 May 2026 the two governments signed a principles agreement and a state export loan agreement with the Kazakh government as borrower. The agency head said the loan covers 85% of construction costs and the government 15%, while the loan's rate, maturity and repayment terms have not been disclosed. The local content target is 30%, the field stage of the site survey is 99% complete and first concrete at unit 1 is expected in 2029. For the second plant, an intergovernmental agreement with CNNC as priority partner is being worked on.",
+    "thumbnail": "assets/images/news/2026-12-11-kazakhstan-balkhash-rosatom-financing-localization/thumbnail_01.webp",
+    "thumbnailAlt": "Two survey workers boxing soil cores beside a drilling rig on the steppe. A title plate on the left reads A Russian loan for Balkhash, with the subtitle Loan rate, term and repayment undisclosed, and chips for the 85% Russian loan, the EPC contract signed in Sep 2026 and the 30% local content target",
+    "url": "posts/news/2026-12-11-kazakhstan-balkhash-rosatom-financing-localization.html",
+    "keywords": "Balkhash Kazakhstan Rosatom state-export-loan local-content intergovernmental-agreement EPC VVER-1200 KNPP Atomstroyexport CNNC Moyynkum nuclear-exports nuclear"
+  },
+  {
     "title": "Romania's Doicești SMR After the NuScale Split, and the Sharing of First-Unit Performance Risk",
     "date": "2026.12.10",
     "displayDate": "2026.12.10",

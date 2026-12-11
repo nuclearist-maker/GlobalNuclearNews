@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "base_commit": "6df7d0499a4085c28920b32047a5338371678cf9",
+  "base_commit": "2723c966c7581f4b22cf9d2138bfc9902b835df5",
   "release_files": {
-    "assets/app.js": "81099ae771add870c6c7a436bc2139fb97797dbfa35e0b63a7ad7dbfda405a27",
-    "assets/images/ko/news/2026-12-10-doicesti-nuscale-split-first-module-risk/body_01.avif": "fd8a40a6a85cd3431ff3a61704da68e99523b5724df498dae9d4df9b6331e11f",
-    "assets/images/ko/news/2026-12-10-doicesti-nuscale-split-first-module-risk/body_02.avif": "8eb1c58012d987009abf6c00128b8d639ad993c77009c0c143fa9f510c3d1f41",
-    "assets/images/ko/news/2026-12-10-doicesti-nuscale-split-first-module-risk/body_03.avif": "6bae8e0fee78508471b872ba6cc727863f330f36f0829b8bbed8395b348d3a26",
-    "assets/images/ko/news/2026-12-10-doicesti-nuscale-split-first-module-risk/thumbnail_01.avif": "23074a689aeed01515a26067be58ea8e79562c7bfad5208c6ee19a7369ec8e44",
-    "assets/images/ko/news/2026-12-10-doicesti-nuscale-split-first-module-risk/thumbnail_01.thumb.avif": "95da3282c047b1910dd4a53a21dcc288733db76793954c1f73240f399f6a08c6",
-    "assets/images/news/2026-12-10-doicesti-nuscale-split-first-module-risk/body_01.webp": "d38552f0104175f08e0ed29ce8941e716ae237d67bb8ad72243a9048df120169",
-    "assets/images/news/2026-12-10-doicesti-nuscale-split-first-module-risk/body_02.webp": "8e0bb21ff18c4f661a22a38443f0570ccc0117ed99662390bd6238cfb2c6992a",
-    "assets/images/news/2026-12-10-doicesti-nuscale-split-first-module-risk/body_03.webp": "a8e791ec43657003c4430d07290cef0f8915d35079ac2d2c6ef6da1bdcc31f50",
-    "assets/images/news/2026-12-10-doicesti-nuscale-split-first-module-risk/thumbnail_01.webp": "3bf1493f7319e7fa30368168b3a4187124108e311345161a48b50f36a7a35414",
-    "locales/ko/assets.json": "6938ca8a9ce6433de7e109ec435ac9488e5a0bc4f83a9a3623a26f0490a4423a",
-    "locales/ko/posts.json": "051e50893861a94086b2d64d58ed534c6704e64e735f84f1b2265e9f06b2c9f9",
-    "locales/ko/posts/news/2026-12-10-doicesti-nuscale-split-first-module-risk.html": "26c8afe191653f3beaa4064d6e24c2c85ac7df505a80398170e78b47623d033f",
-    "posts/news/2026-12-10-doicesti-nuscale-split-first-module-risk.html": "8e4b718593e250d5bcd6c4fbd10a741d0a96692322b8f1b380f6a1f30eea6544",
-    "qa/deployments/current.json": "88247218312a96ef51f132b48de45a21d143a9661261f3e6dc0e74951b2a07ac"
+    "assets/app.js": "df55e7c01972f56813c2a4ea7cb2925b70d942435558ce7f30de8274ffa7a2cc",
+    "assets/images/ko/news/2026-12-11-kazakhstan-balkhash-rosatom-financing-localization/body_01.avif": "4a2b98996b6eb772ecbddf0158a5770a7ea4e418ec7537628227d58aca0734a6",
+    "assets/images/ko/news/2026-12-11-kazakhstan-balkhash-rosatom-financing-localization/body_02.avif": "51b3ce362ee7a4873d0d285f013081ea45fb3180814d8cc7232f6967bdb6e582",
+    "assets/images/ko/news/2026-12-11-kazakhstan-balkhash-rosatom-financing-localization/body_03.avif": "be0aab6caf4691acf6981c595cb054277ea8e5b634ee1645424877d48a95954e",
+    "assets/images/ko/news/2026-12-11-kazakhstan-balkhash-rosatom-financing-localization/thumbnail_01.avif": "80c49eb3528be286a45857c4ee43fb70a55e4aca08e4ca27862465702dac6b9e",
+    "assets/images/ko/news/2026-12-11-kazakhstan-balkhash-rosatom-financing-localization/thumbnail_01.thumb.avif": "8ce172640712d968beb56d9f7b9b9db0bfcad4f74edcb48a2509dd8ce71f19e2",
+    "assets/images/news/2026-12-11-kazakhstan-balkhash-rosatom-financing-localization/body_01.webp": "bfe3341c6c31d65369080ae49a3b950e9dc77efd45727f7874707f95d896108a",
+    "assets/images/news/2026-12-11-kazakhstan-balkhash-rosatom-financing-localization/body_02.webp": "c5c1d719619379a05030170329045c677477f214ffd3023cb0d2bfaec6495583",
+    "assets/images/news/2026-12-11-kazakhstan-balkhash-rosatom-financing-localization/body_03.webp": "1171728064f0c59af4a7355ffceb28e94b56f1506daebcb343557b261fcee2dc",
+    "assets/images/news/2026-12-11-kazakhstan-balkhash-rosatom-financing-localization/thumbnail_01.webp": "7ec6aa02129da2b82d5a50b7c2732020869addbc6bb3f523ea00bf54d98a6351",
+    "locales/ko/assets.json": "3d73f832c1c1e9a540aca09740d1115e1cb05d6ed80270f805956a634c25e9ee",
+    "locales/ko/posts.json": "1a47971c2197c779a6779d64b619f641b43a5c1148338a9b947de932326e4be4",
+    "locales/ko/posts/news/2026-12-11-kazakhstan-balkhash-rosatom-financing-localization.html": "4e73ed111437397c13afdbf57b8dc4c2496ce830620769e1015f096cc3ff948a",
+    "posts/news/2026-12-11-kazakhstan-balkhash-rosatom-financing-localization.html": "44a4abad8e148213da9bdd31762ae9f4021c9985c56c50fdb784ea6dc1bda62e",
+    "qa/deployments/current.json": "86421efabd7d087a95033640ce04d49c5e8d77cec18fc53cd03bf466cb7c8c5b"
   },
   "verification": {
-    "local_publish_gate_sha256": "f01d97f739ee2a6411b047ef1060a8af9f9bcd419cde7212f818d8e45fba332d",
-    "independent_review_sha256": "c056ab8594c94fbe78ec56f1dfa14a91768792fd39b36834cd8c8716621b4d44",
-    "reviewed_release_sha256": "d397e49d064884291f7d2e2665a0f6deef93a7e55d15d4b5f2324a0accc8791d"
+    "local_publish_gate_sha256": "d1cae03a9a958008cddb10a6f6e636ebea0c8ce5f9c9944a4a9fe2efbb93166e",
+    "independent_review_sha256": "51b9c9401b42ce03390744750429cec2e55fda06719587b3fd0af810074f5afd",
+    "reviewed_release_sha256": "0315ec375e1ca50847b0188e60790f96ac1859a204acd1c10e43f2e1ed8625c7"
   }
 }
