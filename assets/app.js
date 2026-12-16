@@ -1,5 +1,31 @@
 const posts = [
   {
+    "title": "Two Routes to Fuel for Kairos Power: A Kazatomprom Natural Uranium Deal and a DOE HALEU Allocation",
+    "date": "2026.12.16",
+    "displayDate": "2026.12.16",
+    "publishedAt": "2026-12-16T21:41:22Z",
+    "section": "news",
+    "category": "Fuel Cycle",
+    "summary": "On 15 December 2026 Kazatomprom announced a multi-year natural uranium supply agreement with Kairos Power, after Kairos announced a finalized contract to receive DOE-held HALEU for its Hermes 1 demonstration reactor. The two contracts are separate routes for commercial feed and demonstration fuel, no performer has been disclosed for conversion, enrichment and deconversion of the commercial feed, and private U.S. HALEU enrichment is expected from Centrus by 2029 and targeted by General Matter for 2030.",
+    "thumbnail": "assets/images/news/2026-12-16-kairos-power-natural-uranium-haleu-fuel-paths/thumbnail_01.webp",
+    "thumbnailAlt": "Two workers in a shipping warehouse moving a pallet of uranium concentrate drums toward a container by forklift. A title plate on the left reads Kairos secures feed and demo fuel, with the line Who processes commercial feed undisclosed, and chips for Kazatomprom feed for the first 500 MW, DOE HALEU for Hermes 1 and private HALEU expected or targeted for 2029-2030",
+    "url": "posts/news/2026-12-16-kairos-power-natural-uranium-haleu-fuel-paths.html",
+    "keywords": "Kairos-Power Kazatomprom HALEU HALEU-allocation DOE natural-uranium TRISO Hermes-1 Hermes-2 enrichment deconversion Centrus General-Matter fuel-cycle nuclear"
+  },
+  {
+    "title": "Safety Concept of a Shipyard-Built Floating Molten Salt Reactor: The Fleet Nuclear–Hanwha Ocean 100 MW Demonstration and the DOE–NRC Approval Path",
+    "date": "2026.12.16",
+    "displayDate": "2026.12.16",
+    "publishedAt": "2026-12-16T21:41:22Z",
+    "section": "news",
+    "category": "Marine Nuclear",
+    "summary": "On 14 December 2026 Fleet Nuclear and Hanwha Ocean announced a memorandum to build a 100 MW floating molten salt reactor demonstration plant in the United States, with operation targeted for 2032. The principle of draining fuel salt into subcritical tanks in abnormal operation has its design basis in the 1960s MSRE safety analysis, while the F500's drain tank and Can replacement figures have not been published. The demonstration goes through DOE authorization and commercial deployment through NRC licensing, and an October 2026 NRC rule lets commercial applications consider data from DOE-authorized facilities that have demonstrated safe function in testing.",
+    "thumbnail": "assets/images/news/2026-12-16-fleet-floating-msr-replaceable-reactor-doe-nrc/thumbnail_01.webp",
+    "thumbnailAlt": "A gantry crane lowering a cylindrical reactor silo block into a rectangular hull in a building dock. A title plate on the left reads A floating molten salt reactor built in a shipyard, with the line Fuel salt drains to subcritical tanks in abnormal operation, and chips for a 100 MW demo with operation targeted for 2032, DOE authorization for the demo and NRC licensing for commercial units",
+    "url": "posts/news/2026-12-16-fleet-floating-msr-replaceable-reactor-doe-nrc.html",
+    "keywords": "floating-nuclear molten-salt-reactor Fleet-Nuclear Hanwha-Ocean F500 gravity-drain subcriticality MSRE Thor Con DOE-authorization NRC Part-53 shipyard-construction maritime-nuclear nuclear"
+  },
+  {
     "title": "Texas's First Advanced Nuclear Grants: 14 Awards and the Reach of Reimbursement Funding",
     "date": "2026.12.11",
     "displayDate": "2026.12.11",
