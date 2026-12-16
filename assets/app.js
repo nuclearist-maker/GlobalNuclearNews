@@ -13,6 +13,19 @@ const posts = [
     "keywords": "Kairos-Power Kazatomprom HALEU HALEU-allocation DOE natural-uranium TRISO Hermes-1 Hermes-2 enrichment deconversion Centrus General-Matter fuel-cycle nuclear"
   },
   {
+    "title": "India's SHANTI Act: Private Companies' Eligibility for Nuclear Licences, Operator Liability Caps by Thermal Power, a Narrower Right of Recourse and the August 2026 Draft Rules",
+    "date": "2026.12.16",
+    "displayDate": "2026.12.16",
+    "publishedAt": "2026-12-16T23:25:02Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "India's SHANTI Act, published in December 2025, makes companies incorporated in India eligible to apply for nuclear licences, provides for operator liability caps in bands of 100 to 3,000 crore rupees by reactor thermal power, and limits the operator's right of recourse to written contracts and intentional acts. The central government sets commencement provision by provision by Gazette notification. The DAE released draft subordinate rules on 14 August 2026 that require foreign designs to be certified or approved in their country of origin and operating abroad, and it says private licence applications will be considered once the rules are notified.",
+    "thumbnail": "assets/images/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules/thumbnail_01.webp",
+    "thumbnailAlt": "Workers fixing rebar on top of a cylindrical concrete wall while a crane lifts formwork at a construction site. A title plate on the left carries the line India's SHANTI Act, published 21 Dec 2025, the title Private nuclear law enacted, the line Applications considered after rules are notified, and chips for statutory caps of 100 to 3,000 crore, recourse grounds of contract and intent, and draft rules of 14 Aug 2026",
+    "url": "posts/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules.html",
+    "keywords": "India SHANTI-Act nuclear-liability operator-liability right-of-recourse supplier-liability nuclear-licensing draft-rules DAE Cameco uranium Canada Jaitapur Kovvada nuclear"
+  },
+  {
     "title": "Safety Concept of a Shipyard-Built Floating Molten Salt Reactor: The Fleet Nuclear–Hanwha Ocean 100 MW Demonstration and the DOE–NRC Approval Path",
     "date": "2026.12.16",
     "displayDate": "2026.12.16",

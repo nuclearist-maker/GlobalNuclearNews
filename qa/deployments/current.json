@@ -2,9 +2,9 @@
   "version": 1,
   "kind": "news-publication",
   "new_posts": [],
-  "base_commit": "ac2bb0f28612fba2a17c5568014c5612387d2c65",
+  "base_commit": "0dd8741bd8abbb55d6b1d3357256dffe3e29c420",
   "new_news_paths": [
-    "posts/news/2026-12-16-belgium-doel4-tihange3-lto-deal-cfd-waste-fees.html"
+    "posts/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules.html"
   ],
   "changed_features": [
     {
@@ -24,22 +24,22 @@
     }
   ],
   "release_files": {
-    "assets/app.js": "766a916fd7d0983060683d9ef09e65d77cda7b24f498f5909943a3c5ae859105",
-    "assets/images/ko/news/2026-12-16-belgium-doel4-tihange3-lto-deal-cfd-waste-fees/body_01.avif": "2a978405e236f067d68083b8cd5b2daef29b509e47be4f9ab80bbdcdd14968c3",
-    "assets/images/ko/news/2026-12-16-belgium-doel4-tihange3-lto-deal-cfd-waste-fees/body_02.avif": "55a87f392c6ceee9c67aae0037bcae451706de79a130270c77e8e64f370a60ef",
-    "assets/images/ko/news/2026-12-16-belgium-doel4-tihange3-lto-deal-cfd-waste-fees/thumbnail_01.avif": "4f93d44a83a24cbfe410cad5e5c5b9b4853ee014502712cf8194166ddbb64572",
-    "assets/images/ko/news/2026-12-16-belgium-doel4-tihange3-lto-deal-cfd-waste-fees/thumbnail_01.thumb.avif": "3b57ccbeb0cc8b2f1c1cd2567837ad560baa25445909d15d1f3c1a3de455d708",
-    "assets/images/news/2026-12-16-belgium-doel4-tihange3-lto-deal-cfd-waste-fees/body_01.webp": "b13800bad4c0e979b158dabfc8423414935c844e8b3a56ea2d342331e68348d2",
-    "assets/images/news/2026-12-16-belgium-doel4-tihange3-lto-deal-cfd-waste-fees/body_02.webp": "518fae1784b362b82403e9cc582b836b7fee5119277b217a8a6b97c967b6ed79",
-    "assets/images/news/2026-12-16-belgium-doel4-tihange3-lto-deal-cfd-waste-fees/thumbnail_01.webp": "4777e4ccac510a63a501309346f65879b1a66ba47fb4be7c401da40a6af3b69d",
-    "locales/ko/assets.json": "f74fbe3f5e2b7b45b7ea62141408d891b31070e55351187b32a9b3b1773066ff",
-    "locales/ko/posts.json": "35652a4aecf0f861060924d555eaea890a85c625fc568d4e792e8ffb7cb5fa22",
-    "locales/ko/posts/news/2026-12-16-belgium-doel4-tihange3-lto-deal-cfd-waste-fees.html": "8c97b7ff26fa37b795c3353a3ecb60ba795996dc0ae1ca1b83706844f3f6efe1",
-    "posts/news/2026-12-16-belgium-doel4-tihange3-lto-deal-cfd-waste-fees.html": "c447ad6fe32fe8166518ec56ba7d7d1efe0fd3a3235601c1ecfffda5210d1a79"
+    "assets/app.js": "6d22eecfc5ea79335db64cec6a089ec87b1657afcee2940755b2ecaf06f04c36",
+    "assets/images/ko/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules/body_01.avif": "d5d7865513e5a1115a039c5fc720b100ae0e0977b80daf8e4b40a83409c16b59",
+    "assets/images/ko/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules/body_02.avif": "a927da46ff3c2f8a09fcbf6a968d0511f6d3f1b4d0e6ab1197eb2966bcf784b6",
+    "assets/images/ko/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules/thumbnail_01.avif": "2992da749f4ae9c0f46419af1b9d0e50a6dfac335aab3b4a821d42aade6386e3",
+    "assets/images/ko/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules/thumbnail_01.thumb.avif": "37d6141451ff520226936f4b5fee1376c5d99edab122cbabf2fa64c630474baf",
+    "assets/images/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules/body_01.webp": "cc40995d4ff822097aed8e3cb84cae297c9bd1eeb8e430e45060bb6aa0e15417",
+    "assets/images/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules/body_02.webp": "cef3cd032ab151b90853489d1b2d2b1aa21529afc6cc3fc7fb8eeadc830e6fd2",
+    "assets/images/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules/thumbnail_01.webp": "c2d70ec03e31f60bc37852b8392556503a1e78f1cb8b6ffdc9059d0f9d8de31f",
+    "locales/ko/assets.json": "fab6e2ad7d8113b2dcdde7e6b2e7169fe7918af9e413df39798ce0ac4c0cecad",
+    "locales/ko/posts.json": "5ea26e431f75a33dfde5158c8c8ba109b6d9563cfc86ebbcd479124faf89b4a9",
+    "locales/ko/posts/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules.html": "85bc677d8c94217d097e01ac7c335e817e159e793fac819ddd298e5b6027cbb0",
+    "posts/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules.html": "f1c06dfd8ce8159be05f8c31b4833be5e33bf10784e7bba0e5108b6973886e7c"
   },
   "verification": {
-    "local_publish_gate_sha256": "e5529f67b154bc0180c641a84c9e0664d731a0d6736dc96b0c9ad1abf2880a75",
-    "content_review_sha256": "2a7f39c4091f4c6ba8089f6b906cf952e00ce046cd2e6cf1c3a84c805ad329a3",
+    "local_publish_gate_sha256": "b3609ef0ae5e702ccad31b529cf642e0ba7ce7c23eac99e12547ce157a74c970",
+    "content_review_sha256": "9f0a4788de81c2dcc64081ae7bcbf201d6404078af7446ac7d7c5bbbd9466c82",
     "review_status": "PASS"
   }
 }
