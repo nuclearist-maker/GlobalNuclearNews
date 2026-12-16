@@ -26,6 +26,19 @@ const posts = [
     "keywords": "floating-nuclear molten-salt-reactor Fleet-Nuclear Hanwha-Ocean F500 gravity-drain subcriticality MSRE Thor Con DOE-authorization NRC Part-53 shipyard-construction maritime-nuclear nuclear"
   },
   {
+    "title": "Belgium's 10-Year Extension of Doel 4 and Tihange 3: Risk Sharing with Engie and the Talks on a 7-Reactor Takeover",
+    "date": "2026.12.16",
+    "displayDate": "2026.12.16",
+    "publishedAt": "2026-12-16T22:31:34Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "The Belgian government and Engie closed the 10-year extension of Doel 4 and Tihange 3 on 14 March 2025 through a joint venture in which the state is to hold 50%, a two-way CfD whose strike price was sized for a 7% target IRR in the 2024 notification, and a EUR 15 billion waste cap on an end-2022 basis paid by Synatom to Hedera; both units restarted in 2025. The cap's volumes assume no long-term operation, and waste from the extended operation is invoiced separately to BE-NUC and Luminus pro rata to ownership. Separate talks launched in 2026 for the state to buy all 7 reactors ended 12 December without heads of terms, and the Letter of Intent stays in force until 30 June 2027 unless ended early.",
+    "thumbnail": "assets/images/news/2026-12-16-belgium-doel4-tihange3-lto-deal-cfd-waste-fees/thumbnail_01.webp",
+    "thumbnailAlt": "Two operators in a control room checking instruments against an open procedure. A title plate on the left reads Belgium: 2 reactors extended, 7 in takeover talks, with the line Extension closed in 2025; takeover at Letter of Intent stage, and chips for a EUR 15 billion waste cap, a 7% target IRR (2024 notification) and a Letter of Intent to 30 Jun 2027",
+    "url": "posts/news/2026-12-16-belgium-doel4-tihange3-lto-deal-cfd-waste-fees.html",
+    "keywords": "Belgium Doel-4 Tihange-3 Engie Electrabel BE-NUC long-term-operation contract-for-difference waste-cap Hedera state-aid European-Commission FANC nuclear-acquisition nuclear"
+  },
+  {
     "title": "Texas's First Advanced Nuclear Grants: 14 Awards and the Reach of Reimbursement Funding",
     "date": "2026.12.11",
     "displayDate": "2026.12.11",
