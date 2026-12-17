@@ -13468,5 +13468,20 @@
     "keywords": "냉각탑 없는 Xe-100: Long Mott 공랭식 복수기 설계값과 서부 데이터센터 부지의 물 air-cooled-condenser Xe-100 X-energy Tract Long-Mott data-centers cooling-water dry-cooling turbine-back-pressure HTGR SMR NRC EPRI nuclear",
     "en_sha256": "049a3f07df2109e047006c054ea38885120918e300671db19b66cc5368791cc3",
     "ko_sha256": "8508d3710abc604a164a61c1dc81e1417125f7daebc0f424db26fe355e5165ba"
+  },
+  {
+    "title": "영국 AGR 흑연 노심의 운전 한도와 Heysham 1 개선명령: 지진 안전사례 14.65 TWd와 정비 작업의 이산화탄소 관리",
+    "date": "2026.12.17",
+    "displayDate": "2026.12.17",
+    "publishedAt": "2026-12-17T18:40:18Z",
+    "section": "news",
+    "category": "대형 원전",
+    "summary": "영국 원자력규제청(Office for Nuclear Regulation, ONR)은 2026년 12월 14일, Heysham 1 원전(영국)의 이산화탄소 누출을 이유로 운영사 EDF Energy(영국, 이하 EDF)에 개선명령 을 송달했다고 발표했습니다. Heysham 1은 EDF가 2026년 7월 22일 발전 종료 예상을 2030년 3월로 늦춘 개량형 가스냉각로(Advanced…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-17-heysham1-agr-graphite-limits-improvement-notice/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "영국 AGR 흑연 노심의 운전 한도와 Heysham 1 개선명령: 지진 안전사례 14.65 TWd와 정비 작업의 이산화탄소 관리 대표 이미지",
+    "url": "posts/news/2026-12-17-heysham1-agr-graphite-limits-improvement-notice.html",
+    "keywords": "영국 AGR 흑연 노심의 운전 한도와 Heysham 1 개선명령: 지진 안전사례 14.65 TWd와 정비 작업의 이산화탄소 관리 AGR graphite-core keyway-root-cracking core-burn-up safety-case improvement-notice prohibition-notice periodic-shutdown Heysham-1 Hartlepool Torness EDF ONR UK nuclear",
+    "en_sha256": "436af8539b8b7d38336c634f59fa0f5bd3fa09ef6f1a8d2c4b362fe1b3d02491",
+    "ko_sha256": "43da208dbaf98b1595e66e7a47dedff5066802fa33fbd71198319b3a19c9f6c7"
   }
 ]

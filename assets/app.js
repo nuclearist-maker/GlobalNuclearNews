@@ -13,6 +13,19 @@ const posts = [
     "keywords": "air-cooled-condenser Xe-100 X-energy Tract Long-Mott data-centers cooling-water dry-cooling turbine-back-pressure HTGR SMR NRC EPRI nuclear"
   },
   {
+    "title": "UK AGR Graphite Core Limits and the Heysham 1 Improvement Notice: a 14.65 TWd Seismic Safety Case and Carbon Dioxide Control in Maintenance",
+    "date": "2026.12.17",
+    "displayDate": "2026.12.17",
+    "publishedAt": "2026-12-17T18:40:18Z",
+    "section": "news",
+    "category": "Large Reactors",
+    "summary": "On 14 December 2026, the UK Office for Nuclear Regulation (ONR) announced an improvement notice on EDF over a carbon dioxide leak during maintenance at Heysham 1, with compliance due by 19 January 2027. The notice rests on workplace safety law and targets carbon dioxide risk management in the maintenance area. Separately, each graphite core safety case sets the operating range in core burn-up and cracked-brick conditions, and a January 2025 ONR assessment report found the Heysham 1 seismic safety case justified up to 14.65 TWd and recommended agreement.",
+    "thumbnail": "assets/images/news/2026-12-17-heysham1-agr-graphite-limits-improvement-notice/thumbnail_01.webp",
+    "thumbnailAlt": "A technician in white overalls using a flashlight to examine a core model built from graphite bricks. A title plate on the left carries the line Heysham 1, UK · ONR, 14 Dec 2026, the title Graphite core burn-up limits, the line Improvement notice over a maintenance gas leak, and chips for Seismic case 14.65 TWd, recommended; Up to 227 axially cracked bricks; and Comply by 19 Jan 2027",
+    "url": "posts/news/2026-12-17-heysham1-agr-graphite-limits-improvement-notice.html",
+    "keywords": "AGR graphite-core keyway-root-cracking core-burn-up safety-case improvement-notice prohibition-notice periodic-shutdown Heysham-1 Hartlepool Torness EDF ONR UK nuclear"
+  },
+  {
     "title": "Two Routes to Fuel for Kairos Power: A Kazatomprom Natural Uranium Deal and a DOE HALEU Allocation",
     "date": "2026.12.16",
     "displayDate": "2026.12.16",

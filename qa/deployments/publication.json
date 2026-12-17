@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "base_commit": "ed1a2ac8991811332e20cc04ad8887f2e53f1115",
+  "base_commit": "7c1078b84b2f5546133bf62b0eaeb9c80b6161da",
   "release_files": {
-    "assets/app.js": "cd48d8b47c8dadb4f40b4526bebe5a9d0552babce3497e4e3c2d7f03f5e14ed8",
-    "assets/images/ko/news/2026-12-17-xe-100-air-cooled-condenser-western-water/body_01.avif": "f79681f21994f0c71429cb3c0b851309e07c730b808f79114b7a57e5d5968a25",
-    "assets/images/ko/news/2026-12-17-xe-100-air-cooled-condenser-western-water/body_02.avif": "80d0a91c7726c05ac4092396484efd4ee68b389c1546f5d2431d5d6ffafdf65d",
-    "assets/images/ko/news/2026-12-17-xe-100-air-cooled-condenser-western-water/thumbnail_01.avif": "17048fd176dc6428022d52bc0a027aef0497dbe90b0656872313dc9787028ee9",
-    "assets/images/ko/news/2026-12-17-xe-100-air-cooled-condenser-western-water/thumbnail_01.thumb.avif": "339af0a5b43e18136a408685a438e2a95a815245d884bf3ea175187c950d4c15",
-    "assets/images/news/2026-12-17-xe-100-air-cooled-condenser-western-water/body_01.webp": "5cb80bcf8574822746d56d49bfc0d9b26494457803a055ee78bc4262b15380ae",
-    "assets/images/news/2026-12-17-xe-100-air-cooled-condenser-western-water/body_02.webp": "813205d888ce27d3623281107e1c684e4d1f36a4d8e1282a4c7f6c37e0498875",
-    "assets/images/news/2026-12-17-xe-100-air-cooled-condenser-western-water/thumbnail_01.webp": "b715851d9ad6815d155c3ce30d760262023c57e43c1ab49ca85c46ff7b3e7e00",
-    "locales/ko/assets.json": "0a3ccce7e99ead8ed62d598c9795506bcff3f6d9ab5dc309304a17bb9f299724",
-    "locales/ko/posts.json": "a6b8a15fd13b93370ac0750875a6031261d2e44cb928f48092713e48cd9233cf",
-    "locales/ko/posts/news/2026-12-17-xe-100-air-cooled-condenser-western-water.html": "8508d3710abc604a164a61c1dc81e1417125f7daebc0f424db26fe355e5165ba",
-    "posts/news/2026-12-17-xe-100-air-cooled-condenser-western-water.html": "049a3f07df2109e047006c054ea38885120918e300671db19b66cc5368791cc3",
-    "qa/deployments/current.json": "3e26cc2bac4a70eae1d7ac6a319873163dc4b20e49bee0138043550f2a6e1afd"
+    "assets/app.js": "0eb11346d2471cee4b0e4bb8787868e5d2c5f153c5f582abe60ed60080d4b008",
+    "assets/images/ko/news/2026-12-17-heysham1-agr-graphite-limits-improvement-notice/body_01.avif": "7371a1db088baef5996f33a5df02b942a7daeee3d70a532884fa51b2affdfbc4",
+    "assets/images/ko/news/2026-12-17-heysham1-agr-graphite-limits-improvement-notice/body_02.avif": "4567b788c884b0b5590ccf52e5b9efc06eb1f7dc94ff72d3da71f12432a4d992",
+    "assets/images/ko/news/2026-12-17-heysham1-agr-graphite-limits-improvement-notice/thumbnail_01.avif": "c33f636d9149d15d355bef4d09175713fdc38c029dd0388732f7595b1f74d7d3",
+    "assets/images/ko/news/2026-12-17-heysham1-agr-graphite-limits-improvement-notice/thumbnail_01.thumb.avif": "b26035294d81d5a166641079b5d01d3549bed24841b08653e66fa3ff3c31f6b8",
+    "assets/images/news/2026-12-17-heysham1-agr-graphite-limits-improvement-notice/body_01.webp": "20ef5dd90ba33d4ca7d5c1019ba289cc9c0f2790e64474e19847589d74ace22c",
+    "assets/images/news/2026-12-17-heysham1-agr-graphite-limits-improvement-notice/body_02.webp": "42f7647eb84b5db12fce4e9c80e79c29e41713c3dab88f7dcfae399c1b8a9182",
+    "assets/images/news/2026-12-17-heysham1-agr-graphite-limits-improvement-notice/thumbnail_01.webp": "698ca32ebd365a0684bc3d09e644ca0434bcdede06fd51d8eda5e526a8d01eb5",
+    "locales/ko/assets.json": "09c7a0e97718f7965e7fc9066f3e6f258b0a957476e38e12631dfaf7c17b0529",
+    "locales/ko/posts.json": "84b90de2c273736d49190bfee2a7119d586561828c35fec6c5c012ce9a7640e9",
+    "locales/ko/posts/news/2026-12-17-heysham1-agr-graphite-limits-improvement-notice.html": "43da208dbaf98b1595e66e7a47dedff5066802fa33fbd71198319b3a19c9f6c7",
+    "posts/news/2026-12-17-heysham1-agr-graphite-limits-improvement-notice.html": "436af8539b8b7d38336c634f59fa0f5bd3fa09ef6f1a8d2c4b362fe1b3d02491",
+    "qa/deployments/current.json": "70f675b290e82b69ade1117f16684de044793d17415ce85e0743fbcd6bd5b930"
   },
   "verification": {
-    "local_publish_gate_sha256": "080ac4f2f04e1fb5e51abb3f08ada12b8a06a460a95e409164da118ddeadf923",
-    "independent_review_sha256": "4fdef2ff95a97d63411bc27d9a7b9273044a046a28d0282c3d691d6eba5b02ea",
-    "reviewed_release_sha256": "306472cc9a9413c09a0ebe4341b496887a888e9b3b8ea96cd3e4029d9d31d074"
+    "local_publish_gate_sha256": "d9696e60da25f55980c52f28cf56e44011ec1e5bda6d223758a1f855fab2f255",
+    "independent_review_sha256": "57a7d34b58c98eb560a112b40081b8985b7a43e733714f78399639db48c1bee4",
+    "reviewed_release_sha256": "bb9b9f893b94983f5f702e54e1975fe5d4335da7a69175475365584ce30fd761"
   }
 }
