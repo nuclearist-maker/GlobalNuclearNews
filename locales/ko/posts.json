@@ -13483,5 +13483,20 @@
     "keywords": "영국 AGR 흑연 노심의 운전 한도와 Heysham 1 개선명령: 지진 안전사례 14.65 TWd와 정비 작업의 이산화탄소 관리 AGR graphite-core keyway-root-cracking core-burn-up safety-case improvement-notice prohibition-notice periodic-shutdown Heysham-1 Hartlepool Torness EDF ONR UK nuclear",
     "en_sha256": "436af8539b8b7d38336c634f59fa0f5bd3fa09ef6f1a8d2c4b362fe1b3d02491",
     "ko_sha256": "43da208dbaf98b1595e66e7a47dedff5066802fa33fbd71198319b3a19c9f6c7"
+  },
+  {
+    "title": "Shine Building One 삼중수소 방출: Wisconsin 주 면허 시설의 비상등급과 협정주 보고 경로, NRC 핵융합 규칙의 쟁점",
+    "date": "2026.12.17",
+    "displayDate": "2026.12.17",
+    "publishedAt": "2026-12-17T18:48:03Z",
+    "section": "news",
+    "category": "정책 및 규제",
+    "summary": "핵융합 중성자 발생 시설에서 일어난 삼중수소 방출이 어떤 비상등급으로 선언되고 어느 기관을 거쳐 보고됐는지 확인할 수 있는 사례가 나왔습니다. 2026년 12월 7일 미국 Wisconsin주 Janesville에 있는 Shine Technologies(미국)의 Building One에서 삼중수소(tritium, 수소의 방사성 동위원소)가 계획 없이 환경으로 방출됐습니다. 이 건물은…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-17-shine-janesville-tritium-release-emergency-reporting/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "Shine Building One 삼중수소 방출: Wisconsin 주 면허 시설의 비상등급과 협정주 보고 경로, NRC 핵융합 규칙의 쟁점 대표 이미지",
+    "url": "posts/news/2026-12-17-shine-janesville-tritium-release-emergency-reporting.html",
+    "keywords": "Shine Building One 삼중수소 방출: Wisconsin 주 면허 시설의 비상등급과 협정주 보고 경로, NRC 핵융합 규칙의 쟁점 tritium Shine Building-One emergency-classification Site-Area-Emergency Agreement-State Wisconsin NRC fusion byproduct-material medical-isotopes Chrysalis bioassay radiation-protection nuclear",
+    "en_sha256": "c544a6d0f70658e0241a807b057a8798f7cebaff23afb96ba6b1b626ca27f3c3",
+    "ko_sha256": "590f6aee970aa0c26a1868feb0a12826669591f694aacf37933cb645389bd3fa"
   }
 ]

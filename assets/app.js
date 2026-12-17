@@ -13,6 +13,19 @@ const posts = [
     "keywords": "air-cooled-condenser Xe-100 X-energy Tract Long-Mott data-centers cooling-water dry-cooling turbine-back-pressure HTGR SMR NRC EPRI nuclear"
   },
   {
+    "title": "Tritium Release at Shine's Building One: Emergency Classes and Agreement State Reporting at a Wisconsin-Licensed Facility, and Issues for the NRC Fusion Rule",
+    "date": "2026.12.17",
+    "displayDate": "2026.12.17",
+    "publishedAt": "2026-12-17T18:48:03Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "On 7 December 2026 tritium was released from Shine Technologies' Building One, and a Site Area Emergency was declared and downgraded to an Alert 3 hours later. The initial release was 13.9 Ci, the 7 to 9 December total was under 30 Ci, and the top dose was about 1.1 rem on preliminary bioassay. The building holds a Wisconsin licence, and the event was reported to the NRC as an Agreement State event through the state health department. The NRC aims to finalise a rule regulating fusion machines under the Part 30 byproduct material framework by December 2027, and the root cause and final bioassay results are still pending.",
+    "thumbnail": "assets/images/news/2026-12-17-shine-janesville-tritium-release-emergency-reporting/thumbnail_01.webp",
+    "thumbnailAlt": "A technician in a white protective suit and gloves holding a handheld detector near a pipe valve on a cylindrical metal device in a concrete-walled laboratory. A title plate on the left carries the line Shine Building One · 7 Dec 2026, the title Tritium release, state licence, the line Site Area Emergency, Alert 3 hours later, and chips for an initial release of 13.9 Ci, under 30 Ci over 7-9 Dec and a top dose of about 1.1 rem, preliminary",
+    "url": "posts/news/2026-12-17-shine-janesville-tritium-release-emergency-reporting.html",
+    "keywords": "tritium Shine Building-One emergency-classification Site-Area-Emergency Agreement-State Wisconsin NRC fusion byproduct-material medical-isotopes Chrysalis bioassay radiation-protection nuclear"
+  },
+  {
     "title": "UK AGR Graphite Core Limits and the Heysham 1 Improvement Notice: a 14.65 TWd Seismic Safety Case and Carbon Dioxide Control in Maintenance",
     "date": "2026.12.17",
     "displayDate": "2026.12.17",
