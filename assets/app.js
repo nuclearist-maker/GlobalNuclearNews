@@ -39,6 +39,19 @@ const posts = [
     "keywords": "AGR graphite-core keyway-root-cracking core-burn-up safety-case improvement-notice prohibition-notice periodic-shutdown Heysham-1 Hartlepool Torness EDF ONR UK nuclear"
   },
   {
+    "title": "Curio's NuCycle Pilot Contract: A Recycling Process That Separates Uranium by Fluoride Volatility, and the NRC Part 70 Combined License Path",
+    "date": "2026.12.17",
+    "displayDate": "2026.12.17",
+    "publishedAt": "2026-12-17T18:51:37Z",
+    "section": "news",
+    "category": "Fuel Cycle",
+    "summary": "On 16 December 2026, Curio (US) announced a 2-year, $6.25 million cost-shared contract with the DOE Office of Nuclear Energy and set a target of a NuCycle pilot demonstration with used fuel by the end of 2027. NuCycle is a dry process that draws uranium off as UF6 gas by selective fluorination and recovers TRU together by electrolysis. According to company material, a commercial plant would follow the Part 70 combined license path the NRC proposed on 24 June 2026, and the NRC encourages applicants to resolve gaps the proposal leaves open by proposing license conditions or requesting exemptions. The final rule date is 2 February 2027, an NRC staff estimate.",
+    "thumbnail": "assets/images/news/2026-12-17-curio-nucycle-pilot-part-70-reprocessing-license/thumbnail_01.webp",
+    "thumbnailAlt": "Inside an amber-lit hot cell window, a remote gripper holds a sample bottle of grey powder next to a metal reaction vessel, while a researcher in a white lab coat grips the manipulator handles below the window. A title plate on the left carries the line Curio NuCycle · DOE contract, 16 Dec 2026, the title Fluoride recycling heads to pilot, the line Commercial plant: Part 70 combined license, and chips for 2-year, $6.25 million contract, Pilot target: end of 2027, and Final rule 2 Feb 2027 (staff estimate)",
+    "url": "posts/news/2026-12-17-curio-nucycle-pilot-part-70-reprocessing-license.html",
+    "keywords": "used-fuel-recycling reprocessing fluoride-volatility Nu Cycle Curio NRC Part-70 combined-license ITAAC DOE PRM-74-1 material-control-and-accounting Oklo fuel-cycle nuclear-energy"
+  },
+  {
     "title": "Two Routes to Fuel for Kairos Power: A Kazatomprom Natural Uranium Deal and a DOE HALEU Allocation",
     "date": "2026.12.16",
     "displayDate": "2026.12.16",
