@@ -2,9 +2,9 @@
   "version": 1,
   "kind": "news-publication",
   "new_posts": [],
-  "base_commit": "0dd8741bd8abbb55d6b1d3357256dffe3e29c420",
+  "base_commit": "ed1a2ac8991811332e20cc04ad8887f2e53f1115",
   "new_news_paths": [
-    "posts/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules.html"
+    "posts/news/2026-12-17-xe-100-air-cooled-condenser-western-water.html"
   ],
   "changed_features": [
     {
@@ -24,22 +24,22 @@
     }
   ],
   "release_files": {
-    "assets/app.js": "6d22eecfc5ea79335db64cec6a089ec87b1657afcee2940755b2ecaf06f04c36",
-    "assets/images/ko/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules/body_01.avif": "d5d7865513e5a1115a039c5fc720b100ae0e0977b80daf8e4b40a83409c16b59",
-    "assets/images/ko/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules/body_02.avif": "a927da46ff3c2f8a09fcbf6a968d0511f6d3f1b4d0e6ab1197eb2966bcf784b6",
-    "assets/images/ko/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules/thumbnail_01.avif": "2992da749f4ae9c0f46419af1b9d0e50a6dfac335aab3b4a821d42aade6386e3",
-    "assets/images/ko/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules/thumbnail_01.thumb.avif": "37d6141451ff520226936f4b5fee1376c5d99edab122cbabf2fa64c630474baf",
-    "assets/images/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules/body_01.webp": "cc40995d4ff822097aed8e3cb84cae297c9bd1eeb8e430e45060bb6aa0e15417",
-    "assets/images/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules/body_02.webp": "cef3cd032ab151b90853489d1b2d2b1aa21529afc6cc3fc7fb8eeadc830e6fd2",
-    "assets/images/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules/thumbnail_01.webp": "c2d70ec03e31f60bc37852b8392556503a1e78f1cb8b6ffdc9059d0f9d8de31f",
-    "locales/ko/assets.json": "fab6e2ad7d8113b2dcdde7e6b2e7169fe7918af9e413df39798ce0ac4c0cecad",
-    "locales/ko/posts.json": "5ea26e431f75a33dfde5158c8c8ba109b6d9563cfc86ebbcd479124faf89b4a9",
-    "locales/ko/posts/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules.html": "85bc677d8c94217d097e01ac7c335e817e159e793fac819ddd298e5b6027cbb0",
-    "posts/news/2026-12-16-india-shanti-act-private-licences-liability-draft-rules.html": "f1c06dfd8ce8159be05f8c31b4833be5e33bf10784e7bba0e5108b6973886e7c"
+    "assets/app.js": "cd48d8b47c8dadb4f40b4526bebe5a9d0552babce3497e4e3c2d7f03f5e14ed8",
+    "assets/images/ko/news/2026-12-17-xe-100-air-cooled-condenser-western-water/body_01.avif": "f79681f21994f0c71429cb3c0b851309e07c730b808f79114b7a57e5d5968a25",
+    "assets/images/ko/news/2026-12-17-xe-100-air-cooled-condenser-western-water/body_02.avif": "80d0a91c7726c05ac4092396484efd4ee68b389c1546f5d2431d5d6ffafdf65d",
+    "assets/images/ko/news/2026-12-17-xe-100-air-cooled-condenser-western-water/thumbnail_01.avif": "17048fd176dc6428022d52bc0a027aef0497dbe90b0656872313dc9787028ee9",
+    "assets/images/ko/news/2026-12-17-xe-100-air-cooled-condenser-western-water/thumbnail_01.thumb.avif": "339af0a5b43e18136a408685a438e2a95a815245d884bf3ea175187c950d4c15",
+    "assets/images/news/2026-12-17-xe-100-air-cooled-condenser-western-water/body_01.webp": "5cb80bcf8574822746d56d49bfc0d9b26494457803a055ee78bc4262b15380ae",
+    "assets/images/news/2026-12-17-xe-100-air-cooled-condenser-western-water/body_02.webp": "813205d888ce27d3623281107e1c684e4d1f36a4d8e1282a4c7f6c37e0498875",
+    "assets/images/news/2026-12-17-xe-100-air-cooled-condenser-western-water/thumbnail_01.webp": "b715851d9ad6815d155c3ce30d760262023c57e43c1ab49ca85c46ff7b3e7e00",
+    "locales/ko/assets.json": "0a3ccce7e99ead8ed62d598c9795506bcff3f6d9ab5dc309304a17bb9f299724",
+    "locales/ko/posts.json": "a6b8a15fd13b93370ac0750875a6031261d2e44cb928f48092713e48cd9233cf",
+    "locales/ko/posts/news/2026-12-17-xe-100-air-cooled-condenser-western-water.html": "8508d3710abc604a164a61c1dc81e1417125f7daebc0f424db26fe355e5165ba",
+    "posts/news/2026-12-17-xe-100-air-cooled-condenser-western-water.html": "049a3f07df2109e047006c054ea38885120918e300671db19b66cc5368791cc3"
   },
   "verification": {
-    "local_publish_gate_sha256": "b3609ef0ae5e702ccad31b529cf642e0ba7ce7c23eac99e12547ce157a74c970",
-    "content_review_sha256": "9f0a4788de81c2dcc64081ae7bcbf201d6404078af7446ac7d7c5bbbd9466c82",
+    "local_publish_gate_sha256": "a96b673399f8ce92460f2ca31a64ae361cf39a124ed532869262cb5638ec84cb",
+    "content_review_sha256": "7437cae89b5b42588c651bf12008bf0bd52ec77aab8350bccab2bcd068dcee52",
     "review_status": "PASS"
   }
 }

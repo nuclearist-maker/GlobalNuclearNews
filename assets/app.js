@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "Xe-100 Without Cooling Towers: Long Mott's Air-Cooled Condenser Design Values and Water at Western Data Center Sites",
+    "date": "2026.12.17",
+    "displayDate": "2026.12.17",
+    "publishedAt": "2026-12-17T17:40:46Z",
+    "section": "news",
+    "category": "SMR",
+    "summary": "On 16 December 2026, X-energy and Tract announced preliminary development agreements to explore up to two 12-unit Xe-100 plants (up to 960 MW each) at data center campuses in the western United States. The design of the Long Mott plant in Texas uses air-cooled condensers to remove water consumption for reactor cooling, with a turbine back pressure of 16.42 kPa at a design point of 37.3 °C inlet air. Nuclear plants with cooling towers consume about 720 gal of water per MWh. Tract's sites and cooling method, the Xe-100's hot-weather output loss and the actual water savings have not yet been published.",
+    "thumbnail": "assets/images/news/2026-12-17-xe-100-air-cooled-condenser-western-water/thumbnail_01.webp",
+    "thumbnailAlt": "A large air-cooled condenser with slanted tube bundles and rows of round fan shrouds on a steel structure, with a turbine hall and a domed cylindrical building behind it, at a power plant in dry hills. A dark title plate on the left carries the line X-energy and Tract, announced 16 Dec 2026, the title Xe-100 without cooling towers, the line Water and back pressure in Long Mott's design, and chips for No water consumed for reactor cooling, Design back pressure 16.42 kPa (37.3 °C) and Tract sites not disclosed",
+    "url": "posts/news/2026-12-17-xe-100-air-cooled-condenser-western-water.html",
+    "keywords": "air-cooled-condenser Xe-100 X-energy Tract Long-Mott data-centers cooling-water dry-cooling turbine-back-pressure HTGR SMR NRC EPRI nuclear"
+  },
+  {
     "title": "Two Routes to Fuel for Kairos Power: A Kazatomprom Natural Uranium Deal and a DOE HALEU Allocation",
     "date": "2026.12.16",
     "displayDate": "2026.12.16",
