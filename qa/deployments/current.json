@@ -2,48 +2,62 @@
   "version": 1,
   "kind": "news-publication",
   "new_posts": [],
-  "base_commit": "4ed3555d1795641a484a7edb67a06007f204076f",
+  "base_commit": "c2fc6b7eb94e3cd6dd8dd0ff7164d7b511eb4b8c",
   "new_news_paths": [
-    "posts/news/2026-12-21-kuosheng-restart-plan-six-step-review-path.html"
+    "posts/news/2026-12-21-khnp-supplier-system-leak-cyber-rule-scope.html",
+    "posts/news/2026-12-21-marvel-dry-criticality-startup-sequence-full-power.html"
   ],
   "changed_features": [
     {
       "path": "assets/app.js",
       "feature": "English news list entries",
-      "reason": "Add the 1 new English news post(s) to the news list."
+      "reason": "Add the 2 new English news post(s) to the news list."
     },
     {
       "path": "locales/ko/assets.json",
       "feature": "Korean image asset hashes",
-      "reason": "Register the images of the 1 new Korean news post(s)."
+      "reason": "Register the images of the 2 new Korean news post(s)."
     },
     {
       "path": "locales/ko/posts.json",
       "feature": "Korean news list entries",
-      "reason": "Add the Korean counterparts of the 1 new news post(s)."
+      "reason": "Add the Korean counterparts of the 2 new news post(s)."
     }
   ],
   "release_files": {
-    "assets/app.js": "26bd05cdb4a8abc52261ffb0d6fd12224ce017647e753bdb2cc864e24b0e0107",
-    "assets/images/ko/news/2026-12-21-kuosheng-restart-plan-six-step-review-path/body_01.avif": "1dd9ecd2fc6068d9b9156792031ff0b2eade25d88b21a37e5f407b1bcd9b46e5",
-    "assets/images/ko/news/2026-12-21-kuosheng-restart-plan-six-step-review-path/body_02.avif": "cdaf5998d6900b1642b6e585dd6994ea95fa3a695947a632604c0f95c51374e7",
-    "assets/images/ko/news/2026-12-21-kuosheng-restart-plan-six-step-review-path/body_03.avif": "35064cfaea787f624f58be0a59685ab6892763356a188c2565a5293d6d5669fc",
-    "assets/images/ko/news/2026-12-21-kuosheng-restart-plan-six-step-review-path/body_04.avif": "109a932c29af453c3a33da8aa729a1a9966e0217523fa2308ab02c7c02652fdb",
-    "assets/images/ko/news/2026-12-21-kuosheng-restart-plan-six-step-review-path/thumbnail_01.avif": "46041ec9738bcfe7cf465258aedb4a5bcabf21b328f83a294919b247d841ad99",
-    "assets/images/ko/news/2026-12-21-kuosheng-restart-plan-six-step-review-path/thumbnail_01.thumb.avif": "ebd55b786ee2861bfe96b7e1a8ff91db371d3ef4477846c2f265a82f799e815b",
-    "assets/images/news/2026-12-21-kuosheng-restart-plan-six-step-review-path/body_01.webp": "af19fa8727f10199cabbb7d97ad633d3bd996654b9134a7eeac7a24a29a76fa4",
-    "assets/images/news/2026-12-21-kuosheng-restart-plan-six-step-review-path/body_02.webp": "92e53b28b35e3b93c6abaad770246dc4710dd470698e37b795c8897a0add4f8c",
-    "assets/images/news/2026-12-21-kuosheng-restart-plan-six-step-review-path/body_03.webp": "821e492bfac3ef118b1caf1b541d4ef5b2ae13290568d2190c97003119effae9",
-    "assets/images/news/2026-12-21-kuosheng-restart-plan-six-step-review-path/body_04.webp": "f77d069df159b5d5637cbffcf845c3d66779b23d06e2fc948eb746ad2ce8f33c",
-    "assets/images/news/2026-12-21-kuosheng-restart-plan-six-step-review-path/thumbnail_01.webp": "1a274229dfa19b75835021e78d207738eb1a4c6ee83b4c73910fcedac12baedf",
-    "locales/ko/assets.json": "2eb3e5c8a98668d0ae6dd817c629e9ab0b3b280975e7b74b147b5b92d2232684",
-    "locales/ko/posts.json": "64dbe0ea5ab9bca747ae78cd3d04d23ee3630dbaf0954711845287e0b535bbf9",
-    "locales/ko/posts/news/2026-12-21-kuosheng-restart-plan-six-step-review-path.html": "c921beeb6ce55d712bee21d919b85a705d9c373b6ec29a7845aae028fd4aa1da",
-    "posts/news/2026-12-21-kuosheng-restart-plan-six-step-review-path.html": "3861416936658c2b5ae456e678c1016166b1a1a33d672de0a2fae14341658955"
+    "assets/app.js": "6bcaa46bb749dcaba97ecdb797b9830ff93c65d1bba2a959d00286128269025b",
+    "assets/images/ko/news/2026-12-21-khnp-supplier-system-leak-cyber-rule-scope/body_01.avif": "7ab56863e320fcb2fadd841e2025ef99a0bf9a2be206be4a8bcd80961110556f",
+    "assets/images/ko/news/2026-12-21-khnp-supplier-system-leak-cyber-rule-scope/body_02.avif": "d063c25a6c7c9c64b1878afe2917b14ff8a6f78aa5b5e9f0e6d7fc9b383db70b",
+    "assets/images/ko/news/2026-12-21-khnp-supplier-system-leak-cyber-rule-scope/body_03.avif": "34280963ff56b2431e85189573ad04315e8dfeadadcc3edd13770ef533ac7234",
+    "assets/images/ko/news/2026-12-21-khnp-supplier-system-leak-cyber-rule-scope/body_04.avif": "d34b3cec02e91feff8b650090bd529518bc744b38a36dec0f9f356025e3e6648",
+    "assets/images/ko/news/2026-12-21-khnp-supplier-system-leak-cyber-rule-scope/thumbnail_01.avif": "9984d6ac906b28e7c39367a67f19f38158450a5e6fdf0a13f8b204bdf1209d2b",
+    "assets/images/ko/news/2026-12-21-khnp-supplier-system-leak-cyber-rule-scope/thumbnail_01.thumb.avif": "ff4132b508f5524e5c9acad43ce0d55145fd2cb54c1b85836dfa8ea0734d3882",
+    "assets/images/ko/news/2026-12-21-marvel-dry-criticality-startup-sequence-full-power/body_01.avif": "504ae7b64caafdd9db407454208d72aae3b155679626e9e6852bae6da689a6fe",
+    "assets/images/ko/news/2026-12-21-marvel-dry-criticality-startup-sequence-full-power/body_02.avif": "c6d38231600730d119e4afbc70a50f83fded14ac67c8971ee1ff3abc20b1595f",
+    "assets/images/ko/news/2026-12-21-marvel-dry-criticality-startup-sequence-full-power/body_03.avif": "1306cd5681b1c8d7b778a0d20b05ae1e06d7d372dd2e13ecc007c4586cced406",
+    "assets/images/ko/news/2026-12-21-marvel-dry-criticality-startup-sequence-full-power/body_04.avif": "b69bc8088dce2e9ea35958a254cc0fd53b6c4e841b3ca2e92ce3adceb34b0d85",
+    "assets/images/ko/news/2026-12-21-marvel-dry-criticality-startup-sequence-full-power/thumbnail_01.avif": "c698808bcc4c696a9f1379954edb3071f3e02787b3b5d72e6caf02165393cb00",
+    "assets/images/ko/news/2026-12-21-marvel-dry-criticality-startup-sequence-full-power/thumbnail_01.thumb.avif": "3a84ad7e766b06d630d7e380f310af42cee1412d0e8ace8ac05817d038bbb922",
+    "assets/images/news/2026-12-21-khnp-supplier-system-leak-cyber-rule-scope/body_01.webp": "215745120325b9197f50b23aededc96e08c0b5e64cf95f25073be952eb0f2243",
+    "assets/images/news/2026-12-21-khnp-supplier-system-leak-cyber-rule-scope/body_02.webp": "3e0010bf48d8cd876f2032886c3c594c9941069a5d68fca3f76d5d6bb51a81b9",
+    "assets/images/news/2026-12-21-khnp-supplier-system-leak-cyber-rule-scope/body_03.webp": "45c03afd6c45ed369a955efcf31838bf954789928fcf3014de42eb69d6d102e9",
+    "assets/images/news/2026-12-21-khnp-supplier-system-leak-cyber-rule-scope/body_04.webp": "c73bfd3aa75bfc2cd4a6ac93503fb964544c31d6d215dabe8ff6f7504c1cc375",
+    "assets/images/news/2026-12-21-khnp-supplier-system-leak-cyber-rule-scope/thumbnail_01.webp": "e3b2bd0965c95e866bf85ee0270570440b2372ae918abea34339375115a5e16a",
+    "assets/images/news/2026-12-21-marvel-dry-criticality-startup-sequence-full-power/body_01.webp": "a2bc9b239c52bf1a4a41a68bbdf2538223d5bf5680bc03ce3c072f51f4e3f556",
+    "assets/images/news/2026-12-21-marvel-dry-criticality-startup-sequence-full-power/body_02.webp": "9e7adb0ddcab4e893f1ae2e9dd5eb6a768a6f34699689c99c033c51192d63ff2",
+    "assets/images/news/2026-12-21-marvel-dry-criticality-startup-sequence-full-power/body_03.webp": "e600eeba88eaede8e87e9bc45c8941c0368fc75467b67fbebc2d09e78ffeb4dc",
+    "assets/images/news/2026-12-21-marvel-dry-criticality-startup-sequence-full-power/body_04.webp": "01fc18b34acde1ade0a982ffe1111c58e40abdba180ff1646329125188a0dae7",
+    "assets/images/news/2026-12-21-marvel-dry-criticality-startup-sequence-full-power/thumbnail_01.webp": "3b24135270b667bc89cd594d908b094442beccf1cf168ec174a19dc05784c9a1",
+    "locales/ko/assets.json": "a1283076c97be411ef778072fe1ed5037b4f0a2d7f3dc1d8275342b5f3b46caa",
+    "locales/ko/posts.json": "82629919972bd6fe1de5bfe8f28a030896f6263b147e65e4cdcdca845b0f7cd3",
+    "locales/ko/posts/news/2026-12-21-khnp-supplier-system-leak-cyber-rule-scope.html": "dfb65563ea7d7220e004ccba17e47587e916a7edbb4575a00810624a3092b0c3",
+    "locales/ko/posts/news/2026-12-21-marvel-dry-criticality-startup-sequence-full-power.html": "b845b9fb418fe9519ced6e42b413fdf232d5bc1cb5e2f89c9363a5c0cc9be1dc",
+    "posts/news/2026-12-21-khnp-supplier-system-leak-cyber-rule-scope.html": "08f646dffc25d8097e41860143fd6abd06b8e2a4e435e9dfab328c769a2bc457",
+    "posts/news/2026-12-21-marvel-dry-criticality-startup-sequence-full-power.html": "3d7ea7713a2def13415e132def96a10edddd2136b949dd906a928bd47178a9b6"
   },
   "verification": {
-    "local_publish_gate_sha256": "acbe0dbcd62be9cc7968069dcf1a7ba782b26193fe184feab36b432a9e143311",
-    "content_review_sha256": "ef42e5f50d25c768b875b9726f844a06370397e878cb9d75bbc18c1e23a9c1a8",
+    "local_publish_gate_sha256": "ebf4d78da0bbef52df4beed003d7bd4b24352d352da4f11d65cc3998a1ee4132",
+    "content_review_sha256": "3af16da995cdb45d5263fb9f9794770cd7009a1e08b389a79eb8b41cb458c1a2",
     "review_status": "PASS"
   }
 }

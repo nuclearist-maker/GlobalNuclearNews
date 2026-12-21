@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "MARVEL After Dry Zero-Power Criticality: From NaK Natural-Circulation Heat Removal to Full Power in Late 2027",
+    "date": "2026.12.21",
+    "displayDate": "2026.12.21",
+    "publishedAt": "2026-12-21T23:45:06Z",
+    "section": "news",
+    "category": "Advanced Reactors",
+    "summary": "DOE's MARVEL microreactor reached dry zero-power criticality at INL on 17 December 2026 with no coolant circulating, confirming the nuclear behaviour of its core with 31 of its 36 fuel pins loaded. Removing heat by NaK natural circulation and integrated heat transfer through the IHX remain to be demonstrated before the late-2027 full-power target, and the approval status of the full-power safety documents could not be confirmed from public sources. INL says the late decision to abandon engines mounted directly on the reactor caused significant delays and costs.",
+    "thumbnail": "assets/images/news/2026-12-21-marvel-dry-criticality-startup-sequence-full-power/thumbnail_01.webp",
+    "thumbnailAlt": "Two technicians in white protective suits on a work platform in a tall test hall, together holding and aligning a vertical rod assembly on the lid of a round stainless steel reactor vessel ringed by several cylindrical units. A dark title plate on the left carries the line DOE and INL microreactor MARVEL, the title MARVEL reaches dry zero-power criticality, the line Before full power: NaK heat-removal tests, and the chips Dry critical 17 Dec 2026, 31 of 36 fuel pins and Full-power target late 2027",
+    "url": "posts/news/2026-12-21-marvel-dry-criticality-startup-sequence-full-power.html",
+    "keywords": "MARVEL microreactor dry-criticality zero-power-criticality natural-circulation Na K liquid-metal-cooling PCAT Stirling-engine documented-safety-analysis power-ascension INL DOE nuclear"
+  },
+  {
     "title": "Taipower's Kuosheng Restart Plan and the Review Path to a Renewed Operating Licence",
     "date": "2026.12.21",
     "displayDate": "2026.12.21",
@@ -11,6 +24,19 @@ const posts = [
     "thumbnailAlt": "A concept image of two operators checking control panels in a dim nuclear plant control room. A title plate on the left reads Kuosheng restart plan submitted, licence renewal applied for, with chips for two 985 MWe boiling water reactors and a note that the cited reports give no review length or restart target",
     "url": "posts/news/2026-12-21-kuosheng-restart-plan-six-step-review-path.html",
     "keywords": "Kuosheng Reactor Restart Licence Renewal Taipower Nuclear Safety Commission Boiling Water Reactor Quality Assurance Aging Management Maanshan Nuclear Reactor Facilities Regulation Act Taiwan Nuclear Decommissioning Nuclear Energy"
+  },
+  {
+    "title": "KHNP Supplier Portal Breach and the Scope of Nuclear Cybersecurity Rules",
+    "date": "2026.12.21",
+    "displayDate": "2026.12.21",
+    "publishedAt": "2026-12-21T23:45:06Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "According to KHNP's account in reports of 20 December 2026, its internet-facing Qualified Supplier Management System was hacked on 12 December and personal data such as names and employee numbers of 16,993 current and former employees were leaked; the leak was confirmed on 17 December. KHNP said plant operation was not affected because the plant control network is a physically separated closed network. Korea's NSSC notice and the US rule 10 CFR 73.54 set their scope by whether a system performs or affects safety, security and emergency functions, while internet-facing external services fall directly under the 72-hour notice and reporting duty of the Personal Information Protection Act and the public-server rules of the ministry cybersecurity guideline.",
+    "thumbnail": "assets/images/news/2026-12-21-khnp-supplier-system-leak-cyber-rule-scope/thumbnail_01.webp",
+    "thumbnailAlt": "A man at a server rack holding unplugged blue network cables and shining a flashlight on switch ports with a red tag hanging below them. A dark title plate on the left carries the line KHNP supplier system, December 2026 reports, the title Leak via online supplier portal, the line Nuclear cyber rules set scope by function, and chips for Data on 16,993 employees leaked, Reports and notices within 72 hours (KHNP) and Control network physically separated (KHNP)",
+    "url": "posts/news/2026-12-21-khnp-supplier-system-leak-cyber-rule-scope.html",
+    "keywords": "nuclear-cybersecurity data-breach KHNP supplier-portal critical-digital-assets Physical-Protection-Act NSSC PIPA 10-CFR-73.54 RG-5.71 NRC IAEA network-separation supply-chain-security nuclear"
   },
   {
     "title": "Xe-100 Without Cooling Towers: Long Mott's Air-Cooled Condenser Design Values and Water at Western Data Center Sites",
