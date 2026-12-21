@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "Taipower's Kuosheng Restart Plan and the Review Path to a Renewed Operating Licence",
+    "date": "2026.12.21",
+    "displayDate": "2026.12.21",
+    "publishedAt": "2026-12-21T22:51:29Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "On 18 December 2026, Taipower submitted a restart plan for the Kuosheng plant, two 985 MWe boiling water reactors, to the Nuclear Safety Commission and applied to renew its operating licence. The path runs through document review, safety reviews and on-site inspections by a dedicated team, plan approval after quality assurance is confirmed and review of an implementation results report, and a restart can follow once operating procedures are approved and the licence is renewed. A 2025 amendment allows up to 60 years of operation; the two cited reports give no review length or restart target.",
+    "thumbnail": "assets/images/news/2026-12-21-kuosheng-restart-plan-six-step-review-path/thumbnail_01.webp",
+    "thumbnailAlt": "A concept image of two operators checking control panels in a dim nuclear plant control room. A title plate on the left reads Kuosheng restart plan submitted, licence renewal applied for, with chips for two 985 MWe boiling water reactors and a note that the cited reports give no review length or restart target",
+    "url": "posts/news/2026-12-21-kuosheng-restart-plan-six-step-review-path.html",
+    "keywords": "Kuosheng Reactor Restart Licence Renewal Taipower Nuclear Safety Commission Boiling Water Reactor Quality Assurance Aging Management Maanshan Nuclear Reactor Facilities Regulation Act Taiwan Nuclear Decommissioning Nuclear Energy"
+  },
+  {
     "title": "Xe-100 Without Cooling Towers: Long Mott's Air-Cooled Condenser Design Values and Water at Western Data Center Sites",
     "date": "2026.12.17",
     "displayDate": "2026.12.17",
