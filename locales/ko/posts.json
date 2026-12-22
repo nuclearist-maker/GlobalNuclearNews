@@ -13558,5 +13558,35 @@
     "keywords": "MARVEL 건조 영출력 임계 다음 단계: NaK 자연순환 열 제거부터 2027년 말 전출력까지 MARVEL microreactor dry-criticality zero-power-criticality natural-circulation Na K liquid-metal-cooling PCAT Stirling-engine documented-safety-analysis power-ascension INL DOE nuclear",
     "en_sha256": "3d7ea7713a2def13415e132def96a10edddd2136b949dd906a928bd47178a9b6",
     "ko_sha256": "b845b9fb418fe9519ced6e42b413fdf232d5bc1cb5e2f89c9363a5c0cc9be1dc"
+  },
+  {
+    "title": "DOE 10 CFR 835 규칙안: ALARA 삭제, 연 5,000 mrem 한도 유지와 등급별 선량관리 명문화",
+    "date": "2026.12.21",
+    "displayDate": "2026.12.21",
+    "publishedAt": "2026-12-22T01:02:52Z",
+    "section": "news",
+    "category": "정책 및 규제",
+    "summary": "방사선 작업자 보호 규정에서 'ALARA'를 지운다는 소식을 들으면 작업자가 앞으로 더 많은 방사선을 받게 되는지부터 궁금해집니다. 미국 에너지부(Department of Energy, DOE)가 2026년 12월 21일 연방 관보에 실은 규칙안은 DOE 활동에 종사하는 작업자의 방사선방호 규정인 연방규정집(Code of Federal Regulations, CFR) 10 CFR…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-21-doe-part-835-alara-proposal-graded-dose/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "DOE 10 CFR 835 규칙안: ALARA 삭제, 연 5,000 mrem 한도 유지와 등급별 선량관리 명문화 대표 이미지",
+    "url": "posts/news/2026-12-21-doe-part-835-alara-proposal-graded-dose.html",
+    "keywords": "DOE 10 CFR 835 규칙안: ALARA 삭제, 연 5,000 mrem 한도 유지와 등급별 선량관리 명문화 ALARA 10-CFR-835 graded-dose-management radiation-protection dose-limits DOE NRC INL test-reactors microreactors controlled-area low-dose LNT proposed-rule nuclear",
+    "en_sha256": "d4137195b3b9bb869d96e1d6e155d9d3a3fadc448768429f7500263b8454a3a0",
+    "ko_sha256": "240afc6410ace3315c32a553d97b231c45b55b1e5b855d63e10952a7988e9caa"
+  },
+  {
+    "title": "Beaver Valley Xe-100 12기: 기존 원전 부지에서 다시 쓰는 자료와 새로 입증할 비상계획·방호·송전",
+    "date": "2026.12.21",
+    "displayDate": "2026.12.21",
+    "publishedAt": "2026-12-22T01:02:52Z",
+    "section": "news",
+    "category": "소형모듈원자로(SMR)",
+    "summary": "이미 원전이 운전 중인 부지에 새 원자로를 더하면 인허가가 빨라질 것이라는 기대가 자주 나옵니다. 미국 발전사 Vistra와 원자로 개발사 X-energy(미국), Amazon(미국)은 2026년 12월 21일 펜실베이니아주 Beaver Valley 원전 부지에 고온가스로(High-Temperature Gas-cooled Reactor, HTGR) Xe-100 12기, 최대 960…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-21-beaver-valley-xe-100-shared-site-review-steps/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "Beaver Valley Xe-100 12기: 기존 원전 부지에서 다시 쓰는 자료와 새로 입증할 비상계획·방호·송전 대표 이미지",
+    "url": "posts/news/2026-12-21-beaver-valley-xe-100-shared-site-review-steps.html",
+    "keywords": "Beaver Valley Xe-100 12기: 기존 원전 부지에서 다시 쓰는 자료와 새로 입증할 비상계획·방호·송전 existing-nuclear-sites Xe-100 Beaver-Valley Vistra X-energy Amazon emergency-planning-zone physical-security grid-interconnection PJM Long-Mott NRC SMR HTGR nuclear",
+    "en_sha256": "72fb26a8f7ff0f09fa67575ba937062aced1833556adcbd20c67c0c479967bf4",
+    "ko_sha256": "a1152916d17f909fb30a4a1d647904e3a0b5e97caac00419d1d590f5f7e82dd7"
   }
 ]

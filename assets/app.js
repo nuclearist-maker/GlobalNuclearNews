@@ -39,6 +39,32 @@ const posts = [
     "keywords": "nuclear-cybersecurity data-breach KHNP supplier-portal critical-digital-assets Physical-Protection-Act NSSC PIPA 10-CFR-73.54 RG-5.71 NRC IAEA network-separation supply-chain-security nuclear"
   },
   {
+    "title": "DOE's 10 CFR 835 Proposed Rule: ALARA Removed, the 5,000 mrem Annual Limit Kept and Graded Dose Management Codified",
+    "date": "2026.12.21",
+    "displayDate": "2026.12.21",
+    "publishedAt": "2026-12-22T01:02:52Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "On 21 December 2026 the U.S. Department of Energy (DOE) published a proposed rule amending 10 CFR 835, its worker radiation protection rule, that would remove the ALARA optimization duty, the below-0.5 mrem/h design objective for continuous-occupancy areas and the 20%-of-limit constraint for areas with other occupancy. The 5,000 mrem annual worker limit stays and graded dose management goes into radiation protection programs, though the text sets no values for additional tiers. Comment is sought on the 100 mrem public limit in controlled areas without a new figure. The proposal points the same way as the NRC's July 2026 proposed rule but differs on tier examples, cost tests and limit extensions. Comments are due 20 January 2027.",
+    "thumbnail": "assets/images/news/2026-12-21-doe-part-835-alara-proposal-graded-dose/thumbnail_01.webp",
+    "thumbnailAlt": "In a high-ceilinged test hall, a technician stands in front of a wall of concrete shielding blocks around a small test reactor vessel, holding a portable meter to a block joint. A dark title plate on the left carries the line DOE 10 CFR 835 proposed rule, Federal Register, 21 Dec 2026, the title ALARA goes, the 5,000 mrem limit stays, the line Graded dose management codified; public limit in controlled areas open for comment, and chips for 0.5 mrem/h design objective dropped, 20% cap for other occupancy dropped and Comments close 20 Jan 2027",
+    "url": "posts/news/2026-12-21-doe-part-835-alara-proposal-graded-dose.html",
+    "keywords": "ALARA 10-CFR-835 graded-dose-management radiation-protection dose-limits DOE NRC INL test-reactors microreactors controlled-area low-dose LNT proposed-rule nuclear"
+  },
+  {
+    "title": "Twelve Xe-100s at Beaver Valley: Reusable Site Data and the Emergency, Security and Grid Cases a New Facility Must Make",
+    "date": "2026.12.21",
+    "displayDate": "2026.12.21",
+    "publishedAt": "2026-12-22T01:02:52Z",
+    "section": "news",
+    "category": "SMR",
+    "summary": "On 21 December 2026, Vistra, X-energy and Amazon announced a project for 12 Xe-100 units, up to 960 MWe, at the Beaver Valley nuclear site, and X-energy and Vistra will begin a feasibility determination. Under NRC rules, site data such as geology and meteorology can be updated and reused, while the emergency planning zone analysis and physical security responsibility are proven again per applicant and licensee, while PJM studies the grid connection at the point of interconnection. The preliminary plume zone for Long Mott, another Xe-100 project, was 400 m; if Beaver Valley takes the 50.160 route, its zone will be sized anew from releases from the new facility and its own site data, and the two existing light-water reactors are assessed for hazards to the new facility's emergency response. The two companies' releases do not name the applicant or operator of the new facility.",
+    "thumbnail": "assets/images/news/2026-12-21-beaver-valley-xe-100-shared-site-review-steps/thumbnail_01.webp",
+    "thumbnailAlt": "Two containment buildings on a riverside slope beside a wide empty plot, with a patrol car on the road between a double fence and a watchtower beside the fence. A dark title plate on the left carries the line Vistra, X-energy, Amazon, announced 21 Dec 2026, the title 12 Xe-100s at an existing nuclear site, the line Site data reused; EPZ, security proven anew; grid studied at POI, and chips for Up to 960 MWe, Feasibility determination to begin and Applicant, operator not in releases",
+    "url": "posts/news/2026-12-21-beaver-valley-xe-100-shared-site-review-steps.html",
+    "keywords": "existing-nuclear-sites Xe-100 Beaver-Valley Vistra X-energy Amazon emergency-planning-zone physical-security grid-interconnection PJM Long-Mott NRC SMR HTGR nuclear"
+  },
+  {
     "title": "Xe-100 Without Cooling Towers: Long Mott's Air-Cooled Condenser Design Values and Water at Western Data Center Sites",
     "date": "2026.12.17",
     "displayDate": "2026.12.17",
