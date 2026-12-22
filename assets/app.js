@@ -13,6 +13,19 @@ const posts = [
     "keywords": "Wolsong-4 moderator-pump moderator PHWR CANDU calandria setback stepback power-reduction periodic-inspection NSSC LCO IAEA KHNP nuclear"
   },
   {
+    "title": "Inspection AI for SMR Steam Generators Without Operating Data: Synthetic-Signal Training and Measured-Data Qualification",
+    "date": "2026.12.22",
+    "displayDate": "2026.12.22",
+    "publishedAt": "2026-12-22T23:43:22Z",
+    "section": "news",
+    "category": "SMR",
+    "summary": "DeepEye said it signed an agreement with KAERI on 22 December 2026 for joint research on AI for SMR non-destructive testing, and according to press reports the two aim to train AI on signals from an SMR steam generator built in a virtual environment and verify its real performance. According to a 2018 EPRI presentation, EPRI's AAPDD holds field and laboratory eddy current data, the data available for performance testing covered 30 plant sites, and the detection pass mark for flaws 40% or more through the wall is a POD of 80% or higher at a 90% confidence level. ANL in the United States developed software that implants measured flaw signals into measured background signals from unflawed tube specimens, and OPG's automated analysis system in Canada, developed with simulated flaw signals injected into field data, was certified, as applied in the independent secondary stream, after blind tests on independent data and comparison with known results. The agreement's research period, budget and plan for measured test specimens are not in the cited sources.",
+    "thumbnail": "assets/images/news/2026-12-22-smr-steam-generator-inspection-ai-synthetic-training-checks/thumbnail_01.webp",
+    "thumbnailAlt": "A metal tube bundle wound at an angle and a round bolted plate drilled with rows of holes on a bright laboratory bench, with a person in safety glasses and white gloves inserting a thin probe on a black cable into one hole; a device screen showing a circular curve stands behind. A dark title plate on the left carries the header DeepEye and KAERI joint research, the title SMR inspection AI with no data yet, the line Aim: synthetic training, real performance tests, and the chips Agreement 22 Dec 2026, 690 helical tubes per SG and 2018 pass mark: POD 80%",
+    "url": "posts/news/2026-12-22-smr-steam-generator-inspection-ai-synthetic-training-checks.html",
+    "keywords": "SMR-steam-generator small-modular-reactor eddy-current-testing non-destructive-testing artificial-intelligence synthetic-signals synthetic-data qualification EPRI AAPDD ENIQ Nu Scale Deep Eye KAERI nuclear"
+  },
+  {
     "title": "Indonesia's Floating Nuclear Units: Per-Unit Small Reactor Classification and the Licensing Left After BAPETEN's Preliminary Safety Review",
     "date": "2026.12.22",
     "displayDate": "2026.12.22",

@@ -13633,5 +13633,20 @@
     "keywords": "아르헨티나 SMR 입찰의 최초 제안자 우선권과 닌투언 2원전 일괄도급 규정 SMR-tender right-of-first-refusal turnkey-contract joint-venture project-financing Atucha NA-SA Meitner Energy ACR-300 Ninh Thuan2 Resolution189 Dukovany Barakah OECD-export-credit nuclear",
     "en_sha256": "57008b334bb76a494866801f957a610595b71d391e75d57aceeea6352dec8714",
     "ko_sha256": "6bdd3154581ab9ad07f44eea73d658b63cab59d92da351bb78743e771ba531fa"
+  },
+  {
+    "title": "운전 데이터 없는 SMR 증기발생기 검사 AI: 가상 신호 학습과 실측 자격검증 조건",
+    "date": "2026.12.22",
+    "displayDate": "2026.12.22",
+    "publishedAt": "2026-12-22T23:43:22Z",
+    "section": "news",
+    "category": "소형모듈원자로(SMR)",
+    "summary": "딥아이는 2026년 12월 22일 한국원자력연구원(Korea Atomic Energy Research Institute, KAERI)과 소형모듈원자로(small modular reactor, SMR) 비파괴검사 인공지능(artificial intelligence, AI) 공동연구를 위한 상호협력협약을 맺었다고 밝혔습니다. 보도에 따르면 두 기관은 SMR 증기발생기를 가상환경에 구현해…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-22-smr-steam-generator-inspection-ai-synthetic-training-checks/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "운전 데이터 없는 SMR 증기발생기 검사 AI: 가상 신호 학습과 실측 자격검증 조건 대표 이미지",
+    "url": "posts/news/2026-12-22-smr-steam-generator-inspection-ai-synthetic-training-checks.html",
+    "keywords": "운전 데이터 없는 SMR 증기발생기 검사 AI: 가상 신호 학습과 실측 자격검증 조건 SMR-steam-generator small-modular-reactor eddy-current-testing non-destructive-testing artificial-intelligence synthetic-signals synthetic-data qualification EPRI AAPDD ENIQ Nu Scale Deep Eye KAERI nuclear",
+    "en_sha256": "a5e733bc8bc86c2445eb9cec20c6b06245cef841f940f2486e5b683c555cd380",
+    "ko_sha256": "2bc7e3ba935de35021b6a1cbf070e072f0f555e978184ec74000c67bfda2a77f"
   }
 ]
