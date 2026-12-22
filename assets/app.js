@@ -26,6 +26,19 @@ const posts = [
     "keywords": "floating-nuclear-power BAPETEN Indonesia small-reactor licensing preliminary-safety-review Rosatom PEB-100 RITM-200M North-Halmahera site-evaluation multi-unit IAEA nuclear"
   },
   {
+    "title": "Argentina's SMR Tender Preference Right and the Turnkey Rules for Ninh Thuan 2",
+    "date": "2026.12.22",
+    "displayDate": "2026.12.22",
+    "publishedAt": "2026-12-22T23:34:29Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "On 19 December 2026 Argentina's NA-SA announced that its board had approved a tender for a privately financed 200 to 400 MWe SMR next to the Atucha plant, in which first proposer Meitner Energy can match the best offer within an economic difference of 10%. Vietnam's Resolution 189 applies streamlined direct appointment of the contractor named in an international treaty to the Ninh Thuan main plant turnkey package, whose scope includes 5 years of operation and maintenance. The view that Korea suits Ninh Thuan 2, the expected Assembly vote and the 85% government loan come from press reports; the reported 85% refers to total project cost, while the 85% in the OECD export credit rules refers to export contract value.",
+    "thumbnail": "assets/images/news/2026-12-22-argentina-smr-preference-right-ninh-thuan-epc-rules/thumbnail_01.webp",
+    "thumbnailAlt": "On a riverside meadow a technician in a yellow hard hat crouches to hammer a wooden stake while another in a white hard hat looks through a surveying instrument on a tripod, with two dome-roofed reactor buildings and pylons across the river. A dark title plate on the left carries the header Argentina Atucha SMR · Vietnam Ninh Thuan 2, the title Competitive tender versus turnkey, the line First proposer's preference, treaty contractor, and the chips Preference: gap of 10% or less, 70-year surface right at Atucha and Ninh Thuan turnkey: 5-year O&M",
+    "url": "posts/news/2026-12-22-argentina-smr-preference-right-ninh-thuan-epc-rules.html",
+    "keywords": "SMR-tender right-of-first-refusal turnkey-contract joint-venture project-financing Atucha NA-SA Meitner Energy ACR-300 Ninh Thuan2 Resolution189 Dukovany Barakah OECD-export-credit nuclear"
+  },
+  {
     "title": "MARVEL After Dry Zero-Power Criticality: From NaK Natural-Circulation Heat Removal to Full Power in Late 2027",
     "date": "2026.12.21",
     "displayDate": "2026.12.21",

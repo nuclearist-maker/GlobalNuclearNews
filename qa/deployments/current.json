@@ -2,9 +2,9 @@
   "version": 1,
   "kind": "news-publication",
   "new_posts": [],
-  "base_commit": "99472aa71d69eccb52150082fedab5a28b227150",
+  "base_commit": "d7bfe52732a799097b6db5c250a905f556097acf",
   "new_news_paths": [
-    "posts/news/2026-12-22-wolsong4-moderator-pump-trip-power-setback-review.html"
+    "posts/news/2026-12-22-argentina-smr-preference-right-ninh-thuan-epc-rules.html"
   ],
   "changed_features": [
     {
@@ -24,24 +24,24 @@
     }
   ],
   "release_files": {
-    "assets/app.js": "4352c6ca7ec4f6f76b10327c7ac1c1d40cc058a728200c1c8e053d16f745c8f3",
-    "assets/images/ko/news/2026-12-22-wolsong4-moderator-pump-trip-power-setback-review/body_01.avif": "54a4dd33513db5e150650ffdf371f69170d6e93538996a2aefacd9cc36a7e854",
-    "assets/images/ko/news/2026-12-22-wolsong4-moderator-pump-trip-power-setback-review/body_02.avif": "a73530cc3faef670256c21f2f8a24ebacef7f3e00d602d3647d222e8462e759f",
-    "assets/images/ko/news/2026-12-22-wolsong4-moderator-pump-trip-power-setback-review/body_03.avif": "7b9722ea7e36a2e16aec38b16c4433118c52948b7d10603505a6c513cd48f6db",
-    "assets/images/ko/news/2026-12-22-wolsong4-moderator-pump-trip-power-setback-review/thumbnail_01.avif": "01b873817925937d6fe04767114f52e9810d2b300f2775896971e6d6c316bd18",
-    "assets/images/ko/news/2026-12-22-wolsong4-moderator-pump-trip-power-setback-review/thumbnail_01.thumb.avif": "7aa35ff569a862ce41b404104374e4540c7fd9537009f9e3a9d4386ee61c29b0",
-    "assets/images/news/2026-12-22-wolsong4-moderator-pump-trip-power-setback-review/body_01.webp": "a63368131c63bcdeb51d656891c82d4fee631e6d606fb029a2147cd3cd941f52",
-    "assets/images/news/2026-12-22-wolsong4-moderator-pump-trip-power-setback-review/body_02.webp": "1ff57be72e3fcfc1cee49fd4b06df4b0b42ae84793a23ec26f6aabf0010cc6b8",
-    "assets/images/news/2026-12-22-wolsong4-moderator-pump-trip-power-setback-review/body_03.webp": "7b3764ee4fc823442b5efb1353802e1952a25d70b4d1a5cfa4c4fb489696c268",
-    "assets/images/news/2026-12-22-wolsong4-moderator-pump-trip-power-setback-review/thumbnail_01.webp": "1d102d6eeb7870afdd93b59dad32c67942523cc1e8928bb78cd981a4c8c85006",
-    "locales/ko/assets.json": "9bd6153b60c00468f0c4cbc17e2389f8aabcc4a0e1bc1ff2fd9a5fe309c600f2",
-    "locales/ko/posts.json": "ea1e14934753c12d8f7818d47a5801114c7dc1b530fb7cbeb5ce55df97f5b69a",
-    "locales/ko/posts/news/2026-12-22-wolsong4-moderator-pump-trip-power-setback-review.html": "38adc04b3780e68ae7c5e401c47b99995f13417e4262dcbcb54e82e76068cd87",
-    "posts/news/2026-12-22-wolsong4-moderator-pump-trip-power-setback-review.html": "235b007be0d911672009b580432694a45def3fc3cfe4d34b65b8dfb76431f3b1"
+    "assets/app.js": "5409869074d6135a8edb0c89aebce364eae9157e77285beb1b465cfcaea28fa2",
+    "assets/images/ko/news/2026-12-22-argentina-smr-preference-right-ninh-thuan-epc-rules/body_01.avif": "78474179876b6ad81fef795c877113f1db909796d8b077dda794e0a446fad0ea",
+    "assets/images/ko/news/2026-12-22-argentina-smr-preference-right-ninh-thuan-epc-rules/body_02.avif": "adcddc3a561c0041eb8d79baa0e4cf5033c8bde01a1584129ad9d89faf059379",
+    "assets/images/ko/news/2026-12-22-argentina-smr-preference-right-ninh-thuan-epc-rules/body_03.avif": "dc7494ad8e35d9bf32c36519dfc96c4926da895c8660fb9b5e504a965e2adabe",
+    "assets/images/ko/news/2026-12-22-argentina-smr-preference-right-ninh-thuan-epc-rules/thumbnail_01.avif": "ef5db7c2c4baf5d0c72d84a364acb1f0396fd36957ae97af86ad360800088c92",
+    "assets/images/ko/news/2026-12-22-argentina-smr-preference-right-ninh-thuan-epc-rules/thumbnail_01.thumb.avif": "a9427d51bbac08f77a1e3c27916951a5bea49b8f64b3b016ab1e2d5dbeffca17",
+    "assets/images/news/2026-12-22-argentina-smr-preference-right-ninh-thuan-epc-rules/body_01.webp": "6a989ca43512f6219c7fb90e68f05fcb93d00066cd8bdad9f137b7890c341c21",
+    "assets/images/news/2026-12-22-argentina-smr-preference-right-ninh-thuan-epc-rules/body_02.webp": "e855fa701c043e026aab32edffb84c64c1cf4ad5bd92918ee2ea97fa6248e7fd",
+    "assets/images/news/2026-12-22-argentina-smr-preference-right-ninh-thuan-epc-rules/body_03.webp": "fd0b6ee3ad09fc3cf039fbd8355d6b64b337a8924c05c5864c4a2be78cc67466",
+    "assets/images/news/2026-12-22-argentina-smr-preference-right-ninh-thuan-epc-rules/thumbnail_01.webp": "62c6035219a841b8c61635c1cd2e38670dd85fb44647452f7aa57edcbfb6dbe6",
+    "locales/ko/assets.json": "90eec34a13e58c8b1aff01fe73362f1b96c32266b3bed8dd9b1d57a3014a0bc4",
+    "locales/ko/posts.json": "ff2ffb94ed22f25bafa75f6320a9282ff0cc5156b3751d848e0c354c04d8b937",
+    "locales/ko/posts/news/2026-12-22-argentina-smr-preference-right-ninh-thuan-epc-rules.html": "6bdd3154581ab9ad07f44eea73d658b63cab59d92da351bb78743e771ba531fa",
+    "posts/news/2026-12-22-argentina-smr-preference-right-ninh-thuan-epc-rules.html": "57008b334bb76a494866801f957a610595b71d391e75d57aceeea6352dec8714"
   },
   "verification": {
-    "local_publish_gate_sha256": "ed92a2caf7c37c3738ed6bf60995e73ddfdafb255dffed9e69a7bdab5bda0ca5",
-    "content_review_sha256": "f89ff8dcdc8198b775d9a58937900d895a220a364320e7cd0b5f7b0540571dbd",
+    "local_publish_gate_sha256": "4bf76010a6331972c6fb3137c5ebfe594a2aeaf0a5bfe1ebc5cd51d5cd12f6c6",
+    "content_review_sha256": "1f74028ca7efacd9c96c222f4cea0b362693fdc2246736eb1abbee6ebae6f5d4",
     "review_status": "PASS"
   }
 }
