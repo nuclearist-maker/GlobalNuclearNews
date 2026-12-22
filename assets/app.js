@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "Wolsong Unit 4 Moderator Pump Stop and Automatic Power Reduction: The CANDU Moderator System and Setback and Stepback Logic",
+    "date": "2026.12.22",
+    "displayDate": "2026.12.22",
+    "publishedAt": "2026-12-22T23:26:39Z",
+    "section": "news",
+    "category": "Large Reactors",
+    "summary": "According to press reports of a Wolsong site statement, reactor power at Wolsong Unit 4 fell automatically to 1.7% at about 10:32 a.m. on 22 December 2026 when a moderator pump stopped, and power was raised again from 10:46 a.m. It happened early in the restart, after the NSSC allowed criticality on 10 December with 9 follow-up inspections still to do. The figure can be compared with moderator setback and stepback end points in Canadian CANDU training material, but which action occurred and what caused it are points for the Wolsong site's investigation to establish.",
+    "thumbnail": "assets/images/news/2026-12-22-wolsong4-moderator-pump-trip-power-setback-review/thumbnail_01.webp",
+    "thumbnailAlt": "In a pump room with a concrete floor, a maintenance worker in a white hard hat and ear defenders crouches beside a large grey motor and a blue centrifugal pump under thick stainless steel pipes, holding a probe to the motor bearing area and reading a handheld meter. A dark title plate on the left carries the header Wolsong Unit 4 · 22 Dec 2026, the title Pump stop cuts power to 1.7%, the line Power raised 14 minutes later; cause under investigation, and the chips Pump stop at 10:32 (highlighted), Power raised from 10:46 and 700,000 kW class PHWR",
+    "url": "posts/news/2026-12-22-wolsong4-moderator-pump-trip-power-setback-review.html",
+    "keywords": "Wolsong-4 moderator-pump moderator PHWR CANDU calandria setback stepback power-reduction periodic-inspection NSSC LCO IAEA KHNP nuclear"
+  },
+  {
     "title": "Indonesia's Floating Nuclear Units: Per-Unit Small Reactor Classification and the Licensing Left After BAPETEN's Preliminary Safety Review",
     "date": "2026.12.22",
     "displayDate": "2026.12.22",
