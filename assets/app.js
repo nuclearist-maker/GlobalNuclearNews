@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "Indonesia's Floating Nuclear Units: Per-Unit Small Reactor Classification and the Licensing Left After BAPETEN's Preliminary Safety Review",
+    "date": "2026.12.22",
+    "displayDate": "2026.12.22",
+    "publishedAt": "2026-12-22T23:06:53Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "According to Ecobiz Asia, Rosatom said on 21 December 2026 that it had received BAPETEN's preliminary safety review conclusion for the North Halmahera floating nuclear project, and a BAPETEN deputy explained that the two 100 MW units are classed as small reactors unit by unit. The regulation's small band is above 30 MWt and up to 1,000 MWt, or above 10 MWe and up to 300 MWe, and the per-unit approach is known from reported remarks, as the regulation's wording does not specify the counting unit. The preliminary conclusion is an early step; site approval, the operating licence and revised offshore and multi-unit site evaluation rules remain.",
+    "thumbnail": "assets/images/news/2026-12-22-indonesia-floating-reactor-per-unit-classification-bapeten/thumbnail_01.webp",
+    "thumbnailAlt": "At dusk, two black-hulled barges topped with round domes and piping are moored inside a breakwater below a hill of palm trees, a small workboat with three crew passes beside a mooring line between them, and bollards stand on a concrete pier in the foreground. A dark title plate on the left carries the line BAPETEN deputy, as reported by Ecobiz Asia, the title Each 100 MW unit classed as small, the line Formal licensing follows BAPETEN's preliminary review, and the chips Two units, 200 MW combined (highlighted), Small-band caps: 300 MWe or 1,000 MWt and Receipt stated, 21 Dec 2026",
+    "url": "posts/news/2026-12-22-indonesia-floating-reactor-per-unit-classification-bapeten.html",
+    "keywords": "floating-nuclear-power BAPETEN Indonesia small-reactor licensing preliminary-safety-review Rosatom PEB-100 RITM-200M North-Halmahera site-evaluation multi-unit IAEA nuclear"
+  },
+  {
     "title": "MARVEL After Dry Zero-Power Criticality: From NaK Natural-Circulation Heat Removal to Full Power in Late 2027",
     "date": "2026.12.21",
     "displayDate": "2026.12.21",

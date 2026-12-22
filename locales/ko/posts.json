@@ -13588,5 +13588,20 @@
     "keywords": "Beaver Valley Xe-100 12기: 기존 원전 부지에서 다시 쓰는 자료와 새로 입증할 비상계획·방호·송전 existing-nuclear-sites Xe-100 Beaver-Valley Vistra X-energy Amazon emergency-planning-zone physical-security grid-interconnection PJM Long-Mott NRC SMR HTGR nuclear",
     "en_sha256": "72fb26a8f7ff0f09fa67575ba937062aced1833556adcbd20c67c0c479967bf4",
     "ko_sha256": "a1152916d17f909fb30a4a1d647904e3a0b5e97caac00419d1d590f5f7e82dd7"
+  },
+  {
+    "title": "인도네시아 부유식 원전의 유닛별 소형 원자로 분류와 BAPETEN 예비 안전성 검토 뒤 남은 인허가",
+    "date": "2026.12.22",
+    "displayDate": "2026.12.22",
+    "publishedAt": "2026-12-22T23:06:53Z",
+    "section": "news",
+    "category": "정책 및 규제",
+    "summary": "인도네시아 원자력규제청(Badan Pengawas Tenaga Nuklir, BAPETEN)이 러시아 국영 원자력기업 Rosatom의 북할마헤라 부유식 원전 사업에 예비 안전성 검토 결론 을 냈습니다. 인도네시아 경제지 Ecobiz Asia 보도에 따르면 Rosatom 인도네시아 대표부의 Boris Dulkin 부대표는 2026년 12월 21일 자카르타 토론회에서 이 결론을 받았다고…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-22-indonesia-floating-reactor-per-unit-classification-bapeten/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "인도네시아 부유식 원전의 유닛별 소형 원자로 분류와 BAPETEN 예비 안전성 검토 뒤 남은 인허가 대표 이미지",
+    "url": "posts/news/2026-12-22-indonesia-floating-reactor-per-unit-classification-bapeten.html",
+    "keywords": "인도네시아 부유식 원전의 유닛별 소형 원자로 분류와 BAPETEN 예비 안전성 검토 뒤 남은 인허가 floating-nuclear-power BAPETEN Indonesia small-reactor licensing preliminary-safety-review Rosatom PEB-100 RITM-200M North-Halmahera site-evaluation multi-unit IAEA nuclear",
+    "en_sha256": "0d127f53aa38d2f36fa04cc1c863cef5bb46efb9a1a8b0874701f65f038e00fd",
+    "ko_sha256": "fc6a127db77cf05a46938c3666d568b71401208410e1feff96fca3449c3e47e1"
   }
 ]
