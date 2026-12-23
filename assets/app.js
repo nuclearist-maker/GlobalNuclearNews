@@ -1,5 +1,44 @@
 const posts = [
   {
+    "title": "TRISO Fuel Coating and BWXT's Lynchburg Capacity Expansion: US Makers' Approval and Startup Dates for 2027-2028",
+    "date": "2026.12.23",
+    "displayDate": "2026.12.23",
+    "publishedAt": "2026-12-23T19:56:59Z",
+    "section": "news",
+    "category": "Fuel Cycle",
+    "summary": "On 22 December 2026 BWXT announced new coating furnaces, supporting equipment and facility improvements at Lynchburg to nearly quadruple its TRISO capacity, without giving a startup date or investment figure. In coating batches for DOE test fuel, silicon carbide took 73-76% of four-layer deposition time. Standard Nuclear targets February 2027 for authorization of its two new facilities, and DOE expects fuel fabrication at TRISO-X's TX-1 to begin in early 2028.",
+    "thumbnail": "assets/images/news/2026-12-23-silicon-carbide-coating-time-triso-makers-approval-dates/thumbnail_01.webp",
+    "thumbnailAlt": "A technician in a white protective suit setting a round graphite container full of black bead-like particles on a workbench beneath a vertical stainless steel cylinder in a bright coating room. A dark title plate on the left carries the line BWXT Lynchburg TRISO expansion, the title Nearly quadruple TRISO capacity, the line Startup date and cost not announced, and the chips Announced 22 Dec 2026 and New coaters and equipment",
+    "url": "posts/news/2026-12-23-silicon-carbide-coating-time-triso-makers-approval-dates.html",
+    "keywords": "TRISO fuel-fabrication coating-furnace silicon-carbide FB-CVD BWXT Lynchburg Standard-Nuclear TRISO-X TX-1 Xe-100 HALEU AGR HTGR nuclear"
+  },
+  {
+    "title": "Blykalla and Peab's SEALER MoU and How Early Contractor Involvement Contracts Set Price and Risk",
+    "date": "2026.12.23",
+    "displayDate": "2026.12.23",
+    "publishedAt": "2026-12-23T19:56:59Z",
+    "section": "news",
+    "category": "Advanced Reactors",
+    "summary": "On 21 December 2026 Blykalla and Peab announced a 10-year MoU to jointly develop the civil design of SEALER reactor buildings, with firm agreements still an ambition. The two-stage contract in UK guidance appoints a builder at the design stage and agrees a fixed price or target cost at the end of stage 2. At Canada's Darlington, which brought its builder in early under an IPD model, OPG said in November 2026 that Unit 1 would miss its previous schedule and CAD 7.7 billion estimate, with a review expected to be substantially complete by the middle of 2027.",
+    "thumbnail": "assets/images/news/2026-12-23-sealer-reactor-building-design-contractor-mou-pricing/thumbnail_01.webp",
+    "thumbnailAlt": "A dark title plate on the left carries the header Blykalla–Peab MoU, the title MoU to co-design SEALER buildings, the line With builder Peab; firm agreements remain the aim, and the chips Announced 21 Dec 2026, 10-year MoU term and SEALER 55 MWe. On the right, in an office whose window looks out on a snowy construction site with tower cranes, a man holding a white hard hat and a woman in a knit sweater point at the walls of a sectional concrete building model with a cylindrical cavity",
+    "url": "posts/news/2026-12-23-sealer-reactor-building-design-contractor-mou-pricing.html",
+    "keywords": "early-contractor-involvement SMR-construction-contract Mo U two-stage-contract alliance-contract integrated-project-delivery target-cost Blykalla Peab SEALER Darlington BWRX-300 OPG Natrium nuclear"
+  },
+  {
+    "title": "EU Approves State Aid for Dukovany 5 and 6: An Availability-Based CfD, Two Strike Prices and Narrower Risk Sharing",
+    "date": "2026.12.23",
+    "displayDate": "2026.12.23",
+    "publishedAt": "2026-12-23T19:56:59Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "On 22 December 2026 the European Commission approved a 40-year two-way CfD, a State loan for the full construction costs estimated at €23 billion to €30 billion, and a risk-sharing mechanism for Dukovany units 5 and 6 (two 976 MW reactors). After the in-depth investigation the approved CfD pays on an availability basis, the strike price was set in two steps that fall after the 30-year loan repayment, and compensable events were cut to a narrow list. The non-confidential decision is to be published as SA.117794, and according to press reports KHNP plans to select a new contractor by July 2027.",
+    "thumbnail": "assets/images/news/2026-12-23-czech-dukovany-state-aid-strike-price-risk-sharing-terms/thumbnail_01.webp",
+    "thumbnailAlt": "Inside a warehouse with tall windows, a worker in a white hard hat and cotton gloves lifts a cylindrical rock drill core to examine its cut face, with rows of wooden boxes holding cores in front of him. A dark title plate on the left carries the header EU State aid, Czech new build, the title EU approves Dukovany 5 and 6 aid, the line Availability-based CfD, two strike prices, and the chips Approved 22 Dec 2026 (highlighted), 40-year two-way CfD and State loan €23bn to €30bn",
+    "url": "posts/news/2026-12-23-czech-dukovany-state-aid-strike-price-risk-sharing-terms.html",
+    "keywords": "Dukovany contract-for-difference Cf D State-aid availability-based strike-price claw-back risk-sharing State-loan EDU-II European-Commission KHNP Hinkley-Point-C nuclear-financing nuclear"
+  },
+  {
     "title": "Wolsong Unit 4 Moderator Pump Stop and Automatic Power Reduction: The CANDU Moderator System and Setback and Stepback Logic",
     "date": "2026.12.22",
     "displayDate": "2026.12.22",

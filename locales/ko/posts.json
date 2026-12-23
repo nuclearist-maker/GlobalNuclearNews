@@ -13648,5 +13648,50 @@
     "keywords": "운전 데이터 없는 SMR 증기발생기 검사 AI: 가상 신호 학습과 실측 자격검증 조건 SMR-steam-generator small-modular-reactor eddy-current-testing non-destructive-testing artificial-intelligence synthetic-signals synthetic-data qualification EPRI AAPDD ENIQ Nu Scale Deep Eye KAERI nuclear",
     "en_sha256": "a5e733bc8bc86c2445eb9cec20c6b06245cef841f940f2486e5b683c555cd380",
     "ko_sha256": "2bc7e3ba935de35021b6a1cbf070e072f0f555e978184ec74000c67bfda2a77f"
+  },
+  {
+    "title": "체코 Dukovany 5·6호기 국가보조 EU 승인: 가동가능률 차액계약, 두 단계 행사가격, 좁아진 위험분담",
+    "date": "2026.12.23",
+    "displayDate": "2026.12.23",
+    "publishedAt": "2026-12-23T19:56:59Z",
+    "section": "news",
+    "category": "정책 및 규제",
+    "summary": "유럽연합(European Union, EU) 집행위원회(European Commission)는 2026년 12월 22일 체코 Dukovany 5·6호기 건설·운영 지원이 EU 국가보조 규정에 맞는다고 결정했습니다. 이 결정으로 976 MW 원자로 2기에 들어갈 국가대출과 40년 차액계약의 틀이 정해졌습니다. 건설비가 230억~300억 유로로 추정되는 사업에서 전기요금 변동과 비용…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-23-czech-dukovany-state-aid-strike-price-risk-sharing-terms/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "체코 Dukovany 5·6호기 국가보조 EU 승인: 가동가능률 차액계약, 두 단계 행사가격, 좁아진 위험분담 대표 이미지",
+    "url": "posts/news/2026-12-23-czech-dukovany-state-aid-strike-price-risk-sharing-terms.html",
+    "keywords": "체코 Dukovany 5·6호기 국가보조 EU 승인: 가동가능률 차액계약, 두 단계 행사가격, 좁아진 위험분담 Dukovany contract-for-difference Cf D State-aid availability-based strike-price claw-back risk-sharing State-loan EDU-II European-Commission KHNP Hinkley-Point-C nuclear-financing nuclear",
+    "en_sha256": "f96d3b38d6c0ef0e3fb78b73db76059e3fe23f540339f8031ea677b328985b75",
+    "ko_sha256": "2275baf34f1492d8c7bc54a536bbd00304faacf22cbd2bba34e45cb0b7e0c910"
+  },
+  {
+    "title": "TRISO 연료 코팅 공정과 BWXT Lynchburg 생산능력 증설: 미국 제조사별 2027~2028년 승인·가동 일정",
+    "date": "2026.12.23",
+    "displayDate": "2026.12.23",
+    "publishedAt": "2026-12-23T19:56:59Z",
+    "section": "news",
+    "category": "핵연료주기",
+    "summary": "고온가스로와 마이크로원자로는 원자로를 다 지어도 TRISO 연료가 제때 나와야 가동 일정을 지킬 수 있습니다. BWX Technologies(BWXT, 미국)는 2026년 12월 22일 버지니아주 Lynchburg 시설에 새 코팅로와 부대 설비를 더하고 시설을 개선해 TRISO 생산능력을 거의 네 배로 늘린다고 발표했습니다. 발표문에는 투자액, 가동 시점, 현재와 증설 뒤 생산량의…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-23-silicon-carbide-coating-time-triso-makers-approval-dates/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "TRISO 연료 코팅 공정과 BWXT Lynchburg 생산능력 증설: 미국 제조사별 2027~2028년 승인·가동 일정 대표 이미지",
+    "url": "posts/news/2026-12-23-silicon-carbide-coating-time-triso-makers-approval-dates.html",
+    "keywords": "TRISO 연료 코팅 공정과 BWXT Lynchburg 생산능력 증설: 미국 제조사별 2027~2028년 승인·가동 일정 TRISO fuel-fabrication coating-furnace silicon-carbide FB-CVD BWXT Lynchburg Standard-Nuclear TRISO-X TX-1 Xe-100 HALEU AGR HTGR nuclear",
+    "en_sha256": "7dd58906986266e06350392022cd1aa1e07d5e16dc5c1f6f5426c5d134c7f432",
+    "ko_sha256": "dc2655b8f3327a3804f663eeca3030c00eabd1839bac4c3db7ab1784930519a5"
+  },
+  {
+    "title": "Blykalla–Peab SEALER 양해각서와 설계 초기 시공사 참여 계약의 가격·위험 구조",
+    "date": "2026.12.23",
+    "displayDate": "2026.12.23",
+    "publishedAt": "2026-12-23T19:56:59Z",
+    "section": "news",
+    "category": "차세대 원자로",
+    "summary": "뉴질랜드 정부조달국(New Zealand Government Procurement) 지침은 발주자가 설계를 끝낸 뒤 시공 계약을 맺는 전통 방식에서 설계팀과 시공팀이 시공 관점에서 설계를 함께 다듬을 기회가 줄어들고, 설계 오류나 누락은 변경 비용으로 발주자에게 돌아간다고 적고 있습니다. 시공사를 설계 단계에 불러들이는 계약이 주목받는 이유입니다. 스웨덴 납냉각…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-23-sealer-reactor-building-design-contractor-mou-pricing/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "Blykalla–Peab SEALER 양해각서와 설계 초기 시공사 참여 계약의 가격·위험 구조 대표 이미지",
+    "url": "posts/news/2026-12-23-sealer-reactor-building-design-contractor-mou-pricing.html",
+    "keywords": "Blykalla–Peab SEALER 양해각서와 설계 초기 시공사 참여 계약의 가격·위험 구조 early-contractor-involvement SMR-construction-contract Mo U two-stage-contract alliance-contract integrated-project-delivery target-cost Blykalla Peab SEALER Darlington BWRX-300 OPG Natrium nuclear",
+    "en_sha256": "7912d22d38c28022c43290d069e0cdfa5801886d263f4e2322137ce6a57a113a",
+    "ko_sha256": "5fe19f89369fab4887dfea011bceb57a6df2f533530d9877b8c6f12692f858aa"
   }
 ]

@@ -2,46 +2,72 @@
   "version": 1,
   "kind": "news-publication",
   "new_posts": [],
-  "base_commit": "2aa8e8e3e3a57f93708d5522d292cdc676609e86",
+  "base_commit": "95cc4f2d793b2617b8f4b631ba9d37c50da2fda9",
   "new_news_paths": [
-    "posts/news/2026-12-22-smr-steam-generator-inspection-ai-synthetic-training-checks.html"
+    "posts/news/2026-12-23-czech-dukovany-state-aid-strike-price-risk-sharing-terms.html",
+    "posts/news/2026-12-23-sealer-reactor-building-design-contractor-mou-pricing.html",
+    "posts/news/2026-12-23-silicon-carbide-coating-time-triso-makers-approval-dates.html"
   ],
   "changed_features": [
     {
       "path": "assets/app.js",
       "feature": "English news list entries",
-      "reason": "Add the 1 new English news post(s) to the news list."
+      "reason": "Add the 3 new English news post(s) to the news list."
     },
     {
       "path": "locales/ko/assets.json",
       "feature": "Korean image asset hashes",
-      "reason": "Register the images of the 1 new Korean news post(s)."
+      "reason": "Register the images of the 3 new Korean news post(s)."
     },
     {
       "path": "locales/ko/posts.json",
       "feature": "Korean news list entries",
-      "reason": "Add the Korean counterparts of the 1 new news post(s)."
+      "reason": "Add the Korean counterparts of the 3 new news post(s)."
     }
   ],
   "release_files": {
-    "assets/app.js": "fae6a5d8a86e5f8b602536e6614196163becf8d284a0b898bdfc62a3ebf927d2",
-    "assets/images/ko/news/2026-12-22-smr-steam-generator-inspection-ai-synthetic-training-checks/body_01.avif": "0f9056e4c5e71b0f53c289a7ba662f91449de4397720bb216a40b5f3fa384765",
-    "assets/images/ko/news/2026-12-22-smr-steam-generator-inspection-ai-synthetic-training-checks/body_02.avif": "6789b8dc7b02cf6e846ca4acc85b8a6b869530409255acd5a1241f34e3ad9dc3",
-    "assets/images/ko/news/2026-12-22-smr-steam-generator-inspection-ai-synthetic-training-checks/body_03.avif": "28e8702219508405950c833bb9d941aa7ebe0e806e4b3a96cf9fe9edd71bf54d",
-    "assets/images/ko/news/2026-12-22-smr-steam-generator-inspection-ai-synthetic-training-checks/thumbnail_01.avif": "563f043ba48d503522d06c27930044909170edc1af4a8c0fc203bb164339c37c",
-    "assets/images/ko/news/2026-12-22-smr-steam-generator-inspection-ai-synthetic-training-checks/thumbnail_01.thumb.avif": "7049fca86ba855cfe61ae0ab41c8a922a2e3de0b7be21e326e5f0e5bea092efb",
-    "assets/images/news/2026-12-22-smr-steam-generator-inspection-ai-synthetic-training-checks/body_01.webp": "e59c6c217792bb7dcb5c99b250ca5c8799bcf0e83bdb48afdc14187cd0237fd4",
-    "assets/images/news/2026-12-22-smr-steam-generator-inspection-ai-synthetic-training-checks/body_02.webp": "b3c7fe6477674735b0da7aec4037758441323487705cd0e8aed2f27d7d71d0e0",
-    "assets/images/news/2026-12-22-smr-steam-generator-inspection-ai-synthetic-training-checks/body_03.webp": "3022043aff2266dea58bbe43ab5edaceb8465e933dd20ce6ed0481afed82323d",
-    "assets/images/news/2026-12-22-smr-steam-generator-inspection-ai-synthetic-training-checks/thumbnail_01.webp": "393196741406915f8b9f487857916f1f62f5703c8c78bd8e0dc8ee2f5ea34455",
-    "locales/ko/assets.json": "872e79b61b5d15b302beb29b6a9635cfff08cb2db5e2a6b48d046e6a7175ae3d",
-    "locales/ko/posts.json": "401cb17967b04d6bbdcf3883367b212a30c4055b8d6ee2aac057ca4f999ae6b2",
-    "locales/ko/posts/news/2026-12-22-smr-steam-generator-inspection-ai-synthetic-training-checks.html": "2bc7e3ba935de35021b6a1cbf070e072f0f555e978184ec74000c67bfda2a77f",
-    "posts/news/2026-12-22-smr-steam-generator-inspection-ai-synthetic-training-checks.html": "a5e733bc8bc86c2445eb9cec20c6b06245cef841f940f2486e5b683c555cd380"
+    "assets/app.js": "ecc75fe73b2cd1e27133e9f508d53e5d6174056a4b353ce50efc4db219eb0890",
+    "assets/images/ko/news/2026-12-23-czech-dukovany-state-aid-strike-price-risk-sharing-terms/body_01.avif": "3a6e1e5ce422e429d13416e47125c4e16cf9d9ec71e29546d887e85c729317d2",
+    "assets/images/ko/news/2026-12-23-czech-dukovany-state-aid-strike-price-risk-sharing-terms/body_02.avif": "26696bcd40b3d94797f20b17c81a8ed2a9bd70a0998aa054ad8a8b56c7259b8d",
+    "assets/images/ko/news/2026-12-23-czech-dukovany-state-aid-strike-price-risk-sharing-terms/body_03.avif": "c4d3944e06a542f117dc2c0d1637030be97e4447b1d20f05f2e9721ae8c42424",
+    "assets/images/ko/news/2026-12-23-czech-dukovany-state-aid-strike-price-risk-sharing-terms/thumbnail_01.avif": "3df86d6213c6c425d4246c5d3c34c1314f1fa9f06db185f2fcc3ec27a4c1e077",
+    "assets/images/ko/news/2026-12-23-czech-dukovany-state-aid-strike-price-risk-sharing-terms/thumbnail_01.thumb.avif": "9beeebe350f14e0befc4277263b49235ca981a60c19dbb9f21a16f19a6194540",
+    "assets/images/ko/news/2026-12-23-sealer-reactor-building-design-contractor-mou-pricing/body_01.avif": "4199eb2f0c150d429f0044114d14c23d6a7c3fe973e4d38edefd989c6ab54914",
+    "assets/images/ko/news/2026-12-23-sealer-reactor-building-design-contractor-mou-pricing/body_02.avif": "56f68833a9d2a11cedc991cfc17775573766282c4d7e3857bf3038ce9281da92",
+    "assets/images/ko/news/2026-12-23-sealer-reactor-building-design-contractor-mou-pricing/body_03.avif": "d2f31867e896916997668d2230890de079c2a58a2496608139da2c4637c2f28d",
+    "assets/images/ko/news/2026-12-23-sealer-reactor-building-design-contractor-mou-pricing/thumbnail_01.avif": "c8e6c0f096a9ac4f99e8bc74db94673db6e481c13acac71020e1849d1d67371c",
+    "assets/images/ko/news/2026-12-23-sealer-reactor-building-design-contractor-mou-pricing/thumbnail_01.thumb.avif": "4a5b5278c5c58f13a312455d743a3d9b6b7ed32177e6cc60bccfb8c1a46cbe68",
+    "assets/images/ko/news/2026-12-23-silicon-carbide-coating-time-triso-makers-approval-dates/body_01.avif": "dd76959a366c6edcd97690fa4bf25f402d9fff350db222482186cfd37dbbd00c",
+    "assets/images/ko/news/2026-12-23-silicon-carbide-coating-time-triso-makers-approval-dates/body_02.avif": "b3e3278d3529bf380ec38b2fd0152a44cb6e4390ad823a4914ca005ceefb96fa",
+    "assets/images/ko/news/2026-12-23-silicon-carbide-coating-time-triso-makers-approval-dates/body_03.avif": "c32ba994475504f1607db044c7c1f273af856a2c3fd5d045bec8fc4e98564470",
+    "assets/images/ko/news/2026-12-23-silicon-carbide-coating-time-triso-makers-approval-dates/body_04.avif": "28dac46ad185fa43e3bc4c60d72e4890762726e2b7f18483c9af958264a7316c",
+    "assets/images/ko/news/2026-12-23-silicon-carbide-coating-time-triso-makers-approval-dates/thumbnail_01.avif": "59d12e9890785d133c3d24101f1766dcde7adb0063112f1d26418e84d1c79e79",
+    "assets/images/ko/news/2026-12-23-silicon-carbide-coating-time-triso-makers-approval-dates/thumbnail_01.thumb.avif": "9bb774085e6ae1da39854a0fda752ac980b40888906e83af40af99f57ef8cf44",
+    "assets/images/news/2026-12-23-czech-dukovany-state-aid-strike-price-risk-sharing-terms/body_01.webp": "c27841cbeff49e9205788c90f89846a8073a5455e93beda9e3a71143be86e837",
+    "assets/images/news/2026-12-23-czech-dukovany-state-aid-strike-price-risk-sharing-terms/body_02.webp": "485c02394b91273f5e3b5c157252b58018f665532475af46588def1cc5b8e8a9",
+    "assets/images/news/2026-12-23-czech-dukovany-state-aid-strike-price-risk-sharing-terms/body_03.webp": "6352df47bb42a777321d827d71010b3e86e7455abd631e1f4139ffba2ceaea0f",
+    "assets/images/news/2026-12-23-czech-dukovany-state-aid-strike-price-risk-sharing-terms/thumbnail_01.webp": "e8c38bc8c0717da34f36c6bfa10765d34de1d1e2ae13dbdb1dac19ce61dc5929",
+    "assets/images/news/2026-12-23-sealer-reactor-building-design-contractor-mou-pricing/body_01.webp": "d8d66ffd360f4bb1297ff8df00ae0221f2b5d406b5346de85accc7c7d2ea9b7e",
+    "assets/images/news/2026-12-23-sealer-reactor-building-design-contractor-mou-pricing/body_02.webp": "511c883fa819ad127755d253f3f7a2b97e32ff9fe51edc8e6929d6080c8bbf50",
+    "assets/images/news/2026-12-23-sealer-reactor-building-design-contractor-mou-pricing/body_03.webp": "690845bee0e55d49ea88fbb556aa3fc75296c3b072d17e199f3619ca2abd9a51",
+    "assets/images/news/2026-12-23-sealer-reactor-building-design-contractor-mou-pricing/thumbnail_01.webp": "0f4afccba58d14c5a2d60eacec1c48d212c0a9ff665f86e4d6a7cfb929923357",
+    "assets/images/news/2026-12-23-silicon-carbide-coating-time-triso-makers-approval-dates/body_01.webp": "8ec7c7dbe83eac159f744b43555527032b28dfbe947c8ae637d4a5c0252a7974",
+    "assets/images/news/2026-12-23-silicon-carbide-coating-time-triso-makers-approval-dates/body_02.webp": "65e79f9d59f38974482ab1bac77716e2394cb97af6fa0215b51e594c1b7114d0",
+    "assets/images/news/2026-12-23-silicon-carbide-coating-time-triso-makers-approval-dates/body_03.webp": "f4ea37881d93cae0b4f8e44f1cbaac342420f0e27dfb5900980d2a4d4366524d",
+    "assets/images/news/2026-12-23-silicon-carbide-coating-time-triso-makers-approval-dates/body_04.webp": "128768aef85d076c16649ed95e10224c6212f3366e5adeee81eb25ec25e8f884",
+    "assets/images/news/2026-12-23-silicon-carbide-coating-time-triso-makers-approval-dates/thumbnail_01.webp": "75b4bddce01e79745e997fba95fbed77736e8d4e2b50f6f1a55883f68f1e87b7",
+    "locales/ko/assets.json": "0f1fa47d02b18dbfc2b0987158a4138862bad751e331ad74bfd5a4536c0dae35",
+    "locales/ko/posts.json": "ffccf0bbe65cd0c68eaebdf847f38b568cb58e346925de2b8788a3e02d3d09b6",
+    "locales/ko/posts/news/2026-12-23-czech-dukovany-state-aid-strike-price-risk-sharing-terms.html": "2275baf34f1492d8c7bc54a536bbd00304faacf22cbd2bba34e45cb0b7e0c910",
+    "locales/ko/posts/news/2026-12-23-sealer-reactor-building-design-contractor-mou-pricing.html": "5fe19f89369fab4887dfea011bceb57a6df2f533530d9877b8c6f12692f858aa",
+    "locales/ko/posts/news/2026-12-23-silicon-carbide-coating-time-triso-makers-approval-dates.html": "dc2655b8f3327a3804f663eeca3030c00eabd1839bac4c3db7ab1784930519a5",
+    "posts/news/2026-12-23-czech-dukovany-state-aid-strike-price-risk-sharing-terms.html": "f96d3b38d6c0ef0e3fb78b73db76059e3fe23f540339f8031ea677b328985b75",
+    "posts/news/2026-12-23-sealer-reactor-building-design-contractor-mou-pricing.html": "7912d22d38c28022c43290d069e0cdfa5801886d263f4e2322137ce6a57a113a",
+    "posts/news/2026-12-23-silicon-carbide-coating-time-triso-makers-approval-dates.html": "7dd58906986266e06350392022cd1aa1e07d5e16dc5c1f6f5426c5d134c7f432"
   },
   "verification": {
-    "local_publish_gate_sha256": "b4dd158de406c10c6159c231d6946bda5279d5fe410e7994d303e51e6f0086e4",
-    "content_review_sha256": "22f88485164a597a3005603977420e95789184a6192e5bdef52b11b793a63003",
+    "local_publish_gate_sha256": "b3751838d4e8dfc636cef7b01596784b2b5e97adfe39c3a6fe310c04728fe7db",
+    "content_review_sha256": "f43116472613d1daf4aedccd917c0614958b8d67fb9a58ed57f5cf140244c6cc",
     "review_status": "PASS"
   }
 }
