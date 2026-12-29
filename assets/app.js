@@ -1,5 +1,44 @@
 const posts = [
   {
+    "title": "Draft NSSC Regulatory Guides in 177 Sections: Technical Proof for Alternative Methods, Compared With the US, Canada and France",
+    "date": "2026.12.28",
+    "displayDate": "2026.12.28",
+    "publishedAt": "2026-12-29T00:18:30Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "On 24 December 2026 South Korea's NSSC received a draft that recasts the 210 sections in 19 chapters of the KINS regulatory guide as 177 sections in 20 chapters of NSSC nuclear safety regulatory guides. Directive No. 253 treats the guides as general, representative interpretations and methods for reference, and requires an applicant that uses a method different from the guides and review technical documents to demonstrate technically that it meets legal criteria. Compared item by item with the United States, Canada and France, the Korean directive leaves draft consultation to discretion and contains no article on a periodic review interval. The guides are to be published within the year, and from 2027 working review committees for 6 panels are planned to review revisions.",
+    "thumbnail": "assets/images/news/2026-12-28-nssc-draft-guides-177-sections-technical-proof-overseas/thumbnail_01.webp",
+    "thumbnailAlt": "At a meeting room table with a reactor dome visible through the window, a man and a woman in suits each point to a drawing, one in an open ring binder and one in a volume with coloured tabs. A dark title plate on the left carries the line Korea nuclear safety guidance, the title Draft NSSC guides: 177 sections, the line Other methods need technical proof, and the chips Reported 24 Dec 2026, Recasts 210 old sections and To be published this year",
+    "url": "posts/news/2026-12-28-nssc-draft-guides-177-sections-technical-proof-overseas.html",
+    "keywords": "NSSC regulatory-guides nuclear-safety-regulation Directive-253 KINS review-documents alternative-methods technical-demonstration licensing NRC Regulatory-Guide CNSC ASNR IAEA nuclear"
+  },
+  {
+    "title": "Korea's Nuclear Vesting Contract and KHNP's Credit Rating: 30 Units, a Cost-Based Base Price and a Planned January 2027 Start",
+    "date": "2026.12.28",
+    "displayDate": "2026.12.28",
+    "publishedAt": "2026-12-29T00:18:30Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "KHNP and KEPCO jointly sealed a nuclear vesting contract on 30 October 2026, covering 30 nuclear units; after approval it is scheduled to apply for 5 years from 1 January 2027, and any unit still under construction starts at the start of its commissioning. Power is traded on the market and the difference between the market price and a base price is then settled in either direction. The base price is set, in principle, to recover each unit's total cost of service, but the amount and contracted volumes are not in the cited sources. KHNP read the contract as one reason S&P raised its stand-alone rating from BBB- to BBB.",
+    "thumbnail": "assets/images/news/2026-12-28-khnp-kepco-nuclear-cfd-cost-based-price-sp-upgrade/thumbnail_01.webp",
+    "thumbnailAlt": "Two technicians in hard hats and high-visibility vests look at a tablet together in front of outdoor switchgear and transmission towers. A dark title plate on the left carries the header Korea nuclear vesting contract, the title 30 units to settle against a base price, the line 5 years from 1 Jan 2027 after approval; units under construction from commissioning, and the chips Nuclear: 32.1% of 2025 market volume and S&P stand-alone BBB- to BBB",
+    "url": "posts/news/2026-12-28-khnp-kepco-nuclear-cfd-cost-based-price-sp-upgrade.html",
+    "keywords": "vesting-contract contract-for-difference base-price cost-of-service settlement-adjustment-coefficient selling-price stand-alone-credit-rating KHNP KEPCO S&P Electricity-Business-Act Ministry-of-Climate-Energy-and-Environment Dukovany Hinkley-Point-C nuclear"
+  },
+  {
+    "title": "Akkuyu's Build-Own-Operate Revenue Model: A 15-Year Power Purchase Guarantee and Talks on Selling Up to 49%",
+    "date": "2026.12.28",
+    "displayDate": "2026.12.28",
+    "publishedAt": "2026-12-29T00:18:30Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "Rosatom announced on 28 December 2026 that Unit 1 of Türkiye's Akkuyu nuclear power plant had entered the physical start-up phase. In this BOO project, built, owned and operated by the supplier's company, the 2010 intergovernmental agreement has TETAŞ guarantee to buy, for 15 years from each unit's commercial operation date, 70% of the planned generation of Units 1 and 2 and 30% of that of Units 3 and 4 at a weighted average of 12.35 US cents per kWh. According to Reuters, Rosatom can sell up to 49% to share the investment burden, and Likhachev said he hopes to reach agreement with potential Turkish investors in 2027. The guarantee is set out in Article 10, the agreement is amended by written agreement of both countries followed by the entry-into-force procedure, and whether the PPA has been signed, and its full text, could not be confirmed in the public sources reviewed.",
+    "thumbnail": "assets/images/news/2026-12-28-akkuyu-boo-revenue-terms-turkish-investor-stake-talks/thumbnail_01.webp",
+    "thumbnailAlt": "Three operators in white work clothes seated at the curved console of a large nuclear plant control room, the front one resting his chin on his hand while looking at the instruments and the middle one writing on paper, with a dark mimic panel showing a system diagram and round gauges along the back wall. A dark title plate on the left carries the line Akkuyu, Türkiye · intergovernmental agreement, the title 15-year guarantee, up to 49% stake talks, the line A BOO plant owned by the supplier's company, and the chips Physical start-up announced 28 Dec 2026 (highlighted), Guaranteed: Units 1-2 70%, 3-4 30% and Up to 49% stake sale talks (reported)",
+    "url": "posts/news/2026-12-28-akkuyu-boo-revenue-terms-turkish-investor-stake-talks.html",
+    "keywords": "Akkuyu build-own-operate BOO power-purchase-agreement PPA purchase-guarantee stake-sale intergovernmental-agreement Rosatom TETAS physical-start-up VVER Sinop Turkiye-nuclear nuclear"
+  },
+  {
     "title": "TRISO Fuel Coating and BWXT's Lynchburg Capacity Expansion: US Makers' Approval and Startup Dates for 2027-2028",
     "date": "2026.12.23",
     "displayDate": "2026.12.23",
