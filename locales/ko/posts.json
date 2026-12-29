@@ -13738,5 +13738,50 @@
     "keywords": "원안위 규제지침 신설안 20장 177개 절: 다른 방법을 쓸 때의 기술적 입증과 미국·캐나다·프랑스 비교 NSSC regulatory-guides nuclear-safety-regulation Directive-253 KINS review-documents alternative-methods technical-demonstration licensing NRC Regulatory-Guide CNSC ASNR IAEA nuclear",
     "en_sha256": "501228f7fc88ad80d47a3e4980b991a95f422397215a9fac2f8be5fdc80e7ade",
     "ko_sha256": "94b41eb3c9d5483a75aec794bc946f30de582389033293208f9b28cee7de0f80"
+  },
+  {
+    "title": "원전 건설 단계 규제 정지점 비교: 중국 통제점, 미국 ITAAC, 한국 사용전검사가 멈추는 대상",
+    "date": "2026.12.29",
+    "displayDate": "2026.12.29",
+    "publishedAt": "2026-12-29T17:23:43Z",
+    "section": "news",
+    "category": "정책 및 규제",
+    "summary": "IT즈자(IT之家) 보도에 따르면 중국핵공업집단(China National Nuclear Corporation, CNNC)은 장쑤성 Xuwei 원전 2호기의 핵도 첫 콘크리트 타설이 2026년 12월 27일 시작됐다고 밝혔습니다. 이 공정은 중국 국가핵안전국(National Nuclear Safety Administration, NNSA)이 통제점 으로 지정한 작업이며, 국가핵안전국…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-29-china-us-korea-regulatory-checks-during-reactor-construction/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "원전 건설 단계 규제 정지점 비교: 중국 통제점, 미국 ITAAC, 한국 사용전검사가 멈추는 대상 대표 이미지",
+    "url": "posts/news/2026-12-29-china-us-korea-regulatory-checks-during-reactor-construction.html",
+    "keywords": "원전 건설 단계 규제 정지점 비교: 중국 통제점, 미국 ITAAC, 한국 사용전검사가 멈추는 대상 hold-points control-points ITAAC pre-operational-inspection Xuwei Xudabao NNSA NRC ARCOP NSSC main-pipe-welding first-concrete nuclear-regulation nuclear",
+    "en_sha256": "07cf537cb1c17ba6bf07e741c5b6640f8a5a0846f48156aef5bb902d4afb9196",
+    "ko_sha256": "6b185ae45499a6b79daf824216409943ad640af0fc8c3ba05bac0d48d0d93584"
+  },
+  {
+    "title": "원자력 증기·난방열 판매 네 사업: 수요처·배분 순서와 확인되지 않은 판매 조건",
+    "date": "2026.12.29",
+    "displayDate": "2026.12.29",
+    "publishedAt": "2026-12-29T17:23:43Z",
+    "section": "news",
+    "category": "발전 외 이용",
+    "summary": "원전은 전기를 만드는 설비로 익숙하지만, 원자로의 열을 공장 증기나 도시 난방열로 직접 파는 사업이 여러 나라에서 준비되고 있습니다. 중국 Xuwei, 미국 Long Mott, 프랑스 Calogena, 핀란드 Helen의 네 사업이 그 예입니다. 열을 사는 쪽은 공장 가동과 겨울 난방을 이 열에 맡기고, 파는 쪽은 구매자와 판매 조건에 따라 수입이 정해집니다. 네 사업의 공개 자료를…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-29-nuclear-steam-heat-sales-four-projects-buyers-terms/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "원자력 증기·난방열 판매 네 사업: 수요처·배분 순서와 확인되지 않은 판매 조건 대표 이미지",
+    "url": "posts/news/2026-12-29-nuclear-steam-heat-sales-four-projects-buyers-terms.html",
+    "keywords": "원자력 증기·난방열 판매 네 사업: 수요처·배분 순서와 확인되지 않은 판매 조건 nuclear-heat industrial-steam district-heating cogeneration Xuwei Long Mott Calogena Helen Xe-100 CAL-30 HTGR SMR IAEA nuclear",
+    "en_sha256": "5d9290d0b5abf343aaab7ee1495a75d41cc7aa2520b4a3acb84f945561a1d2a2",
+    "ko_sha256": "7cb2f414495e8d445dcc4126d3c83ec8481c0739728c1597dcc1225191406f47"
+  },
+  {
+    "title": "HTR-PM 시범로 운전 실적과 Xuwei 3호기 HTR-PM600S, 공개 원문으로 확인되는 경험 반영 범위",
+    "date": "2026.12.29",
+    "displayDate": "2026.12.29",
+    "publishedAt": "2026-12-29T17:23:43Z",
+    "section": "news",
+    "category": "차세대 원자로",
+    "summary": "중국 국가핵안전국(National Nuclear Safety Administration, NNSA)은 2026년 11월 2일 장쑤성 롄윈강의 Xuwei 핵에너지 열공급발전소 1단계 3호기에 건설허가증을 발급했습니다. 3호기는 HTR-PM600S 고온가스로 1기로 지어지며, 화학기업에 보낼 공업용 증기와 전기를 함께 만들 계획입니다. 중국 칭화대학…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-29-shidao-bay-htr-pm-lessons-for-xuwei-unit-3/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "HTR-PM 시범로 운전 실적과 Xuwei 3호기 HTR-PM600S, 공개 원문으로 확인되는 경험 반영 범위 대표 이미지",
+    "url": "posts/news/2026-12-29-shidao-bay-htr-pm-lessons-for-xuwei-unit-3.html",
+    "keywords": "HTR-PM 시범로 운전 실적과 Xuwei 3호기 HTR-PM600S, 공개 원문으로 확인되는 경험 반영 범위 HTGR HTR-PM HTR-PM600S Xuwei demonstration-plant commercial-reactor load-factor operation-factor industrial-steam fuel-handling-system safety-design-criteria NNSA INET Xe-100 nuclear",
+    "en_sha256": "fec3ce17e37c159704e310c070bb044c9576eb29fe991f492e97253a2aa7a931",
+    "ko_sha256": "ca35e820da2f4ee1fd13dd7647bbc86d2c025aecad296009d41f84bd8aab2e03"
   }
 ]

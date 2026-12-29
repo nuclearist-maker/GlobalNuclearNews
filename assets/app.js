@@ -1,5 +1,44 @@
 const posts = [
   {
+    "title": "HTR-PM Operating Record and Xuwei Unit 3's HTR-PM600S: The Experience Feedback Public Sources Document",
+    "date": "2026.12.29",
+    "displayDate": "2026.12.29",
+    "publishedAt": "2026-12-29T17:23:43Z",
+    "section": "news",
+    "category": "Advanced Reactors",
+    "summary": "China's NNSA issued the Xuwei Unit 3 construction permit on 2 November 2026. Unit 3 is 1 HTR-PM600S unit, and in INET's 2024 presentation the HTR-PM600S is a steam supply version made up of 6 standard HTR-PM modules (250 MWt per module). A March 2025 paper states that the two demonstration reactors were each running at a rated power of 200 MWt per module (2×200 MWt for the whole plant) and gives difficulty in operating the fuel handling systems continuously as the reason. In 2025 the plant load factor rose to 43.8% while the operation factor fell to 52%. The experience feedback visible in public sources is Tsinghua University's account of experience feedback and technical optimization, the layout for availability and maintenance in INET's presentation and the review experience distilled in the NNSA safety design criteria, and completed results for continuous operation at 250 MWt per module, coordinated operation of 6 modules and long-duration high temperature component tests could not be confirmed.",
+    "thumbnail": "assets/images/news/2026-12-29-shidao-bay-htr-pm-lessons-for-xuwei-unit-3/thumbnail_01.webp",
+    "thumbnailAlt": "A technician in a white protective suit and safety glasses holds up a black sphere with tongs to inspect it, with dozens of black spheres in a stainless steel tray in front and a thick metal pipe behind. A dark title plate on the left carries the header China HTGR scale-up · Xuwei Unit 3, the title From demo to HTR-PM600S, the line How far demo plant experience carries over, and the chips Construction permit 2 Nov 2026 (highlighted), HTR-PM600S 6 × 250 MWt/module (INET) and Demo 200 MWt per module (Mar 2025)",
+    "url": "posts/news/2026-12-29-shidao-bay-htr-pm-lessons-for-xuwei-unit-3.html",
+    "keywords": "HTGR HTR-PM HTR-PM600S Xuwei demonstration-plant commercial-reactor load-factor operation-factor industrial-steam fuel-handling-system safety-design-criteria NNSA INET Xe-100 nuclear"
+  },
+  {
+    "title": "Selling Nuclear Steam and Heat in Four Projects: Customers, Supply Order and Unconfirmed Sale Terms",
+    "date": "2026.12.29",
+    "displayDate": "2026.12.29",
+    "publishedAt": "2026-12-29T17:23:43Z",
+    "section": "news",
+    "category": "Non-power Uses",
+    "summary": "Comparing the public documents of four projects that would sell nuclear heat as industrial steam or district heat, Xuwei in China, Long Mott in the US, Calogena in France and Helen in Finland, much can be established about customers, the order for splitting steam and power, and backup heat plans. Long Mott plans to supply steam to Dow's SDO plant and send surplus power to the grid, while Xuwei and Calogena plan supply to a petrochemical base and the Pierrelatte heating network, with buyers not appearing in the sources reviewed. The documents reviewed did not show steam or heat sale prices, contract durations or price-indexation terms.",
+    "thumbnail": "assets/images/news/2026-12-29-nuclear-steam-heat-sales-four-projects-buyers-terms/thumbnail_01.webp",
+    "thumbnailAlt": "A dark title plate on the left carries the line Selling nuclear heat · China, US, France, Finland, the title Four projects selling nuclear heat, the line Demand sites mostly known; prices and terms not in sources reviewed, and the chips Xuwei: 32.5 million t a year planned (highlighted), SDO requires 99.99% availability and Calogena: 131 GWh a year planned. The photo on the right shows two workers in white hard hats walking along a grated inspection walkway with yellow railings beside a large silver insulated pipe, the worker on the left lowering a gloved hand towards the railing, with distillation towers and a cylindrical building with a domed roof behind",
+    "url": "posts/news/2026-12-29-nuclear-steam-heat-sales-four-projects-buyers-terms.html",
+    "keywords": "nuclear-heat industrial-steam district-heating cogeneration Xuwei Long Mott Calogena Helen Xe-100 CAL-30 HTGR SMR IAEA nuclear"
+  },
+  {
+    "title": "Construction Hold Points Compared: What China's Control Points, US ITAAC and Korea's Pre-Operational Inspections Hold Back",
+    "date": "2026.12.29",
+    "displayDate": "2026.12.29",
+    "publishedAt": "2026-12-29T17:23:43Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "According to IT Home, CNNC said pouring of the first concrete for the Xuwei Unit 2 nuclear island began on 27 December 2026, a step China's NNSA had designated as a control point. All 9 construction permits reviewed set a main pipe welding control point. The US lets a licensee proceed at its own risk with activities subject to ITAAC before the finding but bars operation until the Commission's finding (52.97(a)(2) excepted), and Korea bars use of a facility until it passes the stage inspection, with a provisional pass as the exception. The release date of the Unit 2 first-concrete control point is not in the sources reviewed.",
+    "thumbnail": "assets/images/news/2026-12-29-china-us-korea-regulatory-checks-during-reactor-construction/thumbnail_01.webp",
+    "thumbnailAlt": "Concrete pouring from a thick hose on a pump truck boom onto a wide, dense rebar foundation, with four workers in orange vests and hard hats holding the hose or spreading concrete with rakes, a tall excavation wall, tower cranes and a low sun behind. A dark title plate on the left carries the line Xuwei Unit 2 first concrete, the title Hold points: China, US, Korea, the line What a regulator's check holds back differs, and the chips Pour began 27 Dec 2026 and Main pipe weld point, 9 permits reviewed",
+    "url": "posts/news/2026-12-29-china-us-korea-regulatory-checks-during-reactor-construction.html",
+    "keywords": "hold-points control-points ITAAC pre-operational-inspection Xuwei Xudabao NNSA NRC ARCOP NSSC main-pipe-welding first-concrete nuclear-regulation nuclear"
+  },
+  {
     "title": "Draft NSSC Regulatory Guides in 177 Sections: Technical Proof for Alternative Methods, Compared With the US, Canada and France",
     "date": "2026.12.28",
     "displayDate": "2026.12.28",
