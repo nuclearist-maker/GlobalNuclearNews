@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "base_commit": "b1c1affa7e497ab0974561cc12aca1dc3c15e328",
+  "base_commit": "812e24a7a29ba8838e958f91c7b1aa4b2b60ac9d",
   "release_files": {
-    "assets/app.js": "e6b35d14dc2f1786cb6fa580f97efa967260d92984ccf530a5b788ad055a3dfe",
-    "assets/images/ko/news/2026-12-30-eagle-nuclear-noble-plains-all-stock-uranium-deal-closing-conditions/body_01.avif": "f7e105cd412b93f3cddefa5df6035aa3a30d66f2d4e41be9583dc2cce5c8eb88",
-    "assets/images/ko/news/2026-12-30-eagle-nuclear-noble-plains-all-stock-uranium-deal-closing-conditions/body_02.avif": "f11ea791cad6a9ad65854a637e2a0c08c8ec5eee5d4f46e974bbfdd948786133",
-    "assets/images/ko/news/2026-12-30-eagle-nuclear-noble-plains-all-stock-uranium-deal-closing-conditions/body_03.avif": "24853d8d69b9ccd5c9085b09249ebbf33bfcb953dcfe894148c2ac91a46c582f",
-    "assets/images/ko/news/2026-12-30-eagle-nuclear-noble-plains-all-stock-uranium-deal-closing-conditions/thumbnail_01.avif": "767180a3939790f4e519872283d2cc4db1389eae6f8031f6b4cff9b517d06ba7",
-    "assets/images/ko/news/2026-12-30-eagle-nuclear-noble-plains-all-stock-uranium-deal-closing-conditions/thumbnail_01.thumb.avif": "0f27021310f614f08b231da048e22a296bb2ddb1ff691b5b3f98ac6d2384f38c",
-    "assets/images/news/2026-12-30-eagle-nuclear-noble-plains-all-stock-uranium-deal-closing-conditions/body_01.webp": "22c5ab168b88ca3280469ec19314190b9669dc3a113f5794cf62c047d54a7d4c",
-    "assets/images/news/2026-12-30-eagle-nuclear-noble-plains-all-stock-uranium-deal-closing-conditions/body_02.webp": "6ef17cd63420a503db0268c15563b4ddab5fd1eec6c45a053a37180b3f0b187a",
-    "assets/images/news/2026-12-30-eagle-nuclear-noble-plains-all-stock-uranium-deal-closing-conditions/body_03.webp": "b4d470e8ddd5e9a69ef7b74482190728bac022dc15459a4739e32bb44d0eeff7",
-    "assets/images/news/2026-12-30-eagle-nuclear-noble-plains-all-stock-uranium-deal-closing-conditions/thumbnail_01.webp": "bcfaa3570a8209ba4aba2dc8ca192fefaa096cfa8c5176535830a2c3f26667f8",
-    "locales/ko/assets.json": "d15e0a9202c9c5c092f613bb9f9e353ed8c369b29c2a59e605964c40e551e4be",
-    "locales/ko/posts.json": "8b43f2a4a6b0432c79e806f2c6019e3f827d61c78914fc9f9acdc836666f8c4f",
-    "locales/ko/posts/news/2026-12-30-eagle-nuclear-noble-plains-all-stock-uranium-deal-closing-conditions.html": "53108b7cbc98a96bbdc5ecf88e8a261a5385196d4fb0a64b0e500dcc972d8d42",
-    "posts/news/2026-12-30-eagle-nuclear-noble-plains-all-stock-uranium-deal-closing-conditions.html": "0c6ba1b306c21f9a27e4f558fe3275c9a4bc7095702a83799b0848dcb16c3a59",
-    "qa/deployments/current.json": "6b53b399c80ad6669813c6ec3fcc52a1ee1f99e9c8479e7b87418370fe0ac16c"
+    "assets/app.js": "ec3a54a94d7f7ec82054572d3bb2c741dc9a00e16322c70d90557189355914af",
+    "assets/images/ko/news/2026-12-30-el-dabaa-desalination-nuclear-coupling-heat-electricity-ro/body_01.avif": "76b929248d13756e0cd545486d766fc3b8a7712ccc3bbcd403a51702f12f90ec",
+    "assets/images/ko/news/2026-12-30-el-dabaa-desalination-nuclear-coupling-heat-electricity-ro/body_02.avif": "65693ba5c0b41bbe14e65ef56743079af41f45a3f0fd57b60f1c559fbb55d7c4",
+    "assets/images/ko/news/2026-12-30-el-dabaa-desalination-nuclear-coupling-heat-electricity-ro/body_03.avif": "68d159f1cb552d3e51863d030cb48c1297b178db2f048c656cf95918f821c928",
+    "assets/images/ko/news/2026-12-30-el-dabaa-desalination-nuclear-coupling-heat-electricity-ro/thumbnail_01.avif": "ec0febd5e83f5ba024f32968c2dcb168458c2e2e0779252ef3674882a60c405e",
+    "assets/images/ko/news/2026-12-30-el-dabaa-desalination-nuclear-coupling-heat-electricity-ro/thumbnail_01.thumb.avif": "e3636b68ed070d6a7910c83eed9ad8b5f612f0ca3a94dbf701d70c5a5454ea1c",
+    "assets/images/news/2026-12-30-el-dabaa-desalination-nuclear-coupling-heat-electricity-ro/body_01.webp": "da1f8ace86ffa38c4fb8885e704511892eac19e6fc031702a761bc031b61e2e0",
+    "assets/images/news/2026-12-30-el-dabaa-desalination-nuclear-coupling-heat-electricity-ro/body_02.webp": "48000534c346aece286ed7685812430feda99c27b80e967fe9b59d7f9d92db9a",
+    "assets/images/news/2026-12-30-el-dabaa-desalination-nuclear-coupling-heat-electricity-ro/body_03.webp": "9c7316b6e4ae7b69c062969bcbb51951e9806c3747d4b357ff3e4f3ce8ac5cac",
+    "assets/images/news/2026-12-30-el-dabaa-desalination-nuclear-coupling-heat-electricity-ro/thumbnail_01.webp": "69c5b1d0a25047de8a7919c736732ed41b0131af086b96d0e55e82e471782a20",
+    "locales/ko/assets.json": "806dbccb11ec5448a3562ed2be4970d6c6be4cf49f373412dc148ecd39794a13",
+    "locales/ko/posts.json": "b4ac0df56762d32cf9580285d0f4a660da52f43a4a87153bd49aeae3986395b3",
+    "locales/ko/posts/news/2026-12-30-el-dabaa-desalination-nuclear-coupling-heat-electricity-ro.html": "fa2c03f75c150a46cf8d18f6beb8bdb7039adf11073fbf2eff7ad75ac8a7b769",
+    "posts/news/2026-12-30-el-dabaa-desalination-nuclear-coupling-heat-electricity-ro.html": "24010bf4a6e96d2c9dc930f4386f7bdd3efe88d8f22e5fe23d18af8249b04679",
+    "qa/deployments/current.json": "78f87f85871ab099d6b339925ba021f8b60d1951cddd86cfbbb2bef4ea953fac"
   },
   "verification": {
-    "local_publish_gate_sha256": "3bee897e4b3fcdc958e62b530d56f4cc8289a2ebee1ec697998bb65d5799da59",
-    "independent_review_sha256": "3d8f02062e1e603b84b821d0eabd4da33f8b95ccf3622e2ab435b382999a0d08",
-    "reviewed_release_sha256": "5377a88528260ff2771ac7909c40560cfa9877e2c9d2f860a1e04741e0e3a9c9"
+    "local_publish_gate_sha256": "bd3277efe58097af364039604981267140d8b477be00f1183f2144c27e6c60ca",
+    "independent_review_sha256": "3ecf10c3257ca61b9911a4762d41a0a393ca5de21165b0d094b88a257b30613b",
+    "reviewed_release_sha256": "26b36f7b096249a9cdbf878e96b60b69a590b9846346824a54ed02b7e15aef7e"
   }
 }

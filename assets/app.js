@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "El Dabaa Desalination MoU and Nuclear Coupling: Heat, Electricity and Preheat RO",
+    "date": "2026.12.30",
+    "displayDate": "2026.12.30",
+    "publishedAt": "2026-12-30T18:52:44Z",
+    "section": "news",
+    "category": "Non-power Uses",
+    "summary": "Rosatom Smart Utilities and Egypt's Nuclear Power Plants Authority (NPPA) signed a memorandum on 29 December 2026 to study a seawater desalination complex integrated with the El Dabaa nuclear plant, with the final configuration, capacity and implementation to be decided after studies and approvals. IAEA documents show that thermal processes connect to a reactor mainly through heat, contiguous reverse osmosis only through electricity, and preheat reverse osmosis through electricity and condenser cooling-water discharge, so the transients and isolation equipment assessed on the nuclear side differ by route. The NPPA study costs of 1.48 $/m³ for MSF and 0.65 $/m³ for RO were calculated for an assumed Egyptian site at 1997–1998 costs.",
+    "thumbnail": "assets/images/news/2026-12-30-el-dabaa-desalination-nuclear-coupling-heat-electricity-ro/thumbnail_01.webp",
+    "thumbnailAlt": "A dark title plate on the left carries the header El Dabaa desalination · coupling options, the title Three ways to couple desalination, the line Heat, power or preheat RO changes what the plant must assess, and the chips MoU signed 29 December 2026 (highlighted), Configuration and capacity set after studies and approvals, and MSF 1.48, RO 0.65 $/m³ at 1997–1998 costs. The photo on the right shows a technician in a white hard hat and safety glasses holding the pipe below a pressure gauge and a blue valve handwheel with gloved hands beside a metal rack of stacked white cylindrical pressure vessels, with the sea visible through the windows",
+    "url": "posts/news/2026-12-30-el-dabaa-desalination-nuclear-coupling-heat-electricity-ro.html",
+    "keywords": "nuclear-desalination seawater-desalination El Dabaa reverse-osmosis MSF MED isolation-heat-exchanger intermediate-loop BN-350 Kalpakkam NPPA Rosatom IAEA water-cost nuclear"
+  },
+  {
     "title": "Eagle Nuclear's All-Stock Deal for Noble Plains and the Conditions Left Before Closing",
     "date": "2026.12.30",
     "displayDate": "2026.12.30",
