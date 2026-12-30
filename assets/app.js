@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "Eagle Nuclear's All-Stock Deal for Noble Plains and the Conditions Left Before Closing",
+    "date": "2026.12.30",
+    "displayDate": "2026.12.30",
+    "publishedAt": "2026-12-30T15:22:15Z",
+    "section": "news",
+    "category": "Fuel Cycle",
+    "summary": "On 27 December 2026, Eagle Nuclear Energy signed an all-stock agreement to acquire 100% of the issued shares of Noble Plains Uranium. Each Noble Plains share will be exchanged for 0.0167 of an Eagle common share, and closing requires, among other conditions, approval by at least 66⅔% of the votes cast at a shareholder meeting, orders of the Supreme Court of British Columbia and stock exchange approvals, with an outside date of 23 June 2027. The deal adds ISR-amenable projects covering about 5,965 acres in Wyoming; the Duck Creek resource is a 100%-basis figure prepared by or on behalf of Noble Plains under the Canadian standard, and Eagle is not treating it as its current mineral resource. Noble Plains' 80% interest in Duck Creek depends on completing the remaining 2027 and 2028 payments and exercising its option.",
+    "thumbnail": "assets/images/news/2026-12-30-eagle-nuclear-noble-plains-all-stock-uranium-deal-closing-conditions/thumbnail_01.webp",
+    "thumbnailAlt": "Two workers in hard hats connect drill pipe to a truck-mounted drill rig on a prairie under a cloudy winter sky, with a stack of drill pipe at lower right. A plate on the left carries the title on the Noble Plains all-stock deal and the approvals ahead, with chips for the exchange ratio of 0.0167 and the outside date of 23 June 2027",
+    "url": "posts/news/2026-12-30-eagle-nuclear-noble-plains-all-stock-uranium-deal-closing-conditions.html",
+    "keywords": "Noble Plains Eagle Nuclear Uranium Acquisition All Stock Deal Plan Of Arrangement In Situ Recovery ISR Duck Creek Aurora Uranium NI43-101 S-K1300 Wyoming Uranium Uranium Resources Nuclear Energy"
+  },
+  {
     "title": "HTR-PM Operating Record and Xuwei Unit 3's HTR-PM600S: The Experience Feedback Public Sources Document",
     "date": "2026.12.29",
     "displayDate": "2026.12.29",
