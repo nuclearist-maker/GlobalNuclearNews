@@ -13813,5 +13813,35 @@
     "keywords": "El Dabaa 해수담수화 양해각서와 원전 연계 방식: 열·전기·예열 역삼투의 차이 nuclear-desalination seawater-desalination El Dabaa reverse-osmosis MSF MED isolation-heat-exchanger intermediate-loop BN-350 Kalpakkam NPPA Rosatom IAEA water-cost nuclear",
     "en_sha256": "24010bf4a6e96d2c9dc930f4386f7bdd3efe88d8f22e5fe23d18af8249b04679",
     "ko_sha256": "fa2c03f75c150a46cf8d18f6beb8bdb7039adf11073fbf2eff7ad75ac8a7b769"
+  },
+  {
+    "title": "AI 코딩 에이전트가 고친 안전해석 코드의 검증: 독립 검증·회귀시험과 도구 평가",
+    "date": "2026.12.30",
+    "displayDate": "2026.12.30",
+    "publishedAt": "2026-12-30T19:30:53Z",
+    "section": "news",
+    "category": "정책 및 규제",
+    "summary": "원자로 안의 냉각재 흐름이나 중성자 거동을 계산하는 안전해석 코드는 사고 해석과 인허가 판단에 쓰이는 계산 도구입니다. 한국원자력연구원(Korea Atomic Energy Research Institute, KAERI)은 2026년 12월 30일 온프레미스 방식의 AI 에이전트 포털 서비스를 시작했다고 발표하면서, 코딩 전문 에이전트가 이런 해석 프로그램의 코드 분석과 개발을…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-30-ai-agent-changed-nuclear-code-verification-rules/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "AI 코딩 에이전트가 고친 안전해석 코드의 검증: 독립 검증·회귀시험과 도구 평가 대표 이미지",
+    "url": "posts/news/2026-12-30-ai-agent-changed-nuclear-code-verification-rules.html",
+    "keywords": "AI 코딩 에이전트가 고친 안전해석 코드의 검증: 독립 검증·회귀시험과 도구 평가 AI-coding-agent safety-analysis-code software-QA independent-verification regression-testing configuration-management KAERI CUPID PRAGMA SSG-39 SSG-2 RG1.203 NQA-1 NRC nuclear",
+    "en_sha256": "359dde5ed7d1512f27ba8365b79e2fa2923c50dc15be9baa347e70d5de8d3768",
+    "ko_sha256": "9c189effdce6e071ed9e90fc31b095c49ca1b23487f370dd2b37ec4c42873d17"
+  },
+  {
+    "title": "Rosatom 부유식 원전 전력판매 모델의 책임 구조: 할마헤라섬 FPU-100의 사고 배상·사용후핵연료·해체 의무",
+    "date": "2026.12.30",
+    "displayDate": "2026.12.30",
+    "publishedAt": "2026-12-30T19:30:53Z",
+    "section": "news",
+    "category": "해양 원자력",
+    "summary": "러시아 국영 원자력공사 Rosatom이 인도네시아 할마헤라섬에 부유식 원전을 띄워 전기를 파는 사업이 인도네시아 규제기관의 예비 안전검토를 거쳤습니다. Rosatom은 2026년 12월 29일 발표에서 인도네시아 원자력규제청(Badan Pengawas Tenaga Nuklir, BAPETEN)으로부터 FPU-100 예비 안전검토의 자문 결론을 받았다고 밝히고, 현 단계에서 안전 원칙상…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2026-12-30-halmahera-floating-plant-liability-licence-holder-spent-fuel-decommissioning/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "Rosatom 부유식 원전 전력판매 모델의 책임 구조: 할마헤라섬 FPU-100의 사고 배상·사용후핵연료·해체 의무 대표 이미지",
+    "url": "posts/news/2026-12-30-halmahera-floating-plant-liability-licence-holder-spent-fuel-decommissioning.html",
+    "keywords": "Rosatom 부유식 원전 전력판매 모델의 책임 구조: 할마헤라섬 FPU-100의 사고 배상·사용후핵연료·해체 의무 floating-nuclear nuclear-liability channelling spent-fuel decommissioning operating-licence Rosatom FPU-100 RITM-200M BAPETEN Akademik Lomonosov IAEA Indonesia nuclear",
+    "en_sha256": "08d7644816dd65af6c512a30801ded1d8ddf115c354bb902bac93a88c746a666",
+    "ko_sha256": "4eebdc9dd7bd0d94966da0c60c587b2438442620efa74f0c7230bd4eee57e608"
   }
 ]
