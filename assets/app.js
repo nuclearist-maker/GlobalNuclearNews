@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "Reviews for a Floating Nuclear Barge in Korea: Reactor Licensing under the Nuclear Safety Act, Ship Safety Act Inspection if Classed as a Ship, and the Regulators' Planned Council",
+    "date": "2026.12.31",
+    "displayDate": "2026.12.31",
+    "publishedAt": "2026-12-31T23:15:47Z",
+    "section": "news",
+    "category": "Marine Nuclear",
+    "summary": "On 23 December 2026 the Korean Register said it had granted an Approval in Principle to the design of a floating nuclear power plant of about 120 MWe carrying two integral pressurised water reactors, and the same day Korea's Ministry of Oceans and Fisheries and Nuclear Safety and Security Commission signed a marine SMR regulatory cooperation agreement. If the barge is a ship under the Ship Safety Act and also falls within the scope of its Article 3, the Act and its Enforcement Rule deem a classed ship to have passed inspection only for 10 items of equipment such as the hull and mooring gear and for the load line, leaving item 16, nuclear installations, outside that range, and the reactor plant is reached both by the Minister's approval under the Nuclear Ship Standard and by the NSSC construction permit under the Nuclear Safety Act. The agencies plan a council with two subcommittees to divide their roles; the date of its first meeting is not in the cited sources.",
+    "thumbnail": "assets/images/news/2026-12-31-floating-nuclear-barge-korea-two-reviews-planned-regulatory-council/thumbnail_01.webp",
+    "thumbnailAlt": "A dark title plate on the left carries the header KR approval in principle · MOF-NSSC pact, the title Floating barge: ship and reactor checks, the line Reactor construction: Nuclear Safety Act permit; if within the Ship Safety Act, ship inspection too, and the chips About 120 MWe · two integral PWRs (highlighted), Council with two subcommittees planned and Nuclear installations outside class deeming. The photo on the right shows two large grey cylindrical structures standing on the deck of a dark barge moored with ropes at a misty shipyard quay, two people in white hard hats and high-visibility vests holding open a drawing, and an orange gantry crane behind",
+    "url": "posts/news/2026-12-31-floating-nuclear-barge-korea-two-reviews-planned-regulatory-council.html",
+    "keywords": "floating-nuclear marine-SMR Ship Safety Act Nuclear Safety Act Nuclear Ship Standard Approval In Principle class-survey Korean Register MOF NSSC USCG NRC Korea nuclear"
+  },
+  {
     "title": "Liability in Rosatom's Floating Power Sales Model: Accident Damages, Spent Fuel and Decommissioning for Halmahera's FPU-100",
     "date": "2026.12.30",
     "displayDate": "2026.12.30",

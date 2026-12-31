@@ -2,58 +2,46 @@
   "version": 1,
   "kind": "news-publication",
   "new_posts": [],
-  "base_commit": "2d183be65cc8cc5f00e2b73f7b1599263ddc81bc",
+  "base_commit": "ca97762cd49e72f8682d7b6674ff0d5fcba9330e",
   "new_news_paths": [
-    "posts/news/2026-12-30-ai-agent-changed-nuclear-code-verification-rules.html",
-    "posts/news/2026-12-30-halmahera-floating-plant-liability-licence-holder-spent-fuel-decommissioning.html"
+    "posts/news/2026-12-31-floating-nuclear-barge-korea-two-reviews-planned-regulatory-council.html"
   ],
   "changed_features": [
     {
       "path": "assets/app.js",
       "feature": "English news list entries",
-      "reason": "Add the 2 new English news post(s) to the news list."
+      "reason": "Add the 1 new English news post(s) to the news list."
     },
     {
       "path": "locales/ko/assets.json",
       "feature": "Korean image asset hashes",
-      "reason": "Register the images of the 2 new Korean news post(s)."
+      "reason": "Register the images of the 1 new Korean news post(s)."
     },
     {
       "path": "locales/ko/posts.json",
       "feature": "Korean news list entries",
-      "reason": "Add the Korean counterparts of the 2 new news post(s)."
+      "reason": "Add the Korean counterparts of the 1 new news post(s)."
     }
   ],
   "release_files": {
-    "assets/app.js": "5b6d8e452a42cc624bb5e698d78f577f966eb1a7b48b23aca1a64dfebc8b5db2",
-    "assets/images/ko/news/2026-12-30-ai-agent-changed-nuclear-code-verification-rules/body_01.avif": "fdfc6d3791f244f625da2c5ed48b80086957b5312d56c264dc4751631bdbcd63",
-    "assets/images/ko/news/2026-12-30-ai-agent-changed-nuclear-code-verification-rules/body_02.avif": "30010d5340fcc157fbedf384a920cabf71df538a43f8b9f11e79c0b72e8feb6f",
-    "assets/images/ko/news/2026-12-30-ai-agent-changed-nuclear-code-verification-rules/body_03.avif": "af57b6074759f939604afac9a5924752cfa07c00597c0a3cb862862bf2ab1c52",
-    "assets/images/ko/news/2026-12-30-ai-agent-changed-nuclear-code-verification-rules/thumbnail_01.avif": "5b3501099ccf3c697c67839bd1c63479b36ab24a056498744546805850e443ad",
-    "assets/images/ko/news/2026-12-30-ai-agent-changed-nuclear-code-verification-rules/thumbnail_01.thumb.avif": "6666d73c0362eeb0cb3c4b4b5050d6fe7eac273533bbcb1af5826218ba84f62d",
-    "assets/images/ko/news/2026-12-30-halmahera-floating-plant-liability-licence-holder-spent-fuel-decommissioning/body_01.avif": "20d9752b9325d370048eb09a3bd6b7bc7762e39dbb7763d0c05d605e2fcd451d",
-    "assets/images/ko/news/2026-12-30-halmahera-floating-plant-liability-licence-holder-spent-fuel-decommissioning/body_02.avif": "b9f8eb7689d74c4e46f1f77e9e10c9ffa244a91a0ead07274eb0fe5502c9ae2d",
-    "assets/images/ko/news/2026-12-30-halmahera-floating-plant-liability-licence-holder-spent-fuel-decommissioning/body_03.avif": "329e8604f5738f3da2004b1e884d0fd7e98637af77a1c3673d568e8fb9948532",
-    "assets/images/ko/news/2026-12-30-halmahera-floating-plant-liability-licence-holder-spent-fuel-decommissioning/thumbnail_01.avif": "5edf48fd877776112a83c174eae23ad2c558e0460a8c376a8a882c526e79206b",
-    "assets/images/ko/news/2026-12-30-halmahera-floating-plant-liability-licence-holder-spent-fuel-decommissioning/thumbnail_01.thumb.avif": "6b81166d0d60df10b1ca6554ee044c58f3e9986667c6c89010dd200773838f6b",
-    "assets/images/news/2026-12-30-ai-agent-changed-nuclear-code-verification-rules/body_01.webp": "7fbc5e472289096ad7d56d3078bd057f12a1c7fd9eb9d5cfb7e4d8f44dded64a",
-    "assets/images/news/2026-12-30-ai-agent-changed-nuclear-code-verification-rules/body_02.webp": "0d1abd7a46ba88d90b88a33131bad7d84afd7ed15f7e2450c82a4459c322f0ad",
-    "assets/images/news/2026-12-30-ai-agent-changed-nuclear-code-verification-rules/body_03.webp": "1b520d8b9f59e4f82489748304243af2032210bf7e1e5c758f3df1d99c0b9576",
-    "assets/images/news/2026-12-30-ai-agent-changed-nuclear-code-verification-rules/thumbnail_01.webp": "11ae2db1506ba5cbca036d461e4b1474618cfa377bfda1b68b8edfa56f3cc6f9",
-    "assets/images/news/2026-12-30-halmahera-floating-plant-liability-licence-holder-spent-fuel-decommissioning/body_01.webp": "6e26538d6eec0ba9aaf192fd9309925c78dd129e1e65d063f694a630199dc6a9",
-    "assets/images/news/2026-12-30-halmahera-floating-plant-liability-licence-holder-spent-fuel-decommissioning/body_02.webp": "11a3c8b656240b4336266f3127dd8cba1086a728c5240e3a2e66ef4e6b9519a5",
-    "assets/images/news/2026-12-30-halmahera-floating-plant-liability-licence-holder-spent-fuel-decommissioning/body_03.webp": "95dd5b350d49909f696168390ce0d539e0bf9f82ac0290267ea32864025bf2dd",
-    "assets/images/news/2026-12-30-halmahera-floating-plant-liability-licence-holder-spent-fuel-decommissioning/thumbnail_01.webp": "1bdade70a8f1583c7402481f19df12b7edb910ae3ad6428fdf8f051063d8723d",
-    "locales/ko/assets.json": "1bf0d65cee823ef8cb7b3d78ad7cf6a055efd6fd32e249f483bfc9f3272c60d5",
-    "locales/ko/posts.json": "a1fef4d14e521c1a7c9fc9481197ff8652100576322c01d8c25a5507f7cc3312",
-    "locales/ko/posts/news/2026-12-30-ai-agent-changed-nuclear-code-verification-rules.html": "9c189effdce6e071ed9e90fc31b095c49ca1b23487f370dd2b37ec4c42873d17",
-    "locales/ko/posts/news/2026-12-30-halmahera-floating-plant-liability-licence-holder-spent-fuel-decommissioning.html": "4eebdc9dd7bd0d94966da0c60c587b2438442620efa74f0c7230bd4eee57e608",
-    "posts/news/2026-12-30-ai-agent-changed-nuclear-code-verification-rules.html": "359dde5ed7d1512f27ba8365b79e2fa2923c50dc15be9baa347e70d5de8d3768",
-    "posts/news/2026-12-30-halmahera-floating-plant-liability-licence-holder-spent-fuel-decommissioning.html": "08d7644816dd65af6c512a30801ded1d8ddf115c354bb902bac93a88c746a666"
+    "assets/app.js": "e37e67a2bfa042d030f444aa9e034b397b8e213eb2d1f9cf4e6dbee940afe5f0",
+    "assets/images/ko/news/2026-12-31-floating-nuclear-barge-korea-two-reviews-planned-regulatory-council/body_01.avif": "5c7a6ba7d096b3ae6f7efa20f70801561a3a64c9e8bf73eb159b91fa8a83b257",
+    "assets/images/ko/news/2026-12-31-floating-nuclear-barge-korea-two-reviews-planned-regulatory-council/body_02.avif": "c9208da424c9660199fc6bd903be7c757a920d780d050b89dac1a4f99eef4361",
+    "assets/images/ko/news/2026-12-31-floating-nuclear-barge-korea-two-reviews-planned-regulatory-council/body_03.avif": "615aa17959613af5b875092f3a903b44deec6b65b3535a7f70198527cd8a9bf7",
+    "assets/images/ko/news/2026-12-31-floating-nuclear-barge-korea-two-reviews-planned-regulatory-council/thumbnail_01.avif": "a0edd96bc1e5b95fbac12804dffd92631bfe0445929783553f953687fb3ebf61",
+    "assets/images/ko/news/2026-12-31-floating-nuclear-barge-korea-two-reviews-planned-regulatory-council/thumbnail_01.thumb.avif": "21b67370189fd9a90251fc77e755db29d8b34cf975146959da9ecad574397a98",
+    "assets/images/news/2026-12-31-floating-nuclear-barge-korea-two-reviews-planned-regulatory-council/body_01.webp": "3b7e7df684280f93e3b86fc23e531976a62cea97c19ff37a1a5a5d152790f1e7",
+    "assets/images/news/2026-12-31-floating-nuclear-barge-korea-two-reviews-planned-regulatory-council/body_02.webp": "38c7c2613f349fa60eda448f76fd33569b48f4a7b09e6179e3c7806dd983f450",
+    "assets/images/news/2026-12-31-floating-nuclear-barge-korea-two-reviews-planned-regulatory-council/body_03.webp": "fabfc1d3a471c468b10c3a0315edf6d9fde727532365d79bc80b0ed95d834c59",
+    "assets/images/news/2026-12-31-floating-nuclear-barge-korea-two-reviews-planned-regulatory-council/thumbnail_01.webp": "d8bee2a5a30d1ebab1b264724161c97a0c8c646737015f2e57ba82010950b3f6",
+    "locales/ko/assets.json": "29f2cbb9a4b52edf34feccd023efc4b994e46e6a1d2edce172e12874928c8e6c",
+    "locales/ko/posts.json": "afda486c69c353ac01881368162ce0baaa391b170596fc435b1de6883b6ca5f4",
+    "locales/ko/posts/news/2026-12-31-floating-nuclear-barge-korea-two-reviews-planned-regulatory-council.html": "bba2c2bdb382e4b3a6c4d21a60f626fc485fbd3b383c56a070699df24fdf163c",
+    "posts/news/2026-12-31-floating-nuclear-barge-korea-two-reviews-planned-regulatory-council.html": "ed0ea8c7dc2c7fa7f81957f5e886778db0d2e3ab78c6542e52ee5b372c6ea362"
   },
   "verification": {
-    "local_publish_gate_sha256": "adb0e2b67631c42d1d016f357fc5bb1c419cd4fcab5251152a96ac063714e88a",
-    "content_review_sha256": "693071144fdd589fa3f0daf4ca8ff986f8e4861f668fe152f5feb62dfbf00ff7",
+    "local_publish_gate_sha256": "db154780afbb357a9d502cede6116d7b7c33c777071cc529d23c1e9aa3d9bb58",
+    "content_review_sha256": "a83c530bfe00af3d027fe48076d16d34f1d61d177729eefc34b8efe9208e4358",
     "review_status": "PASS"
   }
 }
