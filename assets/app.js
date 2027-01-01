@@ -13,6 +13,19 @@ const posts = [
     "keywords": "nuclear-powered-submarine agreement-for-cooperation military-purpose-agreement section-91c section-123 AUKUS Mutual-Defense-Agreement special-nuclear-material INFCIRC153 IAEA-safeguards Article14-arrangement US-Congress US-ROK nuclear"
   },
   {
+    "title": "Desalination Methods, the World's Large Plants, the Nuclear-Coupled Record and Projects by Stage",
+    "date": "2027.01.01",
+    "displayDate": "2027.01.01",
+    "publishedAt": "2027-01-01T22:08:14Z",
+    "section": "news",
+    "category": "Non-power Uses",
+    "summary": "Thermal desalination, which boils seawater, draws mainly on steam heat, while reverse osmosis (RO) normally uses only electricity. All four large plants for which the developer has announced a commercial operation or opening date from 2021 onwards use RO, and nuclear-coupled desalination had more than 175 reactor-years of operation by a 2007 IAEA count, but even the largest case, Aktau, was about 80,000 m³/day, making Rabigh 3 (600,000 m³/day) about 7.5 times larger. The El Dabaa desalination complex is at the memorandum stage (signing reported in a release dated 29 December 2026 and posted on 30 December), with its configuration and capacity to be decided after the necessary studies and approvals.",
+    "thumbnail": "assets/images/news/2027-01-01-seawater-desalination-methods-plants-nuclear-coupling-stages/thumbnail_01.webp",
+    "thumbnailAlt": "A dark title plate on the left carries the header Desalination · methods and nuclear, the title The method sets the reactor's role, the line Thermal plants use steam heat; RO normally electricity, and the chips 175+ reactor-years (2007 count) (highlighted), Aktau: about 80,000 m³/day and El Dabaa memorandum signed. The photo on the right shows a long grey cylindrical evaporator shell under thick silver insulated piping in early morning light, and a technician in a white hard hat, safety glasses and dark coveralls holding a torch in a gloved hand and peering into a round inspection window on the evaporator",
+    "url": "posts/news/2027-01-01-seawater-desalination-methods-plants-nuclear-coupling-stages.html",
+    "keywords": "seawater-desalination nuclear-desalination reverse-osmosis MSF MED BN-350 Kalpakkam KANUPP Diablo-Canyon El-Dabaa SMART Ras-Al-Khair IAEA nuclear"
+  },
+  {
     "title": "Submarine Fuel Below 20% Enrichment: Core Life Trade-offs and Fuel Fabrication Routes",
     "date": "2027.01.01",
     "displayDate": "2027.01.01",

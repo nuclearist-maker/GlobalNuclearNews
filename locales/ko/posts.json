@@ -13903,5 +13903,20 @@
     "keywords": "잠수함 연료를 20% 미만 저농축으로 바꿀 때의 노심 수명과 연료 제조 공정 submarine-fuel LEU HEU core-life naval-propulsion refuelling Caramel-fuel plate-fuel U3Si2 Naval-Reactors NTI KAERI HANARO fuel-fabrication nuclear",
     "en_sha256": "f5515ae1e088e19d951dea5c0ab9d4c963f56fe77ab216fc6091443fb09e1aa5",
     "ko_sha256": "bbfb532e405a9ddbe2f80c35fa0f58916f52b7e06598be0f9db34236e2f6cc5f"
+  },
+  {
+    "title": "해수담수화 방식과 세계 대형 설비, 원전 연계 운전 실적과 논의 중인 사업의 단계",
+    "date": "2027.01.01",
+    "displayDate": "2027.01.01",
+    "publishedAt": "2027-01-01T22:08:14Z",
+    "section": "news",
+    "category": "발전 외 이용",
+    "summary": "바닷물을 민물로 바꾸는 방식은 크게 두 갈래이고, 어느 쪽을 고르느냐에 따라 원전이 담수 설비에 주는 것이 증기의 열인지 전기인지가 달라집니다. 2026년 12월 29일자 보도자료(12월 30일 게시)로 이집트 El Dabaa 원전에 대규모 해수담수화 단지를 붙이는 방안을 검토하는 양해각서의 서명 사실이 알려지면서, 지금 대형 설비가 어떤 방식을 쓰고 원전 연계 담수가 어느 규모까지…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2027-01-01-seawater-desalination-methods-plants-nuclear-coupling-stages/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "해수담수화 방식과 세계 대형 설비, 원전 연계 운전 실적과 논의 중인 사업의 단계 대표 이미지",
+    "url": "posts/news/2027-01-01-seawater-desalination-methods-plants-nuclear-coupling-stages.html",
+    "keywords": "해수담수화 방식과 세계 대형 설비, 원전 연계 운전 실적과 논의 중인 사업의 단계 seawater-desalination nuclear-desalination reverse-osmosis MSF MED BN-350 Kalpakkam KANUPP Diablo-Canyon El-Dabaa SMART Ras-Al-Khair IAEA nuclear",
+    "en_sha256": "6489ef9b47636816af532cad47943f9f6a138c7e3c4f3041f9f1478f3b59bab6",
+    "ko_sha256": "02faf46705cf16ed0827b75ebc2b0a5f014159ac99ee474c2b1a0b923f9f6970"
   }
 ]

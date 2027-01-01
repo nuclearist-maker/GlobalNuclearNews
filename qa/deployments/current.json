@@ -2,9 +2,9 @@
   "version": 1,
   "kind": "news-publication",
   "new_posts": [],
-  "base_commit": "c0e37a9c9c3a501b7cd0f6df2e05bc3d7c7e6d96",
+  "base_commit": "18b08d2cd506e22048b3fa58934e678bc46e06ba",
   "new_news_paths": [
-    "posts/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication.html"
+    "posts/news/2027-01-01-seawater-desalination-methods-plants-nuclear-coupling-stages.html"
   ],
   "changed_features": [
     {
@@ -24,24 +24,24 @@
     }
   ],
   "release_files": {
-    "assets/app.js": "9e6e97f84e130347bc0e7d70642ff354e77a33c45d8e83c4943d57dd5a61a488",
-    "assets/images/ko/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/body_01.avif": "9ff713809d5a869a3d85834e00a66b407a4f3ac698de9db838f8d5b1c1040485",
-    "assets/images/ko/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/body_02.avif": "46452c9c52a81a75c42f5e39899781ca7aaea0eb05e84a0d245fb32a0563c801",
-    "assets/images/ko/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/body_03.avif": "be3e1dab9b50106a4535ba8a83b6cd168a479f804f807437e40c9a10b7dcc61c",
-    "assets/images/ko/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/thumbnail_01.avif": "d1fddcd3ad0889a1cfdb28e044dd63253db34bec3b4d42fba81d1d1313f94bb2",
-    "assets/images/ko/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/thumbnail_01.thumb.avif": "ee00e0e413972ce8f6f1c6cf67d74b656514418f339d8f186c301241251d84c9",
-    "assets/images/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/body_01.webp": "48741de586d307fc74b775f760931335c96e566070590012f23d45fffa03875a",
-    "assets/images/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/body_02.webp": "3b6a1ba716fac76d16e12e0e6797ea55050247c390c9b1550df53e8d4779116a",
-    "assets/images/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/body_03.webp": "9245f75c88cb9fe300889ede2730a4149537b236dccf6ca7e7d0a64ae849dd9c",
-    "assets/images/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/thumbnail_01.webp": "52d12666a96e4767d17ca53c219de8e3f99135400321d065bfbf85118dce96b3",
-    "locales/ko/assets.json": "65502cb60fb8a595e88ee988da94afcb953657976b2c6cafa89df6b43593c731",
-    "locales/ko/posts.json": "5e59a47aa7e8e43162c4e26cad16a21094606f438283e73f9a9d064d0e6c04c8",
-    "locales/ko/posts/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication.html": "bbfb532e405a9ddbe2f80c35fa0f58916f52b7e06598be0f9db34236e2f6cc5f",
-    "posts/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication.html": "f5515ae1e088e19d951dea5c0ab9d4c963f56fe77ab216fc6091443fb09e1aa5"
+    "assets/app.js": "d9e6813c967a9f2afe98818b12c9bf974e108f4fece08b70cd73645f3300a1f0",
+    "assets/images/ko/news/2027-01-01-seawater-desalination-methods-plants-nuclear-coupling-stages/body_01.avif": "588df8d758277a5302aa225acb689381329259c0e617b57c0bbcd4814ce05290",
+    "assets/images/ko/news/2027-01-01-seawater-desalination-methods-plants-nuclear-coupling-stages/body_02.avif": "d2df9657be72f1164bbde4ca6240aba842639257ddbe75cae8963a2890db0f5b",
+    "assets/images/ko/news/2027-01-01-seawater-desalination-methods-plants-nuclear-coupling-stages/body_03.avif": "5dfa22dad345e25bd2cb5bafe7ba20d554d084cac6e5449129090505e12eae11",
+    "assets/images/ko/news/2027-01-01-seawater-desalination-methods-plants-nuclear-coupling-stages/thumbnail_01.avif": "8d8fe916356ae203fbb92cebef1bcffe36117ed4840c239dd3e0379ab78dfb8f",
+    "assets/images/ko/news/2027-01-01-seawater-desalination-methods-plants-nuclear-coupling-stages/thumbnail_01.thumb.avif": "21033c8c5dc1e3ffc4843123d7d5054be232778c8274fa481537dee43b338f48",
+    "assets/images/news/2027-01-01-seawater-desalination-methods-plants-nuclear-coupling-stages/body_01.webp": "0ae09a09c7e143e6572ce50901b331a1217b320bd953f19b10526e88bcd1c772",
+    "assets/images/news/2027-01-01-seawater-desalination-methods-plants-nuclear-coupling-stages/body_02.webp": "fe23bb3b4ccf883a5f6b64fa12acf0c5919158c627d247e2f223b29dee72ecdb",
+    "assets/images/news/2027-01-01-seawater-desalination-methods-plants-nuclear-coupling-stages/body_03.webp": "264f14dc56ef7f5c09385d7c59910bcd41660cae27e172146cf502b0ddc24ebe",
+    "assets/images/news/2027-01-01-seawater-desalination-methods-plants-nuclear-coupling-stages/thumbnail_01.webp": "48c64571cb8407098b302d1e3bef3573542226299a07525ca5de06c068b4a44c",
+    "locales/ko/assets.json": "f18c634b78af0844d5e837ac1c77856de463e8d29770aa70eb3c3d53f9514cd6",
+    "locales/ko/posts.json": "06bd6e17249e311ca5b142d1d43889cb803f7a8be487d4a8ffd2b8e56dfdca23",
+    "locales/ko/posts/news/2027-01-01-seawater-desalination-methods-plants-nuclear-coupling-stages.html": "02faf46705cf16ed0827b75ebc2b0a5f014159ac99ee474c2b1a0b923f9f6970",
+    "posts/news/2027-01-01-seawater-desalination-methods-plants-nuclear-coupling-stages.html": "6489ef9b47636816af532cad47943f9f6a138c7e3c4f3041f9f1478f3b59bab6"
   },
   "verification": {
-    "local_publish_gate_sha256": "2b91a8d2ca0b25a3965be50b6853e32f8db801d16fb60fb309ef664d4d87e7da",
-    "content_review_sha256": "1cdc7f2701a5f297df45d4ad80253d99fbc242f2987d1d62e16b433697cc829a",
+    "local_publish_gate_sha256": "62e9a592d6132d6714a13340342002935ead0a45a620aefb29b857a726348713",
+    "content_review_sha256": "310778176118bbad50d3f3a039b04f7e60fef9428dab873962a6efaf2cf662a2",
     "review_status": "PASS"
   }
 }
