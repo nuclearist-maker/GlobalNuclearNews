@@ -13,6 +13,19 @@ const posts = [
     "keywords": "nuclear-powered-submarine agreement-for-cooperation military-purpose-agreement section-91c section-123 AUKUS Mutual-Defense-Agreement special-nuclear-material INFCIRC153 IAEA-safeguards Article14-arrangement US-Congress US-ROK nuclear"
   },
   {
+    "title": "Submarine Fuel Below 20% Enrichment: Core Life Trade-offs and Fuel Fabrication Routes",
+    "date": "2027.01.01",
+    "displayDate": "2027.01.01",
+    "publishedAt": "2027-01-01T21:02:14Z",
+    "section": "news",
+    "category": "Marine Nuclear",
+    "summary": "A table in a 1995 U.S. report shows that holding the same U-235 as 1 cc of 93% HEU takes 4.7 cc of 20% uranium, and under the 20% assumption a 33-year submarine core shrinks to about 7.5 years or the reactor grows about 3 times larger. An NTI paper and a journal article say France limited core growth in the Rubis class with an integrated design and Caramel plate fuel and runs LEU naval reactors that refuel every 7 to 10 years. The starting material and fabrication process depend on the fuel form, and the Joint Fact Sheet released on 13 November 2025 after the 29 October summit does not state the fuel form, enrichment or place of manufacture.",
+    "thumbnail": "assets/images/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/thumbnail_01.webp",
+    "thumbnailAlt": "A dark title plate on the left carries the header Submarine reactor fuel · public sources, the title Sub-20% fuel: core life and fabrication, the line 4.7 times the volume for equal U-235; the fuel form sets the process, and the chips 20% assumption: 33 years to about 7.5 (highlighted), France refuels every 7 to 10 years and Fuel form and enrichment not in fact sheet. The photo on the right shows a person in safety glasses and a white lab coat with both black-gloved hands through the glove ports of a stainless steel glovebox, touching the edge of a thin metal plate on the bench and looking down at it, with a box-shaped bundle of thin upright plates and a lamp behind",
+    "url": "posts/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication.html",
+    "keywords": "submarine-fuel LEU HEU core-life naval-propulsion refuelling Caramel-fuel plate-fuel U3Si2 Naval-Reactors NTI KAERI HANARO fuel-fabrication nuclear"
+  },
+  {
     "title": "Building Nuclear Components Before an Owner Exists: NRC's Advance Notice on ASME Code Case N-883-2 and the Draft Acceptance Process",
     "date": "2027.01.01",
     "displayDate": "2027.01.01",

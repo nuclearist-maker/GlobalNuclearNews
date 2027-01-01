@@ -13888,5 +13888,20 @@
     "keywords": "잠수함 추진 연료 이전의 미국 법적 틀: 원자력법 제91조 c항 협정, 미·영 상호방위협정과 AUKUS 선례, INFCIRC/153 14항 nuclear-powered-submarine agreement-for-cooperation military-purpose-agreement section-91c section-123 AUKUS Mutual-Defense-Agreement special-nuclear-material INFCIRC153 IAEA-safeguards Article14-arrangement US-Congress US-ROK nuclear",
     "en_sha256": "c32d320d859881380d23fa1f47607839e7a144e0eb736d2d788fa47638826080",
     "ko_sha256": "25faa1458edf649510721bc347492722af978adad37ba64e873c730916af1e0b"
+  },
+  {
+    "title": "잠수함 연료를 20% 미만 저농축으로 바꿀 때의 노심 수명과 연료 제조 공정",
+    "date": "2027.01.01",
+    "displayDate": "2027.01.01",
+    "publishedAt": "2027-01-01T21:02:14Z",
+    "section": "news",
+    "category": "해양 원자력",
+    "summary": "미국은 2025년 10월 29일 한미 정상회담 뒤 11월 13일 발표한 공동설명자료(Joint Fact Sheet)에서 한국의 핵추진 공격잠수함 건조를 승인하고, 연료 조달 방안을 포함한 사업 요건을 한국과 긴밀히 추진하겠다고 밝혔습니다. 잠수함 원자로에 어떤 연료를 넣느냐는 잠수함이 몇 년마다 정비창에 들어가야 하는지, 원자로와 선체를 얼마나 크게 만들어야 하는지, 국내에 어떤 연료…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "잠수함 연료를 20% 미만 저농축으로 바꿀 때의 노심 수명과 연료 제조 공정 대표 이미지",
+    "url": "posts/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication.html",
+    "keywords": "잠수함 연료를 20% 미만 저농축으로 바꿀 때의 노심 수명과 연료 제조 공정 submarine-fuel LEU HEU core-life naval-propulsion refuelling Caramel-fuel plate-fuel U3Si2 Naval-Reactors NTI KAERI HANARO fuel-fabrication nuclear",
+    "en_sha256": "f5515ae1e088e19d951dea5c0ab9d4c963f56fe77ab216fc6091443fb09e1aa5",
+    "ko_sha256": "bbfb532e405a9ddbe2f80c35fa0f58916f52b7e06598be0f9db34236e2f6cc5f"
   }
 ]

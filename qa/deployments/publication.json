@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "base_commit": "a3ba24ca4c70c535f30085d49048fe5bbd6b9eff",
+  "base_commit": "c0e37a9c9c3a501b7cd0f6df2e05bc3d7c7e6d96",
   "release_files": {
-    "assets/app.js": "45f28e3c9c6f56a307245a5afa9e65ffd6bcaec90f96bb76f1a5914859e2aa16",
-    "assets/images/ko/news/2027-01-01-submarine-fuel-transfer-section-91c-aukus-iaea-article-14/body_01.avif": "c32ca71813f21e70073bb6daacf3f309cea10bf8bee19a8af66b008906074897",
-    "assets/images/ko/news/2027-01-01-submarine-fuel-transfer-section-91c-aukus-iaea-article-14/body_02.avif": "932c570708386802e2c5ca5a16ec908b35a2ba32bca5ae7da45d6e11705b3088",
-    "assets/images/ko/news/2027-01-01-submarine-fuel-transfer-section-91c-aukus-iaea-article-14/body_03.avif": "8b7e24a5fa9ed52d30882a9dc25b7367efeedaefef690bcbbe318ccf97f93b98",
-    "assets/images/ko/news/2027-01-01-submarine-fuel-transfer-section-91c-aukus-iaea-article-14/thumbnail_01.avif": "fb133231800e4eb379ff81c6143dc42d81442a1596ef8ef8a0a702c6072a5079",
-    "assets/images/ko/news/2027-01-01-submarine-fuel-transfer-section-91c-aukus-iaea-article-14/thumbnail_01.thumb.avif": "f2b8b72abab67b3e56b210f8ebef83aa0a43aef7c92cf19fa005259d696116bc",
-    "assets/images/news/2027-01-01-submarine-fuel-transfer-section-91c-aukus-iaea-article-14/body_01.webp": "b91a7b003d5da3ad4e901c497eaf1c931dfe3fce64d72e7c4cda518a7b62d20c",
-    "assets/images/news/2027-01-01-submarine-fuel-transfer-section-91c-aukus-iaea-article-14/body_02.webp": "c355aebb85e0c675f91ce813c0b41f82b171f15973e8b517ddad4ed9b2def0a8",
-    "assets/images/news/2027-01-01-submarine-fuel-transfer-section-91c-aukus-iaea-article-14/body_03.webp": "6949c9faa440287b5f314412a705ba218bb06c0f675173d04d47e61074dc2528",
-    "assets/images/news/2027-01-01-submarine-fuel-transfer-section-91c-aukus-iaea-article-14/thumbnail_01.webp": "19b16e650b13ba2124f2ac081f844d00f3b196b995fb0f97c43209edf9102f68",
-    "locales/ko/assets.json": "473aefa9b68867f4db4141ef9cee723a31906166dc8e6070df4799ffe89d25ab",
-    "locales/ko/posts.json": "05f1d8b6333b7cff953105378173a9a05eaaafa31729fa6847eab9b740a59d62",
-    "locales/ko/posts/news/2027-01-01-submarine-fuel-transfer-section-91c-aukus-iaea-article-14.html": "25faa1458edf649510721bc347492722af978adad37ba64e873c730916af1e0b",
-    "posts/news/2027-01-01-submarine-fuel-transfer-section-91c-aukus-iaea-article-14.html": "c32d320d859881380d23fa1f47607839e7a144e0eb736d2d788fa47638826080",
-    "qa/deployments/current.json": "7f03ebce03aa36bf1f17d1a8d77a0b301316052d1c78986c0f17f16d2a0b83c4"
+    "assets/app.js": "9e6e97f84e130347bc0e7d70642ff354e77a33c45d8e83c4943d57dd5a61a488",
+    "assets/images/ko/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/body_01.avif": "9ff713809d5a869a3d85834e00a66b407a4f3ac698de9db838f8d5b1c1040485",
+    "assets/images/ko/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/body_02.avif": "46452c9c52a81a75c42f5e39899781ca7aaea0eb05e84a0d245fb32a0563c801",
+    "assets/images/ko/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/body_03.avif": "be3e1dab9b50106a4535ba8a83b6cd168a479f804f807437e40c9a10b7dcc61c",
+    "assets/images/ko/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/thumbnail_01.avif": "d1fddcd3ad0889a1cfdb28e044dd63253db34bec3b4d42fba81d1d1313f94bb2",
+    "assets/images/ko/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/thumbnail_01.thumb.avif": "ee00e0e413972ce8f6f1c6cf67d74b656514418f339d8f186c301241251d84c9",
+    "assets/images/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/body_01.webp": "48741de586d307fc74b775f760931335c96e566070590012f23d45fffa03875a",
+    "assets/images/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/body_02.webp": "3b6a1ba716fac76d16e12e0e6797ea55050247c390c9b1550df53e8d4779116a",
+    "assets/images/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/body_03.webp": "9245f75c88cb9fe300889ede2730a4149537b236dccf6ca7e7d0a64ae849dd9c",
+    "assets/images/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication/thumbnail_01.webp": "52d12666a96e4767d17ca53c219de8e3f99135400321d065bfbf85118dce96b3",
+    "locales/ko/assets.json": "65502cb60fb8a595e88ee988da94afcb953657976b2c6cafa89df6b43593c731",
+    "locales/ko/posts.json": "5e59a47aa7e8e43162c4e26cad16a21094606f438283e73f9a9d064d0e6c04c8",
+    "locales/ko/posts/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication.html": "bbfb532e405a9ddbe2f80c35fa0f58916f52b7e06598be0f9db34236e2f6cc5f",
+    "posts/news/2027-01-01-low-enriched-submarine-reactor-fuel-core-life-fabrication.html": "f5515ae1e088e19d951dea5c0ab9d4c963f56fe77ab216fc6091443fb09e1aa5",
+    "qa/deployments/current.json": "23c8747c151b1516a7123ee67b11dc4dc98c6d37acca24883fb9b977b21ecd71"
   },
   "verification": {
-    "local_publish_gate_sha256": "06a3817f94e331866b98692b56d3f090d14e8ff469ce98616bc7b76b76b614ab",
-    "independent_review_sha256": "e2b0ae58b59e53682dba712948af649bf3ba3c745c5c1c2f7973ab30bb65a459",
-    "reviewed_release_sha256": "fda8e318339dc31cd9ac40b2764d4b14830f04fb53d0593a37d12f3a8187deed"
+    "local_publish_gate_sha256": "bbf8a8bf98408873a8e1fa59fa656804457611baac59645186df4a5993d9747e",
+    "independent_review_sha256": "4077b2f5bac100b18044a37566e7c9813b7df14acf20748a16a001c9a13a5f6e",
+    "reviewed_release_sha256": "efc0eca5141d55891315e3f8d96590ce8bcf33f976c6fccd2465ebd12508560b"
   }
 }
