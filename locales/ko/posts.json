@@ -13858,5 +13858,20 @@
     "keywords": "부유식 원전 바지선의 국내 심사 구조: 원자력안전법의 원자로 허가, 선박으로 분류될 때의 선박안전법 검사, 해수부·원안위가 구성할 협의체의 분담 과제 floating-nuclear marine-SMR Ship Safety Act Nuclear Safety Act Nuclear Ship Standard Approval In Principle class-survey Korean Register MOF NSSC USCG NRC Korea nuclear",
     "en_sha256": "ed0ea8c7dc2c7fa7f81957f5e886778db0d2e3ab78c6542e52ee5b372c6ea362",
     "ko_sha256": "bba2c2bdb382e4b3a6c4d21a60f626fc485fbd3b383c56a070699df24fdf163c"
+  },
+  {
+    "title": "소유자 지정 전 원자력 기기 제작과 ASME 코드케이스 N-883-2: NRC 사전 규칙제정 공고와 임시 심사지침 초안의 수용 절차",
+    "date": "2027.01.01",
+    "displayDate": "2027.01.01",
+    "publishedAt": "2027-01-01T16:50:38Z",
+    "section": "news",
+    "category": "정책 및 규제",
+    "summary": "원자로용기처럼 큰 원자력 기기는 주문에서 완성까지 시간이 오래 걸려, 기기 제작이 발전소 사업 일정 전체를 좌우하기도 합니다. 미국 원자력규제위원회(Nuclear Regulatory Commission, NRC)는 2026년 12월 31일 연방관보에 사전 규칙제정 공고(Advance Notice of Proposed Rulemaking, ANPR)를 싣고, 발전소…",
+    "thumbnail": "/GlobalNuclearNews/assets/images/ko/news/2027-01-01-asme-n883-2-owner-acceptance-of-early-built-components/thumbnail_01.thumb.avif",
+    "thumbnailAlt": "소유자 지정 전 원자력 기기 제작과 ASME 코드케이스 N-883-2: NRC 사전 규칙제정 공고와 임시 심사지침 초안의 수용 절차 대표 이미지",
+    "url": "posts/news/2027-01-01-asme-n883-2-owner-acceptance-of-early-built-components.html",
+    "keywords": "소유자 지정 전 원자력 기기 제작과 ASME 코드케이스 N-883-2: NRC 사전 규칙제정 공고와 임시 심사지침 초안의 수용 절차 early-fabrication code-case N-883-2 ANPR interim-staff-guidance commercial-grade-dedication quality-assurance long-lead-components NRC ASME NEI SMR nuclear",
+    "en_sha256": "0603d1814ac2a70da7ff02a077d8ececff799393436384be11b350e7c51178f7",
+    "ko_sha256": "2af52e4cb03a07c8fd8de5508bd2472ece96738aff7f440f49c23557444645fe"
   }
 ]

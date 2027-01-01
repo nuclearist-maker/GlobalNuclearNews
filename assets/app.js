@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "Building Nuclear Components Before an Owner Exists: NRC's Advance Notice on ASME Code Case N-883-2 and the Draft Acceptance Process",
+    "date": "2027.01.01",
+    "displayDate": "2027.01.01",
+    "publishedAt": "2027-01-01T16:50:38Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "In an advance notice of proposed rulemaking on 31 December 2026, the NRC said it is considering amending 10 CFR 50.55a to approve without conditions ASME Code Case N-883-2, which sets conditions for building components before an Owner is designated. The draft interim staff guidance released for comment with it treats such components as commercial-grade items and has the Owner assume full responsibility for compliance with NRC regulations when it formally accepts them after 3 steps: procurement specifications and audit of the Certificate Holder, testing, inspection and acceptance, and regulatory notification and NRC oversight. Comments are due 1 March 2027, and in its presentation for the July 2026 public meeting the NRC said it plans, as appropriate, to incorporate the latest approved revision of N-883 into 50.55a during the routine code case rulemaking next scheduled to begin in 2027.",
+    "thumbnail": "assets/images/news/2027-01-01-asme-n883-2-owner-acceptance-of-early-built-components/thumbnail_01.webp",
+    "thumbnailAlt": "A dark title plate on the left carries the header ASME Code Case N-883-2 · NRC notice, the title Accepting parts built before an Owner, the line NRC weighs unconditional approval; draft ISG out for comment, and the chips Comments due 1 March 2027 (highlighted), Advance notice stage and Draft ISG: 3-step acceptance. On the right, an inspector in a white hard hat and safety glasses crouches inside a large cylindrical metal shell, one hand hidden behind the title plate and the other holding a handheld test unit whose screen shows a waveform, with a yellow overhead crane and tall windows of a factory hall behind",
+    "url": "posts/news/2027-01-01-asme-n883-2-owner-acceptance-of-early-built-components.html",
+    "keywords": "early-fabrication code-case N-883-2 ANPR interim-staff-guidance commercial-grade-dedication quality-assurance long-lead-components NRC ASME NEI SMR nuclear"
+  },
+  {
     "title": "Reviews for a Floating Nuclear Barge in Korea: Reactor Licensing under the Nuclear Safety Act, Ship Safety Act Inspection if Classed as a Ship, and the Regulators' Planned Council",
     "date": "2026.12.31",
     "displayDate": "2026.12.31",
