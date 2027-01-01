@@ -1,5 +1,18 @@
 const posts = [
   {
+    "title": "The US Legal Framework for Transferring Submarine Fuel: Section 91c Agreements, the US-UK and AUKUS Precedents, and INFCIRC/153 Paragraph 14",
+    "date": "2027.01.01",
+    "displayDate": "2027.01.01",
+    "publishedAt": "2027-01-01T17:01:54Z",
+    "section": "news",
+    "category": "Policy & Regulation",
+    "summary": "A US transfer of fuel material for military reactors to another nation rests on a section 91c agreement; the safeguards guarantees stay in it while the ban on military use and prior approval for enrichment and reprocessing drop out. The proposed agreement lies before Congress for 60 days of continuous session and is referred to the foreign affairs and armed services committees of both chambers. The AUKUS agreement sells special nuclear material inside complete, welded power units, bars Australia from producing fuel and requires an arrangement under Article 14 of Australia's safeguards agreement before any material is transferred. If a US-ROK agreement covers the transfer of fuel material, how far fuel production is allowed and consent to alteration in form become negotiating issues, and the agreement's submission and approval stages do not appear in the Joint Fact Sheet reviewed.",
+    "thumbnail": "assets/images/news/2027-01-01-submarine-fuel-transfer-section-91c-aukus-iaea-article-14/thumbnail_01.webp",
+    "thumbnailAlt": "A dark title plate on the left carries the header Submarine fuel · US Atomic Energy Act, the title US legal path for submarine fuel, the line Section 91c deals, the AUKUS precedent, INFCIRC/153 para. 14, and the chips 60 days of continuous session (highlighted), AUKUS: sold in welded power units and US-ROK stage: not in fact sheet. The photo on the right shows huge cylindrical steel hull sections in an indoor building hall under a yellow overhead crane, with two workers in white hard hats and navy coveralls looking up and shining flashlights on a circumferential weld seam",
+    "url": "posts/news/2027-01-01-submarine-fuel-transfer-section-91c-aukus-iaea-article-14.html",
+    "keywords": "nuclear-powered-submarine agreement-for-cooperation military-purpose-agreement section-91c section-123 AUKUS Mutual-Defense-Agreement special-nuclear-material INFCIRC153 IAEA-safeguards Article14-arrangement US-Congress US-ROK nuclear"
+  },
+  {
     "title": "Building Nuclear Components Before an Owner Exists: NRC's Advance Notice on ASME Code Case N-883-2 and the Draft Acceptance Process",
     "date": "2027.01.01",
     "displayDate": "2027.01.01",
